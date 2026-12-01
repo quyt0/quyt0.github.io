@@ -4216,76 +4216,6 @@
   {
     "id": 302,
     "chapter": "Chương 2",
-    "question": "Trong ví dụ slide 69, điều kiện `($a or $b or $c)` khớp khi nào?",
-    "options": [
-      "Đồng thời cả ba chuỗi đều phải khớp.",
-      "Chính xác hai trong ba chuỗi phải khớp.",
-      "Ít nhất một chuỗi trong ba chuỗi khớp.",
-      "Không chuỗi nào trong ba chuỗi khớp."
-    ],
-    "answer": 2,
-    "type": "MCQ",
-    "explanation": "or là phép tuyển. (Nguồn: Slide tr. 69; Giáo trình 2025 tr. 39.)"
-  },
-  {
-    "id": 303,
-    "chapter": "Chương 2",
-    "question": "Theo ví dụ slide 69, `$a` được gán chuỗi nào?",
-    "options": [
-      "Portscanner.",
-      "Synflooding.",
-      "Keylogger.",
-      "Downloader."
-    ],
-    "answer": 1,
-    "type": "MCQ",
-    "explanation": "Ảnh rule: $a=\"Synflooding\". (Nguồn: Slide tr. 69; Giáo trình 2025 tr. 39.)"
-  },
-  {
-    "id": 304,
-    "chapter": "Chương 2",
-    "question": "Theo ví dụ slide 69, `$b` được gán chuỗi nào?",
-    "options": [
-      "Portscanner.",
-      "Synflooding.",
-      "Keylogger.",
-      "Downloader."
-    ],
-    "answer": 0,
-    "type": "MCQ",
-    "explanation": "Ảnh rule: $b=\"Portscanner\". (Nguồn: Slide tr. 69; Giáo trình 2025 tr. 39.)"
-  },
-  {
-    "id": 305,
-    "chapter": "Chương 2",
-    "question": "Theo ví dụ slide 69, `$c` được gán chuỗi nào?",
-    "options": [
-      "Synflooding.",
-      "Keylogger.",
-      "Downloader.",
-      "Portscanner."
-    ],
-    "answer": 1,
-    "type": "MCQ",
-    "explanation": "Ảnh rule: $c=\"Keylogger\". (Nguồn: Slide tr. 69; Giáo trình 2025 tr. 39.)"
-  },
-  {
-    "id": 306,
-    "chapter": "Chương 2",
-    "question": "Trong lệnh YARA minh họa ở slide 69, tùy chọn `-r` có tác dụng gì?",
-    "options": [
-      "Quét đệ quy các tệp trong thư mục.",
-      "Xóa đệ quy mọi tệp khớp điều kiện.",
-      "Tạo lại đệ quy mọi tệp YARA.",
-      "Chỉ quét một tệp đã chỉ định."
-    ],
-    "answer": 0,
-    "type": "MCQ",
-    "explanation": "YARA -r = recursive. (Nguồn: Slide tr. 69; Giáo trình 2025 tr. 39.)"
-  },
-  {
-    "id": 307,
-    "chapter": "Chương 2",
     "question": "Theo giáo trình Chương 2, mục tiêu của kỹ thuật anti-debugging là gì?",
     "options": [
       "Phát hiện hoặc cản trở kiểm tra hash trước khi chạy.",
@@ -4298,7 +4228,7 @@
     "explanation": "Chống gỡ lỗi nhằm gây khó khăn khi giám sát thực thi. (Nguồn: Giáo trình 2025 tr. 51.)"
   },
   {
-    "id": 308,
+    "id": 303,
     "chapter": "Chương 2",
     "question": "API `IsDebuggerPresent` trong giáo trình được dùng để làm gì?",
     "options": [
@@ -4312,7 +4242,7 @@
     "explanation": "Là dấu hiệu anti-debugging bằng API. (Nguồn: Giáo trình 2025 tr. 52.)"
   },
   {
-    "id": 309,
+    "id": 304,
     "chapter": "Chương 2",
     "question": "Theo giáo trình trang 52, nhóm thanh ghi nào có thể bị kiểm tra để phát hiện hardware breakpoint?",
     "options": [
@@ -4326,7 +4256,7 @@
     "explanation": "Debug registers DR0–DR7. (Nguồn: Giáo trình 2025 tr. 52.)"
   },
   {
-    "id": 310,
+    "id": 305,
     "chapter": "Chương 2",
     "question": "Trong anti-debugging, việc dùng GetTickCount hoặc QueryPerformanceCounter thường nhằm gì?",
     "options": [
@@ -4340,7 +4270,7 @@
     "explanation": "Timing-based anti-debug đo thời gian. (Nguồn: Giáo trình 2025 tr. 52.)"
   },
   {
-    "id": 311,
+    "id": 306,
     "chapter": "Chương 2",
     "question": "Theo giáo trình trang 52, mã độc tạo ngoại lệ có chủ ý để phát hiện debugger vì sao?",
     "options": [
@@ -4354,7 +4284,7 @@
     "explanation": "Exception-based anti-debug quan sát khác biệt handling. (Nguồn: Giáo trình 2025 tr. 52.)"
   },
   {
-    "id": 312,
+    "id": 307,
     "chapter": "Chương 2",
     "question": "Theo giáo trình trang 52, cách tự kiểm tra tính toàn vẹn của mã đang chạy phát hiện gì?",
     "options": [
@@ -4368,7 +4298,7 @@
     "explanation": "Kiểm tra code integrity là một kỹ thuật chống debugger. (Nguồn: Giáo trình 2025 tr. 52.)"
   },
   {
-    "id": 313,
+    "id": 308,
     "chapter": "Chương 2",
     "question": "Disassembly được giáo trình định nghĩa là quá trình nào?",
     "options": [
@@ -4382,7 +4312,7 @@
     "explanation": "Disassembler biểu diễn mã máy bằng assembly. (Nguồn: Giáo trình 2025 tr. 53.)"
   },
   {
-    "id": 314,
+    "id": 309,
     "chapter": "Chương 2",
     "question": "So với dynamic disassembly, static disassembly khác ở điểm nào?",
     "options": [
@@ -4396,7 +4326,7 @@
     "explanation": "Static không chạy, dynamic theo dõi lệnh khi chạy. (Nguồn: Giáo trình 2025 tr. 53.)"
   },
   {
-    "id": 315,
+    "id": 310,
     "chapter": "Chương 2",
     "question": "Theo giáo trình, anti-disassembly cố gây ra hậu quả nào?",
     "options": [
@@ -4410,7 +4340,7 @@
     "explanation": "Rogue byte/jump/obfuscation gây nhầm cho disassembler. (Nguồn: Giáo trình 2025 tr. 54.)"
   },
   {
-    "id": 316,
+    "id": 311,
     "chapter": "Chương 2",
     "question": "Theo giáo trình trang 54, Rogue Byte trong anti-disassembly là gì?",
     "options": [
@@ -4424,7 +4354,7 @@
     "explanation": "Rogue bytes làm sai lệch quá trình phân tích assembly. (Nguồn: Giáo trình 2025 tr. 54.)"
   },
   {
-    "id": 317,
+    "id": 312,
     "chapter": "Chương 2",
     "question": "Trong giáo trình, cách sử dụng nhiều lệnh nhảy để che cấu trúc chương trình nhằm chống kỹ thuật nào?",
     "options": [
@@ -4438,7 +4368,7 @@
     "explanation": "Lệnh nhảy lắt léo có thể đánh lừa công cụ dịch ngược. (Nguồn: Giáo trình 2025 tr. 54.)"
   },
   {
-    "id": 318,
+    "id": 313,
     "chapter": "Chương 2",
     "question": "Đối với CFG trong giáo trình, một đỉnh (vertex) biểu diễn thành phần nào?",
     "options": [
@@ -4452,7 +4382,7 @@
     "explanation": "CFG vertices là basic blocks. (Nguồn: Giáo trình 2025 tr. 57.)"
   },
   {
-    "id": 319,
+    "id": 314,
     "chapter": "Chương 2",
     "question": "Đối với CFG trong giáo trình, một cạnh có hướng biểu diễn gì?",
     "options": [
@@ -4466,7 +4396,7 @@
     "explanation": "Edge u→v biểu diễn control flow. (Nguồn: Giáo trình 2025 tr. 57.)"
   },
   {
-    "id": 320,
+    "id": 315,
     "chapter": "Chương 2",
     "question": "Giải pháp bước đầu khi cần xử lý mã bị anti-disassembly trong giáo trình là gì?",
     "options": [
@@ -4480,7 +4410,7 @@
     "explanation": "Chia tệp thực thi thành các hàm để phân tích. (Nguồn: Giáo trình 2025 tr. 56.)"
   },
   {
-    "id": 321,
+    "id": 316,
     "chapter": "Chương 2",
     "question": "Theo giáo trình trang 58, giá trị nào của cờ BeingDebugged khiến chương trình tin rằng không bị gỡ lỗi?",
     "options": [
@@ -4494,7 +4424,7 @@
     "explanation": "BeingDebugged=0 cho biết không có debugger theo logic kiểm tra. (Nguồn: Giáo trình 2025 tr. 58.)"
   },
   {
-    "id": 322,
+    "id": 317,
     "chapter": "Chương 2",
     "question": "Một dấu hiệu gợi ý thuật toán mã hóa trong binary theo giáo trình trang 55 là gì?",
     "options": [
@@ -4508,7 +4438,7 @@
     "explanation": "Tìm import/constant/strings liên quan OpenSSL hoặc crypto. (Nguồn: Giáo trình 2025 tr. 55.)"
   },
   {
-    "id": 323,
+    "id": 318,
     "chapter": "Chương 2",
     "question": "Theo giáo trình trang 55, cặp công cụ nào hỗ trợ tìm hằng số mật mã trong IDA Pro?",
     "options": [
@@ -4522,7 +4452,7 @@
     "explanation": "Giáo trình nêu FindCrypt2 và Krypto ANALyzer. (Nguồn: Giáo trình 2025 tr. 55.)"
   },
   {
-    "id": 324,
+    "id": 319,
     "chapter": "Chương 2",
     "question": "Theo giáo trình Chương 2, dù phân tích tĩnh không chạy mẫu, rủi ro nào vẫn tồn tại?",
     "options": [
@@ -4536,7 +4466,7 @@
     "explanation": "Phân tích tĩnh giảm rủi ro kỹ thuật nhưng không bằng không. (Nguồn: Giáo trình 2025 tr. 59.)"
   },
   {
-    "id": 325,
+    "id": 320,
     "chapter": "Chương 2",
     "question": "Trong nguyên tắc đạo đức phân tích tĩnh, hành động nào phù hợp khi cần trích dẫn code có bản quyền?",
     "options": [
@@ -4550,7 +4480,7 @@
     "explanation": "Tuân thủ sở hữu trí tuệ và giới hạn công bố. (Nguồn: Giáo trình 2025 tr. 60.)"
   },
   {
-    "id": 326,
+    "id": 321,
     "chapter": "Chương 2",
     "question": "Theo giáo trình trang 60, cách xử lý mẫu mã độc trên máy cá nhân là gì?",
     "options": [
@@ -4564,7 +4494,7 @@
     "explanation": "Sử dụng VM hoặc phân tách vật lý. (Nguồn: Giáo trình 2025 tr. 60.)"
   },
   {
-    "id": 327,
+    "id": 322,
     "chapter": "Chương 2",
     "question": "Theo giáo trình, nếu cần chia sẻ mẫu cho nhóm nghiên cứu được phép thì nên làm gì?",
     "options": [
@@ -4578,7 +4508,7 @@
     "explanation": "Tài liệu đặt điều kiện quy trình, lưu trữ và chia sẻ an toàn. (Nguồn: Giáo trình 2025 tr. 61.)"
   },
   {
-    "id": 328,
+    "id": 323,
     "chapter": "Chương 2",
     "question": "Khi phân tích tĩnh phát hiện khóa API hoặc thông tin cá nhân trong strings, cách công bố phù hợp là gì?",
     "options": [
@@ -4592,7 +4522,7 @@
     "explanation": "Giữ riêng tư và an toàn dữ liệu. (Nguồn: Giáo trình 2025 tr. 61.)"
   },
   {
-    "id": 329,
+    "id": 324,
     "chapter": "Chương 2",
     "question": "Theo giáo trình, kết luận từ entropy cao và API đáng ngờ cần được viết như thế nào?",
     "options": [
@@ -4606,7 +4536,7 @@
     "explanation": "Các dấu hiệu tĩnh không bảo đảm hành vi runtime. (Nguồn: Giáo trình 2025 tr. 61.)"
   },
   {
-    "id": 330,
+    "id": 325,
     "chapter": "Chương 2",
     "question": "Nếu một tệp giống mã độc ở vài strings, việc đầu tiên hợp lý trong báo cáo là gì?",
     "options": [
@@ -4620,7 +4550,7 @@
     "explanation": "Bảng tình huống yêu cầu kiểm tra false positive. (Nguồn: Giáo trình 2025 tr. 64.)"
   },
   {
-    "id": 331,
+    "id": 326,
     "chapter": "Chương 2",
     "question": "Trong bảng tình huống đạo đức trang 64, gặp khóa mã hóa/chứng chỉ trong mẫu thì xử lý thế nào?",
     "options": [
@@ -4634,7 +4564,7 @@
     "explanation": "Bảng 2.1 quy định không công khai key/chứng chỉ. (Nguồn: Giáo trình 2025 tr. 64.)"
   },
   {
-    "id": 332,
+    "id": 327,
     "chapter": "Chương 2",
     "question": "Trong bảng tình huống đạo đức trang 64, dùng decompiler thương mại không có giấy phép thì nên làm gì?",
     "options": [
@@ -4648,7 +4578,7 @@
     "explanation": "Giáo trình đề cao bản quyền/giấy phép. (Nguồn: Giáo trình 2025 tr. 64.)"
   },
   {
-    "id": 333,
+    "id": 328,
     "chapter": "Chương 2",
     "question": "Khi được gửi mẫu bởi nguồn ẩn danh trên diễn đàn, theo bảng đạo đức cần làm gì trước?",
     "options": [
@@ -4662,7 +4592,7 @@
     "explanation": "Cần xác minh nguồn và phạm vi được phép. (Nguồn: Giáo trình 2025 tr. 64.)"
   },
   {
-    "id": 334,
+    "id": 329,
     "chapter": "Chương 2",
     "question": "Theo bảng đạo đức trang 64, bài báo cáo sinh viên nên trình bày mẫu mã độc như thế nào?",
     "options": [
@@ -4676,7 +4606,7 @@
     "explanation": "Ngăn phát tán mẫu mã độc. (Nguồn: Giáo trình 2025 tr. 64.)"
   },
   {
-    "id": 335,
+    "id": 330,
     "chapter": "Chương 2",
     "question": "Để đảm bảo khả năng truy xuất quá trình phân tích, nhật ký phòng lab nên có gì?",
     "options": [
@@ -4690,7 +4620,7 @@
     "explanation": "Giáo trình ghi chép hash, công cụ, cấu hình phân tích. (Nguồn: Giáo trình 2025 tr. 63.)"
   },
   {
-    "id": 336,
+    "id": 331,
     "chapter": "Chương 2",
     "question": "Theo giáo trình, phân tích tĩnh nên được tiến hành trong bối cảnh nào?",
     "options": [
@@ -4704,7 +4634,7 @@
     "explanation": "Yêu cầu tính hợp pháp, đạo đức và cho phép. (Nguồn: Giáo trình 2025 tr. 59.)"
   },
   {
-    "id": 337,
+    "id": 332,
     "chapter": "Chương 2",
     "question": "Với mã độc mới chưa được xác thực bằng thực nghiệm, cách diễn đạt nào trung thực nhất?",
     "options": [
@@ -4718,7 +4648,7 @@
     "explanation": "Giáo trình yêu cầu nêu giới hạn bằng chứng. (Nguồn: Giáo trình 2025 tr. 61.)"
   },
   {
-    "id": 338,
+    "id": 333,
     "chapter": "Chương 2",
     "question": "Ba nguyên tắc cốt lõi được giáo trình tổng kết cho phân tích tĩnh là gì?",
     "options": [
@@ -4732,7 +4662,7 @@
     "explanation": "Tổng kết Chương 2 trong giáo trình. (Nguồn: Giáo trình 2025 tr. 64.)"
   },
   {
-    "id": 339,
+    "id": 334,
     "chapter": "Chương 3",
     "question": "Hai thành phần nào được giáo trình nhấn mạnh khi kiểm tra Registry để nhận diện cấu hình mạng trước kết nối?",
     "options": [
@@ -4746,7 +4676,7 @@
     "explanation": "Các khóa supported language, internet setting và proxy gợi ý chuẩn bị phiên mạng. (Nguồn: Giáo trình 2025 tr. 80.)"
   },
   {
-    "id": 340,
+    "id": 335,
     "chapter": "Chương 3",
     "question": "HKEY_USERS (HKU) khác HKEY_CURRENT_USER (HKCU) ở điểm nào?",
     "options": [
@@ -4760,7 +4690,7 @@
     "explanation": "HKCU là phạm vi người dùng đang đăng nhập; HKU bao quát các cấu hình tài khoản. (Nguồn: Windows internal tr. 5.)"
   },
   {
-    "id": 341,
+    "id": 336,
     "chapter": "Chương 3",
     "question": "Hive nào lưu cấu hình phần cứng hiện tại, như hiển thị hoặc thiết bị?",
     "options": [
@@ -4774,7 +4704,7 @@
     "explanation": "HKCC phản ánh cấu hình phần cứng hiện hành. (Nguồn: Windows internal tr. 5.)"
   },
   {
-    "id": 342,
+    "id": 337,
     "chapter": "Chương 3",
     "question": "Theo slide, mã độc thường dùng cơ chế nào để thay đổi các giá trị Registry?",
     "options": [
@@ -4788,7 +4718,7 @@
     "explanation": "Tài liệu nói mã độc có thể sửa Registry bằng API Win32. (Nguồn: Windows internal tr. 7.)"
   },
   {
-    "id": 343,
+    "id": 338,
     "chapter": "Chương 3",
     "question": "Mã độc thay đổi khóa Run để tự khởi chạy khi đăng nhập đang hướng tới cơ chế nào?",
     "options": [
@@ -4802,7 +4732,7 @@
     "explanation": "Sửa giá trị Registry để tự chạy sau đăng nhập hoặc khởi động là persistence. (Nguồn: Windows internal tr. 7.)"
   },
   {
-    "id": 344,
+    "id": 339,
     "chapter": "Chương 3",
     "question": "Registry của Windows tổ chức các mục nhập theo cấu trúc nào?",
     "options": [
@@ -4816,7 +4746,7 @@
     "explanation": "Hive là gốc cấp cao của cây Registry. (Nguồn: Windows internal tr. 4.)"
   },
   {
-    "id": 345,
+    "id": 340,
     "chapter": "Chương 3",
     "question": "Khi phân tích các dấu vết máy ảo từ Registry, nhận định nào được tài liệu hỗ trợ?",
     "options": [
@@ -4830,7 +4760,7 @@
     "explanation": "Slide mô tả khả năng nhận diện VM và đánh lừa người phân tích; đây là khả năng, không phải tất yếu. (Nguồn: Windows internal tr. 7.)"
   },
   {
-    "id": 346,
+    "id": 341,
     "chapter": "Chương 3",
     "question": "Đường dẫn Registry nào trong slide được nêu để kiểm tra thông tin BIOS/máy ảo?",
     "options": [
@@ -4844,7 +4774,7 @@
     "explanation": "Slide chỉ rõ hive HKLM và giá trị SystemProductName. (Nguồn: Windows internal tr. 7.)"
   },
   {
-    "id": 347,
+    "id": 342,
     "chapter": "Chương 3",
     "question": "Khóa Registry nào gắn trực tiếp với tự chạy khi đăng nhập của người dùng hiện tại trong giáo trình?",
     "options": [
@@ -4858,7 +4788,7 @@
     "explanation": "HKCU Run là vị trí tự khởi chạy cho người dùng hiện tại. (Nguồn: Giáo trình 2025 tr. 79.)"
   },
   {
-    "id": 348,
+    "id": 343,
     "chapter": "Chương 3",
     "question": "Khi mã độc truy vấn dấu vết máy ảo trong Registry, mục tiêu gần nhất là gì?",
     "options": [
@@ -4872,7 +4802,7 @@
     "explanation": "Dấu vết VM trong Registry có thể được dùng để né tránh phân tích. (Nguồn: Windows internal tr. 7.)"
   },
   {
-    "id": 349,
+    "id": 344,
     "chapter": "Chương 3",
     "question": "Theo slide Windows Internal, Windows sử dụng bao nhiêu hive chính?",
     "options": [
@@ -4886,7 +4816,7 @@
     "explanation": "Slide liệt kê HKCR, HKLM, HKU, HKCC và HKCU. (Nguồn: Windows internal tr. 4.)"
   },
   {
-    "id": 350,
+    "id": 345,
     "chapter": "Chương 3",
     "question": "Một mục trong HKLM\\...\\Run thường có phạm vi cấu hình nào so với HKCU\\...\\Run?",
     "options": [
@@ -4900,7 +4830,7 @@
     "explanation": "HKLM và HKCU là hai hive có phạm vi áp dụng khác nhau. (Nguồn: Windows internal tr. 5; Giáo trình 2025 tr. 79.)"
   },
   {
-    "id": 351,
+    "id": 346,
     "chapter": "Chương 3",
     "question": "Khác biệt chính giữa khóa Run và RunOnce trong một cơ chế khởi động tự động là gì?",
     "options": [
@@ -4914,7 +4844,7 @@
     "explanation": "Tên RunOnce biểu thị thiết lập chạy một lần, Run dùng cho khởi chạy lặp lại. (Nguồn: Giáo trình 2025 tr. 79.)"
   },
   {
-    "id": 352,
+    "id": 347,
     "chapter": "Chương 3",
     "question": "Hive nào mô tả cấu hình và tùy chọn của người dùng đang đăng nhập?",
     "options": [
@@ -4928,7 +4858,7 @@
     "explanation": "HKCU phản ánh cấu hình người dùng hiện tại, khác HKU chứa các hồ sơ người dùng. (Nguồn: Windows internal tr. 5.)"
   },
   {
-    "id": 353,
+    "id": 348,
     "chapter": "Chương 3",
     "question": "Hive nào chứa liên kết loại tệp, phần mở rộng tệp và đối tượng COM?",
     "options": [
@@ -4942,7 +4872,7 @@
     "explanation": "HKCR quản lý lớp, liên kết định dạng và COM. (Nguồn: Windows internal tr. 5.)"
   },
   {
-    "id": 354,
+    "id": 349,
     "chapter": "Chương 3",
     "question": "Trong Registry, cặp thành phần trực tiếp lưu trữ cấu hình bên trong một hive là gì?",
     "options": [
@@ -4956,7 +4886,7 @@
     "explanation": "Các hive chứa key và value liên quan cấu hình. (Nguồn: Windows internal tr. 6.)"
   },
   {
-    "id": 355,
+    "id": 350,
     "chapter": "Chương 3",
     "question": "Hive nào phù hợp nhất để kiểm tra cấu hình hệ thống, phần cứng và phần mềm ở phạm vi máy?",
     "options": [
@@ -4970,7 +4900,7 @@
     "explanation": "HKLM lưu thông tin cấu hình của máy và phần mềm. (Nguồn: Windows internal tr. 5.)"
   },
   {
-    "id": 356,
+    "id": 351,
     "chapter": "Chương 3",
     "question": "Đường dẫn Registry nào được slide liệt kê để tra cứu dịch vụ đã đăng ký?",
     "options": [
@@ -4984,7 +4914,7 @@
     "explanation": "Slide Windows Services chỉ rõ nhánh HKLM SYSTEM CurrentControlSet services. (Nguồn: Windows internal tr. 23.)"
   },
   {
-    "id": 357,
+    "id": 352,
     "chapter": "Chương 3",
     "question": "Theo slide, quyền truy cập trực tiếp phần cứng của chương trình user-mode được mô tả thế nào?",
     "options": [
@@ -4998,7 +4928,7 @@
     "explanation": "Sơ đồ Syscall phân biệt user/kernel và driver. (Nguồn: Windows internal tr. 25.)"
   },
   {
-    "id": 358,
+    "id": 353,
     "chapter": "Chương 3",
     "question": "Trong mô hình đối tượng Windows, handle được slide định nghĩa gần nhất là gì?",
     "options": [
@@ -5012,7 +4942,7 @@
     "explanation": "Handle giúp ứng dụng thao tác đối tượng kernel mà không truy cập trực tiếp. (Nguồn: Windows internal tr. 18.)"
   },
   {
-    "id": 359,
+    "id": 354,
     "chapter": "Chương 3",
     "question": "Theo slide, nhóm tiến trình nào thuộc user session thay vì session 0?",
     "options": [
@@ -5026,7 +4956,7 @@
     "explanation": "Slide phân biệt nhóm session của dịch vụ hệ thống với tiến trình phiên người dùng. (Nguồn: Windows internal tr. 15.)"
   },
   {
-    "id": 360,
+    "id": 355,
     "chapter": "Chương 3",
     "question": "Bản chất của Windows Service theo slide là gì?",
     "options": [
@@ -5040,7 +4970,7 @@
     "explanation": "Services là thành phần chạy nền có cơ chế quản lý bởi hệ điều hành. (Nguồn: Windows internal tr. 20.)"
   },
   {
-    "id": 361,
+    "id": 356,
     "chapter": "Chương 3",
     "question": "Khi nghi ngờ mã độc tự cài thành Windows Service, thông tin nào nên truy vết tiếp?",
     "options": [
@@ -5054,7 +4984,7 @@
     "explanation": "Slide yêu cầu kiểm tra đường dẫn tệp thực thi hoặc DLL đăng ký service. (Nguồn: Windows internal tr. 24.)"
   },
   {
-    "id": 362,
+    "id": 357,
     "chapter": "Chương 3",
     "question": "Tại sao một mẫu mã độc có thể tạo mutex đặc trưng?",
     "options": [
@@ -5068,7 +4998,7 @@
     "explanation": "Slide ghi malware không muốn tự tái nhiễm nhiều lần. (Nguồn: Windows internal tr. 26.)"
   },
   {
-    "id": 363,
+    "id": 358,
     "chapter": "Chương 3",
     "question": "Thao tác nào là khả năng trực tiếp khi tiến trình đã có handle hợp lệ đến tệp?",
     "options": [
@@ -5082,7 +5012,7 @@
     "explanation": "Handle hỗ trợ truy cập đối tượng kernel thông qua API phù hợp. (Nguồn: Windows internal tr. 19.)"
   },
   {
-    "id": 364,
+    "id": 359,
     "chapter": "Chương 3",
     "question": "Theo sơ đồ trên slide, tiến trình nào là cha trực tiếp của explorer.exe trong nhánh phiên người dùng?",
     "options": [
@@ -5096,7 +5026,7 @@
     "explanation": "Nhánh user session: winlogon → userinit → explorer. (Nguồn: Windows internal tr. 16.)"
   },
   {
-    "id": 365,
+    "id": 360,
     "chapter": "Chương 3",
     "question": "Trong các thuộc tính tiến trình, PID dùng để phân biệt điều gì?",
     "options": [
@@ -5110,7 +5040,7 @@
     "explanation": "PID là Process ID; Session ID và tên ảnh thực thi là trường khác. (Nguồn: Windows internal tr. 12, 14.)"
   },
   {
-    "id": 366,
+    "id": 361,
     "chapter": "Chương 3",
     "question": "Hai kỹ thuật được slide nêu khi mã độc sửa đổi tiến trình hệ thống hợp pháp để ẩn hoạt động là gì?",
     "options": [
@@ -5124,7 +5054,7 @@
     "explanation": "Slide liệt kê code injection và process hollowing. (Nguồn: Windows internal tr. 9.)"
   },
   {
-    "id": 367,
+    "id": 362,
     "chapter": "Chương 3",
     "question": "Thư mục nào thường bị mã độc lợi dụng để sao chép chính nó theo slide?",
     "options": [
@@ -5138,7 +5068,7 @@
     "explanation": "AppData/Roaming là một vị trí thường được lạm dụng, không phải bằng chứng độc hại tuyệt đối. (Nguồn: Windows internal tr. 8.)"
   },
   {
-    "id": 368,
+    "id": 363,
     "chapter": "Chương 3",
     "question": "Khi một tiến trình cần ghi tệp, thành phần nào chịu trách nhiệm tạo handle và đưa vào bảng handle?",
     "options": [
@@ -5152,7 +5082,7 @@
     "explanation": "Ví dụ của slide: kernel mở tệp và tạo handle cho tiến trình. (Nguồn: Windows internal tr. 19.)"
   },
   {
-    "id": 369,
+    "id": 364,
     "chapter": "Chương 3",
     "question": "Đối với DLL service, mã DLL thường được chạy theo hình thức nào?",
     "options": [
@@ -5166,7 +5096,7 @@
     "explanation": "Slide giải thích DLL service dùng không gian tiến trình svchost.exe. (Nguồn: Windows internal tr. 22.)"
   },
   {
-    "id": 370,
+    "id": 365,
     "chapter": "Chương 3",
     "question": "Ở Windows, thao tác nào gần với một hoạt động đặc quyền khiến chương trình phải yêu cầu dịch vụ kernel?",
     "options": [
@@ -5180,7 +5110,7 @@
     "explanation": "Slide lấy ví dụ mở tệp trên đĩa. (Nguồn: Windows internal tr. 11.)"
   },
   {
-    "id": 371,
+    "id": 366,
     "chapter": "Chương 3",
     "question": "Đường dẫn nào trên slide dành cho các chương trình do người dùng cài đặt?",
     "options": [
@@ -5194,7 +5124,7 @@
     "explanation": "Program Files lưu các chương trình cài đặt. (Nguồn: Windows internal tr. 8.)"
   },
   {
-    "id": 372,
+    "id": 367,
     "chapter": "Chương 3",
     "question": "Một tiến trình có tên system-like nhưng parent process khác cây chuẩn được xem thế nào?",
     "options": [
@@ -5208,7 +5138,7 @@
     "explanation": "Đối chiếu parent process là chỉ báo để nhận diện giả mạo. (Nguồn: Windows internal tr. 16.)"
   },
   {
-    "id": 373,
+    "id": 368,
     "chapter": "Chương 3",
     "question": "Khi CPU cần thực hiện thao tác có đặc quyền để truy cập tài nguyên hệ thống, luồng thực thi chuyển theo hướng nào?",
     "options": [
@@ -5222,7 +5152,7 @@
     "explanation": "Các thao tác đặc quyền của kernel yêu cầu chuyển từ user sang kernel. (Nguồn: Windows internal tr. 11.)"
   },
   {
-    "id": 374,
+    "id": 369,
     "chapter": "Chương 3",
     "question": "PID nào thuộc tiến trình System trong sơ đồ của slide?",
     "options": [
@@ -5236,7 +5166,7 @@
     "explanation": "PID của System là 4 trong ví dụ trên slide. (Nguồn: Windows internal tr. 14.)"
   },
   {
-    "id": 375,
+    "id": 370,
     "chapter": "Chương 3",
     "question": "PID nào thuộc System Idle Process trong sơ đồ của slide?",
     "options": [
@@ -5250,7 +5180,7 @@
     "explanation": "Slide ghi System Idle Process PID 0, System PID 4. (Nguồn: Windows internal tr. 14.)"
   },
   {
-    "id": 376,
+    "id": 371,
     "chapter": "Chương 3",
     "question": "Thư mục nào được slide nêu là nơi chứa phần lớn công cụ và tệp nhị phân tiến trình hệ thống Windows?",
     "options": [
@@ -5264,7 +5194,7 @@
     "explanation": "Phần lớn binary hệ thống ở system32, trong khi Program Files chứa ứng dụng cài đặt. (Nguồn: Windows internal tr. 8-9.)"
   },
   {
-    "id": 377,
+    "id": 372,
     "chapter": "Chương 3",
     "question": "Công cụ nào được slide liên hệ với đăng ký DLL, không phải lệnh tạo service executable bằng sc create?",
     "options": [
@@ -5278,7 +5208,7 @@
     "explanation": "Slide nêu regsvr32.exe cho đăng ký DLL, sc.exe cho lệnh service. (Nguồn: Windows internal tr. 23.)"
   },
   {
-    "id": 378,
+    "id": 373,
     "chapter": "Chương 3",
     "question": "Theo slide, tiến trình hệ thống nào có thể có nhiều instance chạy đồng thời?",
     "options": [
@@ -5292,7 +5222,7 @@
     "explanation": "svchost.exe là ngoại lệ thường có nhiều bản. (Nguồn: Windows internal tr. 17.)"
   },
   {
-    "id": 379,
+    "id": 374,
     "chapter": "Chương 3",
     "question": "Theo sơ đồ Session ở slide, đăng nhập tương tác đầu tiên của người dùng thuộc nhóm Session nào?",
     "options": [
@@ -5306,7 +5236,7 @@
     "explanation": "Người dùng tương tác được gán Session 1+ trong mô hình trình bày. (Nguồn: Windows internal tr. 15.)"
   },
   {
-    "id": 380,
+    "id": 375,
     "chapter": "Chương 3",
     "question": "Syscall có vai trò trực tiếp nào trong sơ đồ giao tiếp với tài nguyên phần cứng?",
     "options": [
@@ -5320,7 +5250,7 @@
     "explanation": "User-mode nhờ syscall tới kernel; kernel điều phối driver/phần cứng. (Nguồn: Windows internal tr. 25.)"
   },
   {
-    "id": 381,
+    "id": 376,
     "chapter": "Chương 3",
     "question": "Nhận định nào chính xác nhất khi tìm thấy một tên tiến trình hệ thống chạy ngoài đường dẫn kỳ vọng?",
     "options": [
@@ -5334,7 +5264,7 @@
     "explanation": "Slide coi khác biệt về đường dẫn là đáng ngờ, không đủ để kết luận. (Nguồn: Windows internal tr. 13.)"
   },
   {
-    "id": 382,
+    "id": 377,
     "chapter": "Chương 3",
     "question": "Đối với DLL service nằm trong svchost.exe, yếu tố nào không bắt buộc xuất hiện?",
     "options": [
@@ -5348,7 +5278,7 @@
     "explanation": "DLL service có thể chạy trong svchost hiện có, không sinh process con riêng. (Nguồn: Windows internal tr. 22.)"
   },
   {
-    "id": 383,
+    "id": 378,
     "chapter": "Chương 3",
     "question": "Theo ví dụ trên slide, csrss.exe thường được minh họa với bao nhiêu instance?",
     "options": [
@@ -5362,7 +5292,7 @@
     "explanation": "Slide minh họa hai instance csrss.exe theo các session của ví dụ. (Nguồn: Windows internal tr. 17.)"
   },
   {
-    "id": 384,
+    "id": 379,
     "chapter": "Chương 3",
     "question": "Vị trí nào trong Process Hacker được slide hướng dẫn kiểm tra mutex đã mở?",
     "options": [
@@ -5376,7 +5306,7 @@
     "explanation": "Mutex được quan sát như một handle của tiến trình. (Nguồn: Windows internal tr. 26.)"
   },
   {
-    "id": 385,
+    "id": 380,
     "chapter": "Chương 3",
     "question": "Theo sơ đồ cây tiến trình của slide, tiến trình nào thường đóng vai trò cha của services.exe?",
     "options": [
@@ -5390,7 +5320,7 @@
     "explanation": "Sơ đồ đặt services.exe bên dưới wininit.exe. (Nguồn: Windows internal tr. 16.)"
   },
   {
-    "id": 386,
+    "id": 381,
     "chapter": "Chương 3",
     "question": "Lệnh nào được slide liệt kê để tạo một Windows Service dạng executable?",
     "options": [
@@ -5404,7 +5334,7 @@
     "explanation": "Câu lệnh ví dụ trên slide là sc.exe create với tên dịch vụ và binpath. (Nguồn: Windows internal tr. 23.)"
   },
   {
-    "id": 387,
+    "id": 382,
     "chapter": "Chương 3",
     "question": "Theo slide, hai kiểu triển khai dịch vụ thường gặp là gì?",
     "options": [
@@ -5418,7 +5348,7 @@
     "explanation": "Dịch vụ có thể đăng ký thực thi dạng executable hoặc DLL. (Nguồn: Windows internal tr. 20, 23.)"
   },
   {
-    "id": 388,
+    "id": 383,
     "chapter": "Chương 3",
     "question": "Tiến trình nào được sơ đồ trình bày là cha của nhiều bản svchost.exe thuộc nhánh dịch vụ?",
     "options": [
@@ -5432,7 +5362,7 @@
     "explanation": "Sơ đồ nối services.exe đến nhiều svchost.exe. (Nguồn: Windows internal tr. 16, 20.)"
   },
   {
-    "id": 389,
+    "id": 384,
     "chapter": "Chương 3",
     "question": "Bảng handle của một tiến trình được tổ chức như thế nào theo slide?",
     "options": [
@@ -5446,7 +5376,7 @@
     "explanation": "Bảng handle riêng cho từng process liên kết các tham chiếu của process đó. (Nguồn: Windows internal tr. 18.)"
   },
   {
-    "id": 390,
+    "id": 385,
     "chapter": "Chương 3",
     "question": "Mutex (Mutual Exclusion) có chức năng cốt lõi nào trong slide?",
     "options": [
@@ -5460,7 +5390,7 @@
     "explanation": "Mutex là đối tượng đồng bộ hóa. (Nguồn: Windows internal tr. 26.)"
   },
   {
-    "id": 391,
+    "id": 386,
     "chapter": "Chương 3",
     "question": "Session 0 trong mô hình Windows được slide mô tả là loại phiên nào?",
     "options": [
@@ -5474,7 +5404,7 @@
     "explanation": "Slide mô tả session 0 là phiên phi tương tác. (Nguồn: Windows internal tr. 15.)"
   },
   {
-    "id": 392,
+    "id": 387,
     "chapter": "Chương 3",
     "question": "Khi xem csrss.exe có nhiều instance hơn dự kiến trong ví dụ của slide, kết luận thích hợp nhất là gì?",
     "options": [
@@ -5488,7 +5418,7 @@
     "explanation": "Số lượng bất thường là chỉ báo nghi vấn, không tự nó xác minh mã độc. (Nguồn: Windows internal tr. 17.)"
   },
   {
-    "id": 393,
+    "id": 388,
     "chapter": "Chương 3",
     "question": "Kỹ thuật hooking trong giáo trình giám sát API bằng cách nào?",
     "options": [
@@ -5502,7 +5432,7 @@
     "explanation": "Hooking chèn/ghi đè một phần mã API để quan sát lời gọi. (Nguồn: Giáo trình 2025 tr. 69.)"
   },
   {
-    "id": 394,
+    "id": 389,
     "chapter": "Chương 3",
     "question": "Tình huống nào minh họa nhược điểm về coverage của sandbox?",
     "options": [
@@ -5516,7 +5446,7 @@
     "explanation": "Giới hạn thời gian quan sát có thể bỏ lỡ hành vi kích hoạt muộn. (Nguồn: Phân tích động tr. 8.)"
   },
   {
-    "id": 395,
+    "id": 390,
     "chapter": "Chương 3",
     "question": "So với emulation, ưu điểm được giáo trình nhấn mạnh của hướng hypervisor là gì?",
     "options": [
@@ -5530,7 +5460,7 @@
     "explanation": "Giáo trình nêu hypervisor khó bị mẫu phát hiện hơn so với giả lập. (Nguồn: Giáo trình 2025 tr. 69.)"
   },
   {
-    "id": 396,
+    "id": 391,
     "chapter": "Chương 3",
     "question": "Đặc điểm nổi bật của Any.Run được slide nêu là gì?",
     "options": [
@@ -5544,7 +5474,7 @@
     "explanation": "Any.Run hỗ trợ tương tác và điều chỉnh trong phiên sandbox. (Nguồn: Phân tích động tr. 9.)"
   },
   {
-    "id": 397,
+    "id": 392,
     "chapter": "Chương 3",
     "question": "Hạn chế nào vẫn tồn tại dù phân tích động quan sát được hành vi thật?",
     "options": [
@@ -5558,7 +5488,7 @@
     "explanation": "Một nhánh có điều kiện có thể chưa kích hoạt trong lần chạy. (Nguồn: Phân tích động tr. 5; Giáo trình 2025 tr. 70-71.)"
   },
   {
-    "id": 398,
+    "id": 393,
     "chapter": "Chương 3",
     "question": "Trong mô hình hai VM của slide, máy nào đóng vai trò nạn nhân (victim)?",
     "options": [
@@ -5572,7 +5502,7 @@
     "explanation": "Sơ đồ có Windows Victim và Linux Sniffer. (Nguồn: Phân tích động tr. 6 (sơ đồ).)"
   },
   {
-    "id": 399,
+    "id": 394,
     "chapter": "Chương 3",
     "question": "Cơ chế nhận diện mã tái sử dụng của Intezer Analyze được gọi là gì trong slide?",
     "options": [
@@ -5586,7 +5516,7 @@
     "explanation": "Intezer so khớp các mảnh code với mã đã biết. (Nguồn: Phân tích động tr. 12.)"
   },
   {
-    "id": 400,
+    "id": 395,
     "chapter": "Chương 3",
     "question": "Hạn chế đặc trưng của hooking là gì?",
     "options": [
@@ -5600,7 +5530,7 @@
     "explanation": "API hook có thể làm thay đổi mã và bị integrity checks phát hiện. (Nguồn: Giáo trình 2025 tr. 69.)"
   },
   {
-    "id": 401,
+    "id": 396,
     "chapter": "Chương 3",
     "question": "Trong phân tích dựa trên hypervisor, lớp giám sát nằm ở vị trí nào?",
     "options": [
@@ -5614,7 +5544,7 @@
     "explanation": "Hypervisor giám sát ở mức dưới hệ điều hành. (Nguồn: Giáo trình 2025 tr. 69.)"
   },
   {
-    "id": 402,
+    "id": 397,
     "chapter": "Chương 3",
     "question": "Trong mô hình hai VM của slide, máy nào giữ vai trò sniffer và dịch vụ mạng mô phỏng?",
     "options": [
@@ -5628,7 +5558,7 @@
     "explanation": "Slide xác định Linux là Sniffer trong mạng host-only. (Nguồn: Phân tích động tr. 6 (sơ đồ).)"
   },
   {
-    "id": 403,
+    "id": 398,
     "chapter": "Chương 3",
     "question": "Hạn chế nổi bật của bare-metal được nêu trong giáo trình là gì?",
     "options": [
@@ -5642,7 +5572,7 @@
     "explanation": "Bare-metal yêu cầu kiểm soát chặt vì mẫu thực thi trên máy vật lý. (Nguồn: Giáo trình 2025 tr. 70.)"
   },
   {
-    "id": 404,
+    "id": 399,
     "chapter": "Chương 3",
     "question": "Trong tiến trình phân tích mã độc, phân tích động thường được dùng sau bước nào?",
     "options": [
@@ -5656,7 +5586,7 @@
     "explanation": "Slide nói phân tích động thường sau phân tích tĩnh cơ bản. (Nguồn: Phân tích động tr. 5.)"
   },
   {
-    "id": 405,
+    "id": 400,
     "chapter": "Chương 3",
     "question": "Bare-metal trong phân loại kiến trúc được hiểu là gì?",
     "options": [
@@ -5670,7 +5600,7 @@
     "explanation": "Bare-metal có độ thực nhưng nguy cơ gây hại máy thật rất lớn. (Nguồn: Giáo trình 2025 tr. 70.)"
   },
   {
-    "id": 406,
+    "id": 401,
     "chapter": "Chương 3",
     "question": "Dữ liệu nào thường được quan sát trực tiếp trong phân tích động?",
     "options": [
@@ -5684,7 +5614,7 @@
     "explanation": "Tài liệu liệt kê nhóm host và network indicators khi mẫu thực thi. (Nguồn: Giáo trình 2025 tr. 67-68.)"
   },
   {
-    "id": 407,
+    "id": 402,
     "chapter": "Chương 3",
     "question": "Khác biệt quyết định của phân tích động so với phân tích tĩnh là gì?",
     "options": [
@@ -5698,7 +5628,7 @@
     "explanation": "Phân tích động chạy mẫu trong môi trường cô lập. (Nguồn: Phân tích động tr. 4; Giáo trình 2025 tr. 67.)"
   },
   {
-    "id": 408,
+    "id": 403,
     "chapter": "Chương 3",
     "question": "Nhóm sandbox nào nằm trong các loại hình được slide liệt kê?",
     "options": [
@@ -5712,7 +5642,7 @@
     "explanation": "Slide phân loại các dạng sandbox theo mô hình triển khai/sử dụng. (Nguồn: Phân tích động tr. 7.)"
   },
   {
-    "id": 409,
+    "id": 404,
     "chapter": "Chương 3",
     "question": "Nguy cơ riêng tư nào gắn với sandbox trực tuyến được slide cảnh báo?",
     "options": [
@@ -5726,7 +5656,7 @@
     "explanation": "Slide liệt kê lộ thông tin nhạy cảm là nhược điểm của sandbox. (Nguồn: Phân tích động tr. 8.)"
   },
   {
-    "id": 410,
+    "id": 405,
     "chapter": "Chương 3",
     "question": "Emulation trong phân loại theo kiến trúc mô phỏng trực tiếp những thành phần nào?",
     "options": [
@@ -5740,7 +5670,7 @@
     "explanation": "Emulator mô phỏng hệ thống tính toán, đổi lại hiệu năng và khả năng bị phát hiện. (Nguồn: Giáo trình 2025 tr. 69.)"
   },
   {
-    "id": 411,
+    "id": 406,
     "chapter": "Chương 3",
     "question": "Mục tiêu chính của phân tích động cơ bản so với phân tích tĩnh là gì?",
     "options": [
@@ -5754,7 +5684,7 @@
     "explanation": "Động cơ bản kiểm chứng giả định từ tĩnh bằng quan sát hành vi thực. (Nguồn: Giáo trình 2025 tr. 70.)"
   },
   {
-    "id": 412,
+    "id": 407,
     "chapter": "Chương 3",
     "question": "Theo slide tại thời điểm biên soạn, giới hạn tải lên của Valkyrie là bao nhiêu?",
     "options": [
@@ -5768,7 +5698,7 @@
     "explanation": "Slide ghi giới hạn 150 MB cho Valkyrie. (Nguồn: Phân tích động tr. 11.)"
   },
   {
-    "id": 413,
+    "id": 408,
     "chapter": "Chương 3",
     "question": "Theo slide tại thời điểm biên soạn, giới hạn tải lên của Hybrid Analysis được nêu là bao nhiêu?",
     "options": [
@@ -5782,7 +5712,7 @@
     "explanation": "Đây là số liệu trong tài liệu, không khẳng định giới hạn dịch vụ hiện tại. (Nguồn: Phân tích động tr. 10.)"
   },
   {
-    "id": 414,
+    "id": 409,
     "chapter": "Chương 3",
     "question": "Nếu mẫu chỉ hoạt động khi có Registry key cụ thể mà sandbox thiếu, hệ quả có thể là gì?",
     "options": [
@@ -5796,7 +5726,7 @@
     "explanation": "Môi trường sandbox thiếu điều kiện có thể làm mẫu không bộc lộ hành vi. (Nguồn: Phân tích động tr. 8.)"
   },
   {
-    "id": 415,
+    "id": 410,
     "chapter": "Chương 3",
     "question": "Lựa chọn mạng nào sát với ví dụ lab cô lập trên slide?",
     "options": [
@@ -5810,7 +5740,7 @@
     "explanation": "Slide nêu host-only mode trong môi trường thử nghiệm. (Nguồn: Phân tích động tr. 6 (sơ đồ).)"
   },
   {
-    "id": 416,
+    "id": 411,
     "chapter": "Chương 3",
     "question": "Trong sơ đồ lab Host-only, DNS và gateway của máy Windows được đặt tới địa chỉ nào?",
     "options": [
@@ -5824,7 +5754,7 @@
     "explanation": "Sơ đồ gán DNS và Gateway của Windows về Linux VM. (Nguồn: Phân tích động tr. 6 (sơ đồ).)"
   },
   {
-    "id": 417,
+    "id": 412,
     "chapter": "Chương 3",
     "question": "Loại tệp nào được slide nêu là KHÔNG được Intezer Analyze hỗ trợ?",
     "options": [
@@ -5838,7 +5768,7 @@
     "explanation": "Slide phân biệt executable với tài liệu văn phòng. (Nguồn: Phân tích động tr. 12.)"
   },
   {
-    "id": 418,
+    "id": 413,
     "chapter": "Chương 3",
     "question": "Một mẫu tự phát hiện đang chạy trong VM có thể dẫn tới sai lệch nào?",
     "options": [
@@ -5852,7 +5782,7 @@
     "explanation": "Anti-VM là một rào cản đối với quan sát hành vi. (Nguồn: Phân tích động tr. 8; Giáo trình 2025 tr. 68.)"
   },
   {
-    "id": 419,
+    "id": 414,
     "chapter": "Chương 3",
     "question": "Theo slide, giới hạn tải lên của Intezer Analyze được nêu là bao nhiêu?",
     "options": [
@@ -5866,7 +5796,7 @@
     "explanation": "Giới hạn ghi trong slide là 20 MB (thời điểm soạn). (Nguồn: Phân tích động tr. 12.)"
   },
   {
-    "id": 420,
+    "id": 415,
     "chapter": "Chương 3",
     "question": "Điểm khác nhau giữa dynamic analysis và sandbox là gì?",
     "options": [
@@ -5880,7 +5810,7 @@
     "explanation": "Sandbox là môi trường kiểm soát, phân tích động là hoạt động nghiên cứu khi thực thi. (Nguồn: Phân tích động tr. 7; Giáo trình 2025 tr. 71.)"
   },
   {
-    "id": 421,
+    "id": 416,
     "chapter": "Chương 3",
     "question": "Theo bảng công cụ trong slide, Hybrid Analysis kết hợp những kỹ thuật nào?",
     "options": [
@@ -5894,7 +5824,7 @@
     "explanation": "Slide nêu Hybrid Analysis kết hợp static/dynamic. (Nguồn: Phân tích động tr. 10.)"
   },
   {
-    "id": 422,
+    "id": 417,
     "chapter": "Chương 3",
     "question": "Theo slide, Process Hacker được dùng chính để khảo sát gì?",
     "options": [
@@ -5908,7 +5838,7 @@
     "explanation": "Process Hacker hỗ trợ xem process, service, network, disk. (Nguồn: Phân tích động tr. 23.)"
   },
   {
-    "id": 423,
+    "id": 418,
     "chapter": "Chương 3",
     "question": "Sau khi DLL được nạp vào một tiến trình, khả năng nào là quan trọng đối với phân tích mã độc?",
     "options": [
@@ -5922,7 +5852,7 @@
     "explanation": "Tài liệu mô tả DLL có thể tương tác với bộ nhớ process chủ. (Nguồn: Phân tích động tr. 17.)"
   },
   {
-    "id": 424,
+    "id": 419,
     "chapter": "Chương 3",
     "question": "Trong cú pháp rundll32 trên slide, ký tự nào dùng để gọi export bằng ordinal?",
     "options": [
@@ -5936,7 +5866,7 @@
     "explanation": "Ví dụ: rundll32.exe lab03-02.dll, #1. (Nguồn: Phân tích động tr. 18.)"
   },
   {
-    "id": 425,
+    "id": 420,
     "chapter": "Chương 3",
     "question": "Vì sao một DLL có thể thực thi mã trong DLLMain dù rundll32 báo 'Missing entry'?",
     "options": [
@@ -5950,7 +5880,7 @@
     "explanation": "Sơ đồ mô tả DLL được nạp và DLLMain được gọi trước khi truy xuất hàm export. (Nguồn: Phân tích động tr. 19 (sơ đồ).)"
   },
   {
-    "id": 426,
+    "id": 421,
     "chapter": "Chương 3",
     "question": "Bốn nhóm giám sát chính trong phân tích động cơ bản trên slide là gì?",
     "options": [
@@ -5964,7 +5894,7 @@
     "explanation": "Slide liệt kê process/file system/registry/network monitoring. (Nguồn: Phân tích động tr. 20.)"
   },
   {
-    "id": 427,
+    "id": 422,
     "chapter": "Chương 3",
     "question": "Khi nghi ngờ một DLL được nạp sau lúc khởi động tiến trình, tài liệu gợi ý đối chiếu gì?",
     "options": [
@@ -5978,7 +5908,7 @@
     "explanation": "So sánh runtime DLL và dependency tĩnh để thấy DLL nạp động. (Nguồn: Phân tích động tr. 28.)"
   },
   {
-    "id": 428,
+    "id": 423,
     "chapter": "Chương 3",
     "question": "Nút Verify trong tab Image theo slide có nhiệm vụ gì?",
     "options": [
@@ -5992,7 +5922,7 @@
     "explanation": "Slide nhấn mạnh Verify kiểm tra image trên đĩa, không bảo đảm mã trong memory sạch. (Nguồn: Phân tích động tr. 27.)"
   },
   {
-    "id": 429,
+    "id": 424,
     "chapter": "Chương 3",
     "question": "Công cụ nào hiển thị các DLL được nạp vào một tiến trình từ dòng lệnh theo slide?",
     "options": [
@@ -6006,7 +5936,7 @@
     "explanation": "Listdlls tập trung liệt kê DLL đang nạp. (Nguồn: Behavior Addition tr. 11.)"
   },
   {
-    "id": 430,
+    "id": 425,
     "chapter": "Chương 3",
     "question": "Profiling Events của Procmon liên quan trực tiếp tới loại thông tin nào?",
     "options": [
@@ -6020,7 +5950,7 @@
     "explanation": "Profiling đánh dấu hoạt động tài nguyên của process/thread. (Nguồn: Behavior Addition tr. 17.)"
   },
   {
-    "id": 431,
+    "id": 426,
     "chapter": "Chương 3",
     "question": "Điều gì có thể xảy ra khi Procmon ghi quá nhiều sự kiện vào RAM?",
     "options": [
@@ -6034,7 +5964,7 @@
     "explanation": "Slide lưu ý Procmon có thể gây áp lực bộ nhớ. (Nguồn: Phân tích động tr. 24.)"
   },
   {
-    "id": 432,
+    "id": 427,
     "chapter": "Chương 3",
     "question": "Khi sợ hết RAM trong lúc thu log, tính năng Procmon nào giúp ghi sự kiện xuống đĩa?",
     "options": [
@@ -6048,7 +5978,7 @@
     "explanation": "Backing file cho phép lưu log vào file thay vì chỉ RAM. (Nguồn: Behavior Addition tr. 23.)"
   },
   {
-    "id": 433,
+    "id": 428,
     "chapter": "Chương 3",
     "question": "Nhóm sự kiện Registry Activity của Procmon gồm thao tác nào?",
     "options": [
@@ -6062,7 +5992,7 @@
     "explanation": "Các sự kiện Reg* thuộc registry activity. (Nguồn: Behavior Addition tr. 16.)"
   },
   {
-    "id": 434,
+    "id": 429,
     "chapter": "Chương 3",
     "question": "'History Depth' của Procmon kiểm soát nội dung nào?",
     "options": [
@@ -6076,7 +6006,7 @@
     "explanation": "History Depth giới hạn số mục nhật ký còn lưu. (Nguồn: Behavior Addition tr. 23.)"
   },
   {
-    "id": 435,
+    "id": 430,
     "chapter": "Chương 3",
     "question": "Thứ tự nào khớp sơ đồ chạy rundll32 từ slide?",
     "options": [
@@ -6090,7 +6020,7 @@
     "explanation": "Sơ đồ nhấn mạnh DLLMain xảy ra lúc nạp, trước tìm hàm xuất. (Nguồn: Phân tích động tr. 19 (sơ đồ).)"
   },
   {
-    "id": 436,
+    "id": 431,
     "chapter": "Chương 3",
     "question": "Vì sao Verify ảnh thực thi trên đĩa có thể không đủ khi nghi process hollowing?",
     "options": [
@@ -6104,7 +6034,7 @@
     "explanation": "Slide gợi ý so sánh strings trên đĩa và memory khi image được thay thế. (Nguồn: Phân tích động tr. 27-28.)"
   },
   {
-    "id": 437,
+    "id": 432,
     "chapter": "Chương 3",
     "question": "Dữ liệu nào có thể xem trong phần Threads của Process Explorer?",
     "options": [
@@ -6118,7 +6048,7 @@
     "explanation": "Threads tab hiển thị luồng và hoạt động liên quan. (Nguồn: Phân tích động tr. 27.)"
   },
   {
-    "id": 438,
+    "id": 433,
     "chapter": "Chương 3",
     "question": "Khác nhau giữa kết quả .txt và .csv của Noriben theo slide là gì?",
     "options": [
@@ -6132,7 +6062,7 @@
     "explanation": "Slide mô tả hai đầu ra với cách tổ chức khác nhau. (Nguồn: Phân tích động tr. 25.)"
   },
   {
-    "id": 439,
+    "id": 434,
     "chapter": "Chương 3",
     "question": "Công cụ nào được slide nêu để tự động thử gọi nhiều export của DLL?",
     "options": [
@@ -6146,7 +6076,7 @@
     "explanation": "DLLRunner được dẫn để thử các export function. (Nguồn: Phân tích động tr. 18.)"
   },
   {
-    "id": 440,
+    "id": 435,
     "chapter": "Chương 3",
     "question": "Trong Process Explorer, tab TCP/IP cung cấp thông tin gì?",
     "options": [
@@ -6160,7 +6090,7 @@
     "explanation": "Slide định nghĩa TCP/IP tab về network connection. (Nguồn: Phân tích động tr. 27.)"
   },
   {
-    "id": 441,
+    "id": 436,
     "chapter": "Chương 3",
     "question": "Ưu điểm cụ thể của Noriben khi hỗ trợ Procmon là gì?",
     "options": [
@@ -6174,7 +6104,7 @@
     "explanation": "Noriben giảm nhiễu qua bộ lọc mặc định. (Nguồn: Phân tích động tr. 25.)"
   },
   {
-    "id": 442,
+    "id": 437,
     "chapter": "Chương 3",
     "question": "Đặc điểm nào khiến phân tích DLL độc hại thường khó hơn EXE trong slide?",
     "options": [
@@ -6188,7 +6118,7 @@
     "explanation": "DLL có cơ chế nạp và hàm xuất, không phải executable độc lập. (Nguồn: Phân tích động tr. 17-18.)"
   },
   {
-    "id": 443,
+    "id": 438,
     "chapter": "Chương 3",
     "question": "Procmon có thể tạo bộ lọc theo tập thuộc tính nào?",
     "options": [
@@ -6202,7 +6132,7 @@
     "explanation": "Slide chỉ ra các thuộc tính lọc hành vi runtime. (Nguồn: Behavior Addition tr. 19.)"
   },
   {
-    "id": 444,
+    "id": 439,
     "chapter": "Chương 3",
     "question": "Công cụ Sysinternals nào dùng để liệt kê handle của tiến trình?",
     "options": [
@@ -6216,7 +6146,7 @@
     "explanation": "Handle liệt kê tham chiếu đối tượng kernel của process. (Nguồn: Behavior Addition tr. 12.)"
   },
   {
-    "id": 445,
+    "id": 440,
     "chapter": "Chương 3",
     "question": "Trong Process Explorer, tab Image cung cấp thông tin gì?",
     "options": [
@@ -6230,7 +6160,7 @@
     "explanation": "Image tab hiển thị đường dẫn đến executable image. (Nguồn: Phân tích động tr. 27.)"
   },
   {
-    "id": 446,
+    "id": 441,
     "chapter": "Chương 3",
     "question": "Vì sao một DLL độc hại thường cần tiến trình chủ để chạy?",
     "options": [
@@ -6244,7 +6174,7 @@
     "explanation": "Slide phân tích động nói DLL cần host process và có thể được nạp vào process hợp pháp. (Nguồn: Phân tích động tr. 17.)"
   },
   {
-    "id": 447,
+    "id": 442,
     "chapter": "Chương 3",
     "question": "Nhóm Network Activity trong Procmon ghi lại thành phần nào?",
     "options": [
@@ -6258,7 +6188,7 @@
     "explanation": "Slide mô tả Procmon ghi địa chỉ mạng của TCP và UDP. (Nguồn: Behavior Addition tr. 18.)"
   },
   {
-    "id": 448,
+    "id": 443,
     "chapter": "Chương 3",
     "question": "Nhóm File System Activity của Procmon bao gồm gì?",
     "options": [
@@ -6272,7 +6202,7 @@
     "explanation": "Slide nêu các hoạt động trên file và thư mục. (Nguồn: Behavior Addition tr. 17.)"
   },
   {
-    "id": 449,
+    "id": 444,
     "chapter": "Chương 3",
     "question": "Trong ví dụ rundll32.exe lab03-02.dll, Install, 'Install' đại diện cho gì?",
     "options": [
@@ -6286,7 +6216,7 @@
     "explanation": "Sau dấu phẩy là tên hàm export. (Nguồn: Phân tích động tr. 18.)"
   },
   {
-    "id": 450,
+    "id": 445,
     "chapter": "Chương 3",
     "question": "Process Explorer hỗ trợ xem quan hệ nào giữa các tiến trình?",
     "options": [
@@ -6300,7 +6230,7 @@
     "explanation": "Procexp cung cấp cây quan hệ process. (Nguồn: Phân tích động tr. 26.)"
   },
   {
-    "id": 451,
+    "id": 446,
     "chapter": "Chương 3",
     "question": "Trong cú pháp rundll32, phần 'optional arguments' được truyền cho thành phần nào?",
     "options": [
@@ -6314,7 +6244,7 @@
     "explanation": "Đối số tùy chọn theo slide được truyền vào hàm xuất. (Nguồn: Phân tích động tr. 18.)"
   },
   {
-    "id": 452,
+    "id": 447,
     "chapter": "Chương 3",
     "question": "Lệnh rundll32.exe trong slide dùng để thực hiện thao tác gì?",
     "options": [
@@ -6328,7 +6258,7 @@
     "explanation": "rundll32 là công cụ nạp DLL và gọi entry được chỉ định. (Nguồn: Phân tích động tr. 18.)"
   },
   {
-    "id": 453,
+    "id": 448,
     "chapter": "Chương 3",
     "question": "Ba kiểu sự kiện nào phản ánh hoạt động tạo hoặc khởi chạy thực thể trong Procmon?",
     "options": [
@@ -6342,7 +6272,7 @@
     "explanation": "Các operation Process/Thread giúp thấy tiến trình và luồng mới. (Nguồn: Behavior Addition tr. 21.)"
   },
   {
-    "id": 454,
+    "id": 449,
     "chapter": "Chương 3",
     "question": "Boot Logging của Procmon có lợi ích gì khi phân tích persistence?",
     "options": [
@@ -6356,7 +6286,7 @@
     "explanation": "Boot logging thấy driver, dịch vụ, đăng nhập trước hoặc trong startup. (Nguồn: Behavior Addition tr. 22.)"
   },
   {
-    "id": 455,
+    "id": 450,
     "chapter": "Chương 3",
     "question": "Muốn chỉ xem các DLL hoặc executable được mã độc nạp, nên chọn operation nào trong Procmon?",
     "options": [
@@ -6370,7 +6300,7 @@
     "explanation": "Lọc Load Image để quan sát nạp module. (Nguồn: Behavior Addition tr. 20.)"
   },
   {
-    "id": 456,
+    "id": 451,
     "chapter": "Chương 3",
     "question": "Process Monitor khác Process Explorer nổi bật ở đặc điểm nào?",
     "options": [
@@ -6384,7 +6314,7 @@
     "explanation": "Procmon ghi event; Procexp phục vụ quan sát trạng thái và handles/DLL. (Nguồn: Behavior Addition tr. 13.)"
   },
   {
-    "id": 457,
+    "id": 452,
     "chapter": "Chương 3",
     "question": "Điểm rủi ro của tùy chọn 'Drop Filtered Events' là gì?",
     "options": [
@@ -6398,7 +6328,7 @@
     "explanation": "Slide cảnh báo có thể mất vĩnh viễn bằng chứng ngoài điều kiện lọc. (Nguồn: Behavior Addition tr. 23.)"
   },
   {
-    "id": 458,
+    "id": 453,
     "chapter": "Chương 3",
     "question": "Nhóm Process and Thread Activity của Procmon gồm sự kiện nào?",
     "options": [
@@ -6412,7 +6342,7 @@
     "explanation": "Process/thread events bao gồm tạo/hủy và load image/DLL. (Nguồn: Behavior Addition tr. 18.)"
   },
   {
-    "id": 459,
+    "id": 454,
     "chapter": "Chương 3",
     "question": "Noriben hoạt động cùng công cụ nào để tổng hợp nhật ký hành vi?",
     "options": [
@@ -6426,7 +6356,7 @@
     "explanation": "Noriben là script Python dựa trên Procmon. (Nguồn: Phân tích động tr. 25.)"
   },
   {
-    "id": 460,
+    "id": 455,
     "chapter": "Chương 3",
     "question": "Bộ lọc Procmon nào được slide nhấn mạnh để giảm nhiễu khi theo dõi một mẫu?",
     "options": [
@@ -6440,7 +6370,7 @@
     "explanation": "Ba trường lọc được nêu trực tiếp trên slide. (Nguồn: Phân tích động tr. 24.)"
   },
   {
-    "id": 461,
+    "id": 456,
     "chapter": "Chương 3",
     "question": "Sự khác biệt giữa một handle mở và một hoạt động đọc/ghi trên file được phản ánh ở đâu?",
     "options": [
@@ -6454,7 +6384,7 @@
     "explanation": "Slide so sánh trạng thái handle với event cấp thấp. (Nguồn: Behavior Addition tr. 13.)"
   },
   {
-    "id": 462,
+    "id": 457,
     "chapter": "Chương 3",
     "question": "Trong ví dụ rundll32.exe lab03-02.dll, #1, '#1' biểu thị gì?",
     "options": [
@@ -6468,7 +6398,7 @@
     "explanation": "rundll32 hỗ trợ gọi export theo ordinal. (Nguồn: Phân tích động tr. 18.)"
   },
   {
-    "id": 463,
+    "id": 458,
     "chapter": "Chương 3",
     "question": "Khi đọc một sự kiện CreateFile từ Procmon, kết luận nào là chính xác nhất?",
     "options": [
@@ -6482,7 +6412,7 @@
     "explanation": "CreateFile API có thể dùng để mở tệp cho đọc/ghi, không chỉ tạo file mới. (Nguồn: Behavior Addition tr. 21.)"
   },
   {
-    "id": 464,
+    "id": 459,
     "chapter": "Chương 3",
     "question": "Trong sơ đồ lab, vì sao không nên cấu hình sample truy cập C2 thật khi có thể mô phỏng?",
     "options": [
@@ -6496,7 +6426,7 @@
     "explanation": "Tài liệu đặt ưu tiên cô lập và mô phỏng các kết nối. (Nguồn: Giáo trình 2025 tr. 96.)"
   },
   {
-    "id": 465,
+    "id": 460,
     "chapter": "Chương 3",
     "question": "Cửa sổ 'Packet Details' của Wireshark được dùng chính để làm gì?",
     "options": [
@@ -6510,7 +6440,7 @@
     "explanation": "Slide phân biệt packet list, details và hex. (Nguồn: Phân tích động tr. 31.)"
   },
   {
-    "id": 466,
+    "id": 461,
     "chapter": "Chương 3",
     "question": "Mục đích của so sánh hai Registry snapshot là gì?",
     "options": [
@@ -6524,7 +6454,7 @@
     "explanation": "Regshot chụp hai trạng thái và đối chiếu. (Nguồn: Phân tích động tr. 34.)"
   },
   {
-    "id": 467,
+    "id": 462,
     "chapter": "Chương 3",
     "question": "Thứ tự cấu hình ApateDNS nào khớp slide?",
     "options": [
@@ -6538,7 +6468,7 @@
     "explanation": "Các bước slide đặt máy chủ giả trước lúc chạy mẫu. (Nguồn: Phân tích động tr. 29.)"
   },
   {
-    "id": 468,
+    "id": 463,
     "chapter": "Chương 3",
     "question": "Trong câu lệnh nc -l -p 80, tùy chọn -l mang ý nghĩa gì?",
     "options": [
@@ -6552,7 +6482,7 @@
     "explanation": "-l biểu thị listen mode. (Nguồn: Phân tích động tr. 30.)"
   },
   {
-    "id": 469,
+    "id": 464,
     "chapter": "Chương 3",
     "question": "Sự kiện nào gần nhất biểu thị khả năng tải thêm payload qua mạng?",
     "options": [
@@ -6566,7 +6496,7 @@
     "explanation": "Trao đổi dữ liệu mạng có thể liên quan tải payload hoặc exfiltration, cần đối chiếu. (Nguồn: Giáo trình 2025 tr. 78.)"
   },
   {
-    "id": 470,
+    "id": 465,
     "chapter": "Chương 3",
     "question": "Vùng Hex trong Wireshark khác Packet Listing ở điểm nào?",
     "options": [
@@ -6580,7 +6510,7 @@
     "explanation": "Hai vùng có vai trò byte view và packet list. (Nguồn: Phân tích động tr. 31.)"
   },
   {
-    "id": 471,
+    "id": 466,
     "chapter": "Chương 3",
     "question": "Vì sao mẫu có thể kết nối tới listener Netcat thay vì C2 thật trong lab?",
     "options": [
@@ -6594,7 +6524,7 @@
     "explanation": "Slide mô tả dùng DNS giả chuyển hướng lưu lượng sang listener nội bộ. (Nguồn: Phân tích động tr. 29-30.)"
   },
   {
-    "id": 472,
+    "id": 467,
     "chapter": "Chương 3",
     "question": "Mục đích phân tích an toàn khi bật INETSim thay cho kết nối C2 thật là gì?",
     "options": [
@@ -6608,7 +6538,7 @@
     "explanation": "Giả lập phản hồi mạng giúp thu dấu vết mà không kết nối server thật. (Nguồn: Phân tích động tr. 32.)"
   },
   {
-    "id": 473,
+    "id": 468,
     "chapter": "Chương 3",
     "question": "Đâu là nhóm dịch vụ được INETSim hỗ trợ theo slide?",
     "options": [
@@ -6622,7 +6552,7 @@
     "explanation": "Slide liệt kê trực tiếp các giao thức mô phỏng. (Nguồn: Phân tích động tr. 32.)"
   },
   {
-    "id": 474,
+    "id": 469,
     "chapter": "Chương 3",
     "question": "Nếu Linux VM không có DNS server trong ví dụ trên slide, bước truy cập C2 thường dừng ở đâu?",
     "options": [
@@ -6636,7 +6566,7 @@
     "explanation": "Sơ đồ cho thấy không có DNS thì domain không được resolve. (Nguồn: Phân tích động tr. 33 (sơ đồ).)"
   },
   {
-    "id": 475,
+    "id": 470,
     "chapter": "Chương 3",
     "question": "Khi INETSim chạy trong Linux VM theo sơ đồ, mẫu có thể thực hiện tiếp hành động nào?",
     "options": [
@@ -6650,7 +6580,7 @@
     "explanation": "INETSim cho mẫu phản hồi DNS/HTTP trong mạng thí nghiệm. (Nguồn: Phân tích động tr. 33 (sơ đồ).)"
   },
   {
-    "id": 476,
+    "id": 471,
     "chapter": "Chương 3",
     "question": "Netcat ở listen mode sử dụng lựa chọn nào để chỉ định cổng trong ví dụ?",
     "options": [
@@ -6664,7 +6594,7 @@
     "explanation": "Trong ví dụ nc -l -p 80, -l là listen, -p chọn port. (Nguồn: Phân tích động tr. 30.)"
   },
   {
-    "id": 477,
+    "id": 472,
     "chapter": "Chương 3",
     "question": "Trong Wireshark, thao tác nào cho phép xem nội dung phiên TCP như slide?",
     "options": [
@@ -6678,7 +6608,7 @@
     "explanation": "Follow TCP Stream ghép dữ liệu phiên TCP để phân tích. (Nguồn: Phân tích động tr. 31.)"
   },
   {
-    "id": 478,
+    "id": 473,
     "chapter": "Chương 3",
     "question": "ApateDNS trong mô hình phân tích động có chức năng chính nào?",
     "options": [
@@ -6692,7 +6622,7 @@
     "explanation": "ApateDNS đáp ứng DNS bằng IP kiểm soát. (Nguồn: Phân tích động tr. 29.)"
   },
   {
-    "id": 479,
+    "id": 474,
     "chapter": "Chương 3",
     "question": "Phân biệt Regshot với Wireshark theo đối tượng quan sát là gì?",
     "options": [
@@ -6706,7 +6636,7 @@
     "explanation": "Mỗi công cụ giám sát nhóm artefact riêng. (Nguồn: Phân tích động tr. 31, 34.)"
   },
   {
-    "id": 480,
+    "id": 475,
     "chapter": "Chương 3",
     "question": "Sự kiện nào là Network Indicator hơn là Host Indicator?",
     "options": [
@@ -6720,7 +6650,7 @@
     "explanation": "Tên miền và IP/C2 là dấu hiệu mạng; file/Registry/process là dấu hiệu máy chủ. (Nguồn: Giáo trình 2025 tr. 67-68, 78.)"
   },
   {
-    "id": 481,
+    "id": 476,
     "chapter": "Chương 3",
     "question": "Dịch vụ nào được giáo trình nêu là tra cứu lịch sử IP bị báo cáo lạm dụng?",
     "options": [
@@ -6734,7 +6664,7 @@
     "explanation": "AbuseIPDB dùng báo cáo về địa chỉ IP. (Nguồn: Giáo trình 2025 tr. 78.)"
   },
   {
-    "id": 482,
+    "id": 477,
     "chapter": "Chương 3",
     "question": "Trong Network Activities của giáo trình, một địa chỉ IP nghi vấn nên được xử lý thế nào?",
     "options": [
@@ -6748,7 +6678,7 @@
     "explanation": "Giáo trình gợi ý VirusTotal, IPVoid, AbuseIPDB, không suy đoán chỉ từ IP. (Nguồn: Giáo trình 2025 tr. 78.)"
   },
   {
-    "id": 483,
+    "id": 478,
     "chapter": "Chương 3",
     "question": "Một phần mềm cần khởi tạo DNS giả và bắt lưu lượng, cặp công cụ nào phù hợp nhất theo slide?",
     "options": [
@@ -6762,7 +6692,7 @@
     "explanation": "ApateDNS đáp DNS giả, Wireshark bắt gói. (Nguồn: Phân tích động tr. 29, 31.)"
   },
   {
-    "id": 484,
+    "id": 479,
     "chapter": "Chương 3",
     "question": "Theo slide, ApateDNS lắng nghe truy vấn DNS trên cổng nào?",
     "options": [
@@ -6776,7 +6706,7 @@
     "explanation": "Mô tả công cụ nói lắng nghe UDP 53. (Nguồn: Phân tích động tr. 29.)"
   },
   {
-    "id": 485,
+    "id": 480,
     "chapter": "Chương 3",
     "question": "INETSim được slide mô tả là giải pháp loại nào?",
     "options": [
@@ -6790,7 +6720,7 @@
     "explanation": "INETSim giả lập DNS, HTTP(S), FTP, IRC, SMTP. (Nguồn: Phân tích động tr. 32.)"
   },
   {
-    "id": 486,
+    "id": 481,
     "chapter": "Chương 3",
     "question": "Sau khi mẫu thực thi theo quy trình của slide, Regshot được dùng tiếp ra sao?",
     "options": [
@@ -6804,7 +6734,7 @@
     "explanation": "Second shot được chụp lúc dừng giám sát. (Nguồn: Phân tích động tr. 34-35.)"
   },
   {
-    "id": 487,
+    "id": 482,
     "chapter": "Chương 3",
     "question": "Các cơ chế IPC được giáo trình gợi ý kiểm tra trong Process Activities là gì?",
     "options": [
@@ -6818,7 +6748,7 @@
     "explanation": "Pipes/sockets/shared memory trao đổi dữ liệu giữa các process. (Nguồn: Giáo trình 2025 tr. 77.)"
   },
   {
-    "id": 488,
+    "id": 483,
     "chapter": "Chương 3",
     "question": "Bốn nhóm hành vi trong sơ đồ tổng quan phân tích động gồm gì?",
     "options": [
@@ -6832,7 +6762,7 @@
     "explanation": "Sơ đồ nhánh sandbox theo bốn nhóm hành vi runtime. (Nguồn: Giáo trình 2025 tr. 72-73 (sơ đồ).)"
   },
   {
-    "id": 489,
+    "id": 484,
     "chapter": "Chương 3",
     "question": "Pha nào của quy trình bốn pha dành để tổng hợp kết quả và tài liệu hóa?",
     "options": [
@@ -6846,7 +6776,7 @@
     "explanation": "Pha 4 phục vụ phân tích kết quả và ghi nhận. (Nguồn: Behavior Addition tr. 4.)"
   },
   {
-    "id": 490,
+    "id": 485,
     "chapter": "Chương 3",
     "question": "Đối tượng nào cần kiểm tra để tìm persistence theo nhóm Process/Service Activities?",
     "options": [
@@ -6860,7 +6790,7 @@
     "explanation": "Task Scheduler và services là cơ chế bám trụ phổ biến. (Nguồn: Giáo trình 2025 tr. 77.)"
   },
   {
-    "id": 491,
+    "id": 486,
     "chapter": "Chương 3",
     "question": "Khi chưa có báo cáo AV đầy đủ, quy trình giáo trình khuyến nghị làm gì?",
     "options": [
@@ -6874,7 +6804,7 @@
     "explanation": "Có thể phân tích động và map hành vi thu được với ATT&amp;CK. (Nguồn: Giáo trình 2025 tr. 75-76.)"
   },
   {
-    "id": 492,
+    "id": 487,
     "chapter": "Chương 3",
     "question": "Ba API nào được giáo trình nêu là chỉ báo đáng kiểm tra trong kỹ thuật tiêm mã tiến trình?",
     "options": [
@@ -6888,7 +6818,7 @@
     "explanation": "Các API cấp phát/ghi và tạo remote thread liên quan tiêm mã. (Nguồn: Giáo trình 2025 tr. 77.)"
   },
   {
-    "id": 493,
+    "id": 488,
     "chapter": "Chương 3",
     "question": "Trong nhóm File Activities, dấu hiệu nào đáng phân tích theo giáo trình?",
     "options": [
@@ -6902,7 +6832,7 @@
     "explanation": "Giáo trình ưu tiên đường dẫn có thể liên quan lưu trú hay staging. (Nguồn: Giáo trình 2025 tr. 80-81.)"
   },
   {
-    "id": 494,
+    "id": 489,
     "chapter": "Chương 3",
     "question": "Phần Process Activities cần kiểm tra thao tác nào để phát hiện tiến trình mới?",
     "options": [
@@ -6916,7 +6846,7 @@
     "explanation": "CreateProcess là API tạo tiến trình, khác TerminateProcess. (Nguồn: Giáo trình 2025 tr. 77.)"
   },
   {
-    "id": 495,
+    "id": 490,
     "chapter": "Chương 3",
     "question": "Khi đối chiếu kết quả VirusTotal với MITRE ATT&amp;CK, nhận định đúng là gì?",
     "options": [
@@ -6930,7 +6860,7 @@
     "explanation": "Giáo trình yêu cầu tra technique thường gặp rồi kiểm chứng trên mẫu. (Nguồn: Giáo trình 2025 tr. 75.)"
   },
   {
-    "id": 496,
+    "id": 491,
     "chapter": "Chương 3",
     "question": "Một mẫu tự xóa file thực thi sau thời gian chờ theo ví dụ giáo trình thuộc nhóm nào?",
     "options": [
@@ -6944,7 +6874,7 @@
     "explanation": "Ví dụ chạy cmd ping rồi Del, phối hợp tiến trình và thao tác file. (Nguồn: Giáo trình 2025 tr. 78, 81.)"
   },
   {
-    "id": 497,
+    "id": 492,
     "chapter": "Chương 3",
     "question": "Trong Baseline, thao tác nào giúp khôi phục môi trường giữa các lượt thử?",
     "options": [
@@ -6958,7 +6888,7 @@
     "explanation": "Clean snapshot là điểm quay lại nhất quán. (Nguồn: Behavior Addition tr. 6; Phân tích động tr. 35.)"
   },
   {
-    "id": 498,
+    "id": 493,
     "chapter": "Chương 3",
     "question": "Theo slide, những pha nào thường được lặp nhiều lần trước kết luận cuối?",
     "options": [
@@ -6972,7 +6902,7 @@
     "explanation": "Slide nói lặp Pre-Execution, Post-Execution, Analyze &amp; Document. (Nguồn: Behavior Addition tr. 4.)"
   },
   {
-    "id": 499,
+    "id": 494,
     "chapter": "Chương 3",
     "question": "Nếu kết quả chưa đủ, sơ đồ bốn pha yêu cầu trở về bước nào trước một vòng thử tiếp?",
     "options": [
@@ -6986,7 +6916,7 @@
     "explanation": "Sơ đồ lặp lại từ phân tích về baseline chuẩn. (Nguồn: Behavior Addition tr. 5 (sơ đồ).)"
   },
   {
-    "id": 500,
+    "id": 495,
     "chapter": "Chương 3",
     "question": "Nhóm Registry Activities hướng tới việc so sánh gì?",
     "options": [
@@ -7000,7 +6930,7 @@
     "explanation": "Registry activity phân biệt keys và values thay đổi. (Nguồn: Giáo trình 2025 tr. 79.)"
   },
   {
-    "id": 501,
+    "id": 496,
     "chapter": "Chương 3",
     "question": "Kết luận nào đúng về kết quả phân tích động sau một lần chạy ngắn?",
     "options": [
@@ -7014,7 +6944,7 @@
     "explanation": "Giáo trình lưu ý thời gian, điều kiện và anti-analysis có thể bỏ lỡ hành vi. (Nguồn: Giáo trình 2025 tr. 70-71.)"
   },
   {
-    "id": 502,
+    "id": 497,
     "chapter": "Chương 3",
     "question": "Phần Process Activities kiểm tra thao tác nào khi nghi mã độc kết thúc tiến trình bảo mật?",
     "options": [
@@ -7028,7 +6958,7 @@
     "explanation": "TerminateProcess được gợi ý để phát hiện kết thúc tiến trình. (Nguồn: Giáo trình 2025 tr. 77.)"
   },
   {
-    "id": 503,
+    "id": 498,
     "chapter": "Chương 3",
     "question": "Quy trình bốn pha trong slide Behavior Addition bắt đầu bằng pha nào?",
     "options": [
@@ -7042,7 +6972,7 @@
     "explanation": "Pha đầu tiên là tạo trạng thái chuẩn Baseline. (Nguồn: Behavior Addition tr. 4.)"
   },
   {
-    "id": 504,
+    "id": 499,
     "chapter": "Chương 3",
     "question": "Trong quy trình slide phân tích động tr. 35, bước nào phải diễn ra trước lần thực thi để có cơ sở so sánh Registry?",
     "options": [
@@ -7056,7 +6986,7 @@
     "explanation": "Snapshot đầu của Registry cần có trước chạy mẫu. (Nguồn: Phân tích động tr. 35 (sơ đồ).)"
   },
   {
-    "id": 505,
+    "id": 500,
     "chapter": "Chương 3",
     "question": "Pha nào của quy trình bốn pha chuẩn bị môi trường trước khi chạy mẫu?",
     "options": [
@@ -7070,7 +7000,7 @@
     "explanation": "Pre-Execution là giai đoạn chuẩn bị trước thực thi. (Nguồn: Behavior Addition tr. 4-6.)"
   },
   {
-    "id": 506,
+    "id": 501,
     "chapter": "Chương 3",
     "question": "Bước dừng giám sát trong sơ đồ sử dụng công cụ nào?",
     "options": [
@@ -7084,7 +7014,7 @@
     "explanation": "Sau run, slide yêu cầu dừng Noriben/INETSim/Wireshark rồi chụp Regshot lần 2. (Nguồn: Phân tích động tr. 35.)"
   },
   {
-    "id": 507,
+    "id": 502,
     "chapter": "Chương 3",
     "question": "Theo quy trình trên slide, việc chuyển mẫu vào VM nên thực hiện khi nào?",
     "options": [
@@ -7098,7 +7028,7 @@
     "explanation": "Slide liệt kê VM/công cụ/snapshot trước đưa mẫu vào và bật giám sát. (Nguồn: Behavior Addition tr. 6.)"
   },
   {
-    "id": 508,
+    "id": 503,
     "chapter": "Chương 3",
     "question": "Pha nào trong quy trình bốn pha thu thập và xử lý trạng thái sau lần chạy?",
     "options": [
@@ -7112,7 +7042,7 @@
     "explanation": "Post-Execution nối sau phiên chạy và trước pha tổng hợp phân tích. (Nguồn: Behavior Addition tr. 4-5 (sơ đồ).)"
   },
   {
-    "id": 509,
+    "id": 504,
     "chapter": "Chương 3",
     "question": "Trong sơ đồ quy trình ở slide tr.35, Wireshark được chạy ở thời điểm nào?",
     "options": [
@@ -7126,7 +7056,7 @@
     "explanation": "Bật công cụ capture trước khi chạy mẫu để thu sự kiện từ đầu. (Nguồn: Phân tích động tr. 35 (sơ đồ).)"
   },
   {
-    "id": 510,
+    "id": 505,
     "chapter": "Chương 3",
     "question": "Theo ví dụ phân tích anti-debug trong giáo trình, cờ BeingDebugged bằng 1 thường biểu thị gì?",
     "options": [
@@ -7140,7 +7070,7 @@
     "explanation": "Ví dụ đặt BeingDebugged=0 để che việc đang debug. (Nguồn: Giáo trình 2025 tr. 91.)"
   },
   {
-    "id": 511,
+    "id": 506,
     "chapter": "Chương 3",
     "question": "Trong ví dụ giáo trình, cờ BeingDebugged nằm trong cấu trúc nào?",
     "options": [
@@ -7154,7 +7084,7 @@
     "explanation": "BeingDebugged thuộc Process Environment Block của tiến trình. (Nguồn: Giáo trình 2025 tr. 91.)"
   },
   {
-    "id": 512,
+    "id": 507,
     "chapter": "Chương 3",
     "question": "Trong ba nhóm lẩn trốn của sơ đồ giáo trình, nhóm nào liên quan việc thao túng luồng điều khiển để thoát giám sát?",
     "options": [
@@ -7168,7 +7098,7 @@
     "explanation": "Sơ đồ anti-debugger có nhánh debugger escaping riêng. (Nguồn: Giáo trình 2025 tr. 87 (sơ đồ).)"
   },
   {
-    "id": 513,
+    "id": 508,
     "chapter": "Chương 3",
     "question": "Phương thức gỡ lỗi nào đặt quyền kiểm soát trước entry point của chương trình?",
     "options": [
@@ -7182,7 +7112,7 @@
     "explanation": "Start under debugger giúp dừng trước entry point. (Nguồn: Giáo trình 2025 tr. 85.)"
   },
   {
-    "id": 514,
+    "id": 509,
     "chapter": "Chương 3",
     "question": "Stepping-over tại một lời gọi hàm có tác động như thế nào?",
     "options": [
@@ -7196,7 +7126,7 @@
     "explanation": "Step-over thực thi lời gọi và dừng ở luồng chính khi phù hợp. (Nguồn: Giáo trình 2025 tr. 85-86.)"
   },
   {
-    "id": 515,
+    "id": 510,
     "chapter": "Chương 3",
     "question": "Debugger kiểu source-level khác assembly-level ở đâu?",
     "options": [
@@ -7210,7 +7140,7 @@
     "explanation": "Giáo trình phân biệt dựa theo mức biểu diễn mã. (Nguồn: Giáo trình 2025 tr. 83.)"
   },
   {
-    "id": 516,
+    "id": 511,
     "chapter": "Chương 3",
     "question": "Conditional breakpoint khác breakpoint thông thường ở chỗ nào?",
     "options": [
@@ -7224,7 +7154,7 @@
     "explanation": "Conditional breakpoint kiểm tra điều kiện trên biến hoặc tham số. (Nguồn: Giáo trình 2025 tr. 86.)"
   },
   {
-    "id": 517,
+    "id": 512,
     "chapter": "Chương 3",
     "question": "Debugger hỗ trợ người phân tích theo dõi trực tiếp yếu tố nào?",
     "options": [
@@ -7238,7 +7168,7 @@
     "explanation": "Giáo trình mô tả khả năng quan sát và sửa trạng thái runtime. (Nguồn: Giáo trình 2025 tr. 82.)"
   },
   {
-    "id": 518,
+    "id": 513,
     "chapter": "Chương 3",
     "question": "Hàm nào được giáo trình nêu để đo thời gian nhằm nhận diện độ trễ do debugger?",
     "options": [
@@ -7252,7 +7182,7 @@
     "explanation": "Timing detection xem chênh lệch thời gian do debugger. (Nguồn: Giáo trình 2025 tr. 52.)"
   },
   {
-    "id": 519,
+    "id": 514,
     "chapter": "Chương 3",
     "question": "Anti-debugging dựa trên exceptions thường tận dụng hiện tượng nào?",
     "options": [
@@ -7266,7 +7196,7 @@
     "explanation": "Đường đi xử lý exception có thể bộc lộ sự giám sát. (Nguồn: Giáo trình 2025 tr. 52.)"
   },
   {
-    "id": 520,
+    "id": 515,
     "chapter": "Chương 3",
     "question": "Hạn chế thường gặp của conditional breakpoint là gì?",
     "options": [
@@ -7280,7 +7210,7 @@
     "explanation": "Debugger có thể chậm khi kiểm tra điều kiện thường xuyên. (Nguồn: Giáo trình 2025 tr. 86.)"
   },
   {
-    "id": 521,
+    "id": 516,
     "chapter": "Chương 3",
     "question": "Stepping-into tại một lời gọi hàm có tác động như thế nào?",
     "options": [
@@ -7294,7 +7224,7 @@
     "explanation": "Step-into dùng khi cần nghiên cứu chi tiết logic hàm. (Nguồn: Giáo trình 2025 tr. 85-86.)"
   },
   {
-    "id": 522,
+    "id": 517,
     "chapter": "Chương 3",
     "question": "Memory dumping trong phân tích động nâng cao có ý nghĩa gì?",
     "options": [
@@ -7308,7 +7238,7 @@
     "explanation": "Bản dump có thể chứa dữ liệu chỉ hiện diện khi runtime. (Nguồn: Giáo trình 2025 tr. 82.)"
   },
   {
-    "id": 523,
+    "id": 518,
     "chapter": "Chương 3",
     "question": "IDAPython có công dụng gì trong bối cảnh IDA Pro?",
     "options": [
@@ -7322,7 +7252,7 @@
     "explanation": "IDAPython là giao diện lập trình mở rộng trong IDA. (Nguồn: Giáo trình 2025 tr. 82.)"
   },
   {
-    "id": 524,
+    "id": 519,
     "chapter": "Chương 3",
     "question": "Trong phân loại anti-debug của giáo trình, nhóm timing-based detection dựa trên gì?",
     "options": [
@@ -7336,7 +7266,7 @@
     "explanation": "Các hàm đo thời gian kiểm tra tác động của debugger. (Nguồn: Giáo trình 2025 tr. 88-89.)"
   },
   {
-    "id": 525,
+    "id": 520,
     "chapter": "Chương 3",
     "question": "Kỹ thuật stepping có bản chất nào?",
     "options": [
@@ -7350,7 +7280,7 @@
     "explanation": "Stepping thực hiện code theo từng bước. (Nguồn: Giáo trình 2025 tr. 82, 85.)"
   },
   {
-    "id": 526,
+    "id": 521,
     "chapter": "Chương 3",
     "question": "Điểm phân biệt phân tích động nâng cao với cơ bản trong giáo trình là gì?",
     "options": [
@@ -7364,7 +7294,7 @@
     "explanation": "Advanced dynamic analysis giám sát từng lệnh và state. (Nguồn: Giáo trình 2025 tr. 81-82.)"
   },
   {
-    "id": 527,
+    "id": 522,
     "chapter": "Chương 3",
     "question": "Trong phân tích động nâng cao, breakpoint dùng để làm gì?",
     "options": [
@@ -7378,7 +7308,7 @@
     "explanation": "Breakpoint đặt điểm dừng tại địa chỉ/lệnh cụ thể. (Nguồn: Giáo trình 2025 tr. 84, 86.)"
   },
   {
-    "id": 528,
+    "id": 523,
     "chapter": "Chương 3",
     "question": "Tracing khác stepping chủ yếu ở mục tiêu nào?",
     "options": [
@@ -7392,7 +7322,7 @@
     "explanation": "Tracing phục vụ tái dựng chuỗi đã chạy, stepping đi từng lệnh. (Nguồn: Giáo trình 2025 tr. 82.)"
   },
   {
-    "id": 529,
+    "id": 524,
     "chapter": "Chương 3",
     "question": "Kỹ thuật anti-debug kiểm tra process parent thường nhằm nhận diện điều gì?",
     "options": [
@@ -7406,7 +7336,7 @@
     "explanation": "Tài liệu mô tả phát hiện debugger từ môi trường và cấu trúc tiến trình. (Nguồn: Giáo trình 2025 tr. 88-89.)"
   },
   {
-    "id": 530,
+    "id": 525,
     "chapter": "Chương 3",
     "question": "Khi kết quả IsDebuggerPresent được lưu trong EAX, lệnh 'test eax, eax' có vai trò nào?",
     "options": [
@@ -7420,7 +7350,7 @@
     "explanation": "test eax,eax thường đặt cờ cho nhánh dựa trên giá trị trả về. (Nguồn: Giáo trình 2025 tr. 91.)"
   },
   {
-    "id": 531,
+    "id": 526,
     "chapter": "Chương 3",
     "question": "Trong phân loại chống phân tích của giáo trình, 'anti-VM' khác 'anti-debugging' ở chỗ nào?",
     "options": [
@@ -7434,7 +7364,7 @@
     "explanation": "Hai nhóm né phân tích có đối tượng giám sát khác nhau. (Nguồn: Giáo trình 2025 tr. 68, 93-94.)"
   },
   {
-    "id": 532,
+    "id": 527,
     "chapter": "Chương 3",
     "question": "Kỹ thuật anti-debug kiểm tra các lệnh INT3 có liên quan nhất tới gì?",
     "options": [
@@ -7448,7 +7378,7 @@
     "explanation": "INT3 là software interrupt dùng bởi breakpoints. (Nguồn: Giáo trình 2025 tr. 88.)"
   },
   {
-    "id": 533,
+    "id": 528,
     "chapter": "Chương 3",
     "question": "IsDebuggerPresent được malware dùng cho mục đích nào?",
     "options": [
@@ -7462,7 +7392,7 @@
     "explanation": "IsDebuggerPresent là API kiểm tra sự hiện diện debugger. (Nguồn: Giáo trình 2025 tr. 52, 91.)"
   },
   {
-    "id": 534,
+    "id": 529,
     "chapter": "Chương 3",
     "question": "Nhóm thanh ghi nào được nêu khi phát hiện hardware breakpoint?",
     "options": [
@@ -7476,7 +7406,7 @@
     "explanation": "Debug registers DR0-DR7 liên quan hardware breakpoints. (Nguồn: Giáo trình 2025 tr. 52.)"
   },
   {
-    "id": 535,
+    "id": 530,
     "chapter": "Chương 3",
     "question": "Vì sao debugger kernel thường cần máy khác làm máy điều khiển?",
     "options": [
@@ -7490,7 +7420,7 @@
     "explanation": "Dừng kernel làm hệ thống đích khó tự vận hành debugger. (Nguồn: Giáo trình 2025 tr. 83.)"
   },
   {
-    "id": 536,
+    "id": 531,
     "chapter": "Chương 3",
     "question": "Khác biệt thực tế của kernel-mode debugging so với user-mode trong giáo trình là gì?",
     "options": [
@@ -7504,7 +7434,7 @@
     "explanation": "Kernel debugger thường tách hệ thống điều khiển và hệ thống đích. (Nguồn: Giáo trình 2025 tr. 83.)"
   },
   {
-    "id": 537,
+    "id": 532,
     "chapter": "Chương 3",
     "question": "Rủi ro khi lạm dụng step-over là gì?",
     "options": [
@@ -7518,7 +7448,7 @@
     "explanation": "Giáo trình lưu ý step-over có thể bỏ sót hoặc mất điều khiển với non-returning calls. (Nguồn: Giáo trình 2025 tr. 86.)"
   },
   {
-    "id": 538,
+    "id": 533,
     "chapter": "Chương 3",
     "question": "FindWindow được giáo trình liên hệ tới kỹ thuật anti-debug nào?",
     "options": [
@@ -7532,7 +7462,7 @@
     "explanation": "FindWindow có thể nhận diện debugger qua cửa sổ. (Nguồn: Giáo trình 2025 tr. 52.)"
   },
   {
-    "id": 539,
+    "id": 534,
     "chapter": "Chương 3",
     "question": "Vì sao phân tích mã độc thường dùng debugger cấp độ assembly?",
     "options": [
@@ -7546,7 +7476,7 @@
     "explanation": "Assembly debugger cho phép khảo sát mã máy không có source. (Nguồn: Giáo trình 2025 tr. 83.)"
   },
   {
-    "id": 540,
+    "id": 535,
     "chapter": "Chương 3",
     "question": "Nhận định nào đúng về kỹ thuật thay đổi nhánh trong debugger để khảo sát anti-debug?",
     "options": [
@@ -7560,7 +7490,7 @@
     "explanation": "Giáo trình mô tả patching để khảo sát nhánh nhưng cũng nhấn mạnh trách nhiệm kiểm soát mẫu. (Nguồn: Giáo trình 2025 tr. 91-92, 96-100.)"
   },
   {
-    "id": 541,
+    "id": 536,
     "chapter": "Chương 3",
     "question": "ScyllaHide trong giáo trình được giới thiệu theo vai trò nào?",
     "options": [
@@ -7574,7 +7504,7 @@
     "explanation": "ScyllaHide phục vụ nghiên cứu anti-debug trong môi trường kiểm soát. (Nguồn: Giáo trình 2025 tr. 82.)"
   },
   {
-    "id": 542,
+    "id": 537,
     "chapter": "Chương 3",
     "question": "Phương thức gỡ lỗi nào phù hợp khi cần quan sát tiến trình đã chạy?",
     "options": [
@@ -7588,7 +7518,7 @@
     "explanation": "Debugger có thể attach để kiểm soát tiến trình đang hoạt động. (Nguồn: Giáo trình 2025 tr. 85.)"
   },
   {
-    "id": 543,
+    "id": 538,
     "chapter": "Chương 3",
     "question": "Hành vi nào là anti-debugging dựa trên kiểm tra tính toàn vẹn mã?",
     "options": [
@@ -7602,7 +7532,7 @@
     "explanation": "Mã độc có thể kiểm tra mã bị sửa do breakpoint/patching. (Nguồn: Giáo trình 2025 tr. 52.)"
   },
   {
-    "id": 544,
+    "id": 539,
     "chapter": "Chương 3",
     "question": "Điều nào mô tả đúng giá trị và hạn chế của phân tích động nâng cao?",
     "options": [
@@ -7616,7 +7546,7 @@
     "explanation": "Nâng cao cung cấp nhiều dữ liệu runtime nhưng có chi phí và rủi ro. (Nguồn: Giáo trình 2025 tr. 81-82.)"
   },
   {
-    "id": 545,
+    "id": 540,
     "chapter": "Chương 3",
     "question": "Đối với thiết bị IoT/SCADA thật, yêu cầu nào được giáo trình nhấn mạnh trước thử nghiệm?",
     "options": [
@@ -7630,7 +7560,7 @@
     "explanation": "Không kiểm thử hạ tầng thật khi chưa được cho phép. (Nguồn: Giáo trình 2025 tr. 98.)"
   },
   {
-    "id": 546,
+    "id": 541,
     "chapter": "Chương 3",
     "question": "Vì sao rủi ro kỹ thuật của phân tích động lớn hơn phân tích tĩnh?",
     "options": [
@@ -7644,7 +7574,7 @@
     "explanation": "Thực thi mẫu có nguy cơ tác động môi trường, nên cần cô lập. (Nguồn: Giáo trình 2025 tr. 95-96.)"
   },
   {
-    "id": 547,
+    "id": 542,
     "chapter": "Chương 3",
     "question": "Khi thấy dấu hiệu mã độc thoát VM hoặc lan ngoài dự kiến, phản ứng đúng là gì?",
     "options": [
@@ -7658,7 +7588,7 @@
     "explanation": "Sự cố bất thường phải được báo cáo và xử lý ngay. (Nguồn: Giáo trình 2025 tr. 99.)"
   },
   {
-    "id": 548,
+    "id": 543,
     "chapter": "Chương 3",
     "question": "Mẫu đã thu được từ môi trường phân tích có thể tải lên dịch vụ công khai khi nào?",
     "options": [
@@ -7672,7 +7602,7 @@
     "explanation": "Giáo trình cảnh báo upload mẫu/log/artefact có thể gây phát tán. (Nguồn: Giáo trình 2025 tr. 97.)"
   },
   {
-    "id": 549,
+    "id": 544,
     "chapter": "Chương 3",
     "question": "Trong các thí nghiệm phục vụ bài học, việc ping/quét tới IP ngoài phạm vi lab không được phép vì sao?",
     "options": [
@@ -7686,7 +7616,7 @@
     "explanation": "Giáo trình giới hạn các hành động mạng trong phạm vi đã phê duyệt. (Nguồn: Giáo trình 2025 tr. 98.)"
   },
   {
-    "id": 550,
+    "id": 545,
     "chapter": "Chương 3",
     "question": "Trường hợp ransomware trong VM mã hóa thư mục chia sẻ với host cho thấy điều gì?",
     "options": [
@@ -7700,7 +7630,7 @@
     "explanation": "Ví dụ đạo đức minh họa nguy cơ lây qua shared folders. (Nguồn: Giáo trình 2025 tr. 96.)"
   },
   {
-    "id": 551,
+    "id": 546,
     "chapter": "Chương 3",
     "question": "Khi mẫu tạo payload thứ hai trong sandbox, xử lý nào đúng theo bảng đạo đức?",
     "options": [
@@ -7714,7 +7644,7 @@
     "explanation": "Bảng 3.3 coi việc lưu có kiểm soát và không chạy ngoài lab là đúng. (Nguồn: Giáo trình 2025 tr. 100.)"
   },
   {
-    "id": 552,
+    "id": 547,
     "chapter": "Chương 3",
     "question": "Một kết luận về malware chỉ dựa trên một phiên chạy phải được trình bày thế nào?",
     "options": [
@@ -7728,7 +7658,7 @@
     "explanation": "Báo cáo trung thực, không suy diễn quá mức chứng cứ. (Nguồn: Giáo trình 2025 tr. 99.)"
   },
   {
-    "id": 553,
+    "id": 548,
     "chapter": "Chương 3",
     "question": "Nếu phát hiện một botnet còn hoạt động, giải pháp nào phù hợp theo bảng 3.3?",
     "options": [
@@ -7742,7 +7672,7 @@
     "explanation": "Bảng 3.3 khuyến nghị thông báo cơ quan có thẩm quyền. (Nguồn: Giáo trình 2025 tr. 100.)"
   },
   {
-    "id": 554,
+    "id": 549,
     "chapter": "Chương 3",
     "question": "Khi cần minh họa dữ liệu người dùng trong báo cáo phân tích, nên làm gì?",
     "options": [
@@ -7756,7 +7686,7 @@
     "explanation": "Báo cáo cần tôn trọng riêng tư, có thể redact dữ liệu. (Nguồn: Giáo trình 2025 tr. 97.)"
   },
   {
-    "id": 555,
+    "id": 550,
     "chapter": "Chương 3",
     "question": "Khi báo cáo một chiến dịch nghiêm trọng với C2 còn hoạt động, nên gửi dữ liệu tới đâu?",
     "options": [
@@ -7770,7 +7700,7 @@
     "explanation": "Dữ liệu nhạy cảm cần chuyển đúng kênh. (Nguồn: Giáo trình 2025 tr. 99-100.)"
   },
   {
-    "id": 556,
+    "id": 551,
     "chapter": "Chương 3",
     "question": "Bản báo cáo về sample độc hại mới nên xử lý mã khai thác như thế nào?",
     "options": [
@@ -7784,7 +7714,7 @@
     "explanation": "Bảng 3.3 yêu cầu mô tả kỹ thuật theo hướng phòng thủ và công bố có trách nhiệm. (Nguồn: Giáo trình 2025 tr. 100.)"
   },
   {
-    "id": 557,
+    "id": 552,
     "chapter": "Chương 3",
     "question": "Nguyên tắc quan trọng nhất khi thực thi mẫu nguy hiểm theo giáo trình là gì?",
     "options": [
@@ -7798,7 +7728,7 @@
     "explanation": "Không để hành vi mẫu ảnh hưởng ngoài phạm vi nghiên cứu. (Nguồn: Giáo trình 2025 tr. 96.)"
   },
   {
-    "id": 558,
+    "id": 553,
     "chapter": "Chương 3",
     "question": "Nếu cần nghiên cứu tương tác C2, biện pháp nào phù hợp theo giáo trình?",
     "options": [
@@ -7812,7 +7742,7 @@
     "explanation": "Giáo trình yêu cầu giả lập thay vì tương tác C2 thật. (Nguồn: Giáo trình 2025 tr. 96.)"
   },
   {
-    "id": 559,
+    "id": 554,
     "chapter": "Chương 3",
     "question": "Khi công bố kết quả phân tích, nội dung nào thường phù hợp hơn mã nhị phân malware?",
     "options": [
@@ -7826,7 +7756,7 @@
     "explanation": "Báo cáo ưu tiên thông tin phục vụ phòng thủ, không phát tán thực thể nguy hiểm. (Nguồn: Giáo trình 2025 tr. 99.)"
   },
   {
-    "id": 560,
+    "id": 555,
     "chapter": "Chương 3",
     "question": "Khi mẫu cố kết nối một IP thật, phản ứng phù hợp là gì?",
     "options": [
@@ -7840,7 +7770,7 @@
     "explanation": "Bảng 3.3 yêu cầu không tương tác với hạ tầng thật. (Nguồn: Giáo trình 2025 tr. 100.)"
   },
   {
-    "id": 561,
+    "id": 556,
     "chapter": "Chương 3",
     "question": "Khi muốn minh họa cơ chế malware mà không tái sử dụng code độc hại, cách nào phù hợp?",
     "options": [
@@ -7854,7 +7784,7 @@
     "explanation": "Giáo trình yêu cầu không tái sử dụng mã độc làm công cụ tấn công. (Nguồn: Giáo trình 2025 tr. 98.)"
   },
   {
-    "id": 562,
+    "id": 557,
     "chapter": "Chương 3",
     "question": "Tại sao log PCAP hoặc memory dump cần được bảo vệ?",
     "options": [
@@ -7868,7 +7798,7 @@
     "explanation": "Dữ liệu quan sát runtime có thể thu thông tin thực của người dùng. (Nguồn: Giáo trình 2025 tr. 97.)"
   },
   {
-    "id": 563,
+    "id": 558,
     "chapter": "Chương 3",
     "question": "Nhật ký thí nghiệm nào nên ghi để bảo đảm khả năng tái lập phân tích?",
     "options": [
@@ -7882,7 +7812,7 @@
     "explanation": "SOP phòng lab yêu cầu ghi đủ bằng chứng quá trình. (Nguồn: Giáo trình 2025 tr. 99.)"
   },
   {
-    "id": 564,
+    "id": 559,
     "chapter": "Chương 3",
     "question": "Nguyên tắc nào KHÔNG thuộc bộ ba kết luận đạo đức của chương 3?",
     "options": [

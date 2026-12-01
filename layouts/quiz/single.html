@@ -234,9 +234,21 @@
         if (sidebar) sidebar.scrollTop = 0;
     }
 
+    // Markdown inline tối giản: `code`, **đậm**, xuống dòng. Dữ liệu đã escape HTML sẵn
+    // nên chỉ chèn thẻ. Cố ý không xử lý *nghiêng* / _nghiêng_ để khỏi phá câu có dấu * (CSS, SQL...).
+    function md(s) {
+        if (s == null) return '';
+        const codes = [];
+        return String(s)
+            .replace(/`([^`\n]+)`/g, (_, c) => { codes.push(c); return `\u0000${codes.length - 1}\u0000`; })
+            .replace(/\*\*(?=\S)([^\n]*?\S)\*\*/g, '<strong>$1</strong>')
+            .replace(/\n/g, '<br>')
+            .replace(/\u0000(\d+)\u0000/g, (_, i) => `<code class="md-code">${codes[i]}</code>`);
+    }
+
     function explanationHtml(q) {
         if (!q.explanation) return '';
-        return `<div style="margin-top: 12px; padding: 12px 15px; border-left: 4px solid var(--primary); background: var(--bg-color); border-radius: 6px; line-height: 1.6; font-size: 0.95rem; color: var(--text-color);">💡 <b>Giải thích:</b> ${q.explanation}</div>`;
+        return `<div style="margin-top: 12px; padding: 12px 15px; border-left: 4px solid var(--primary); background: var(--bg-color); border-radius: 6px; line-height: 1.6; font-size: 0.95rem; color: var(--text-color);">💡 <b>Giải thích:</b> ${md(q.explanation)}</div>`;
     }
 
     function buildQuizPlay(chapters, shuffleQs, shuffleOpts, timeMinutes) {
@@ -274,7 +286,7 @@
             <div id="q-card-${qIndex}" class="q-card" style="background: var(--card-bg); border: 1px solid var(--card-border); padding: 25px; border-radius: 12px; margin-bottom: 20px; scroll-margin-top: 100px;">
                 <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 20px; gap: 15px;">
                     <h3 style="margin: 0; font-size: 1.1rem; line-height: 1.5; color: var(--text-color);">
-                        <span style="color: var(--primary);">Câu ${qIndex + 1}:</span> ${q.question} ${msqBadge}
+                        <span style="color: var(--primary);">Câu ${qIndex + 1}:</span> ${md(q.question)} ${msqBadge}
                     </h3>
                     
                     <div style="display: flex; gap: 8px; flex-shrink: 0; user-select: none; -webkit-user-select: none;">
@@ -296,7 +308,7 @@
                         <label style="display: flex; justify-content: space-between; align-items: center; padding: 12px 15px; background: var(--bg-color); border: 1px solid var(--card-border); border-radius: 8px; cursor: pointer; transition: all 0.2s; width: 100%; box-sizing: border-box;">
                             <span style="display: inline-flex; align-items: flex-start; gap: 12px; flex: 1;">
                                 <input type="${inputType}" name="question_${qIndex}" value="${opt.isCorrect}" id="${optId}" onchange="markAnswered(${qIndex})" style="margin-top: 4px; flex-shrink: 0;">
-                                <span style="line-height: 1.5; word-break: break-word;">${opt.text}</span>
+                                <span style="line-height: 1.5; word-break: break-word;">${md(opt.text)}</span>
                             </span>
                             <span id="result-badge-${optId}" style="margin-left: 15px; font-weight: 600; white-space: nowrap;"></span>
                         </label>
@@ -547,7 +559,7 @@
 
             html += `
             <div id="q-card-${qIndex}" class="q-card" style="background: var(--card-bg); border: 1px solid var(--card-border); padding: 25px; border-radius: 12px; margin-bottom: 20px; scroll-margin-top: 100px;">
-                <h3 style="margin: 0; font-size: 1.1rem; line-height: 1.5; color: var(--text-color);">Câu ${qIndex + 1}: ${q.question} ${msqBadge}</h3>
+                <h3 style="margin: 0; font-size: 1.1rem; line-height: 1.5; color: var(--text-color);">Câu ${qIndex + 1}: ${md(q.question)} ${msqBadge}</h3>
                 <div style="display: block; margin-top:15px;">`;
             
             let savedAnswer = record.userAnswers[qIndex];
@@ -588,7 +600,7 @@
                     <label style="${labelStyle}">
                         <span style="display: inline-flex; align-items: flex-start; gap: 12px; flex: 1;">
                             <input type="${inputType}" disabled ${isUserChoice ? 'checked' : ''} style="margin-top: 4px; flex-shrink: 0;">
-                            <span style="line-height: 1.5; word-break: break-word;">${opt.text}</span>
+                            <span style="line-height: 1.5; word-break: break-word;">${md(opt.text)}</span>
                         </span>
                         <span style="margin-left: 15px; font-weight:600; white-space: nowrap;">${badgeHtml}</span>
                     </label>
@@ -651,7 +663,8 @@
     #start-btn:hover { background: var(--primary-hover) !important; }
     #submit-btn:hover { background: #2f855a !important; }
     #exit-review-btn:hover { background: var(--card-border) !important; }
-    
+    .md-code { font-family: Consolas, "SFMono-Regular", Menlo, monospace; font-size: 0.9em; padding: 1px 6px; border-radius: 4px; background: rgba(127,127,127,0.15); border: 1px solid var(--card-border); word-break: break-word; }
+
     .quiz-layout { display: flex; align-items: flex-start; gap: 30px; flex-direction: column-reverse; }
     .main-questions { flex: 1; min-width: 0; width: 100%; }
     .sidebar-wrapper { width: 100%; }
