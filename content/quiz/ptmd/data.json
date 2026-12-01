@@ -4730,5 +4730,3169 @@
     "answer": 1,
     "type": "MCQ",
     "explanation": "Tổng kết Chương 2 trong giáo trình. (Nguồn: Giáo trình 2025 tr. 64.)"
+  },
+  {
+    "id": 339,
+    "chapter": "Chương 3",
+    "question": "Hai thành phần nào được giáo trình nhấn mạnh khi kiểm tra Registry để nhận diện cấu hình mạng trước kết nối?",
+    "options": [
+      "Internet Settings và lịch sử antivirus.",
+      "Internet Settings và bảng import.",
+      "Internet Settings và thông tin proxy.",
+      "Internet Settings và hình nền."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Các khóa supported language, internet setting và proxy gợi ý chuẩn bị phiên mạng. (Nguồn: Giáo trình 2025 tr. 80.)"
+  },
+  {
+    "id": 340,
+    "chapter": "Chương 3",
+    "question": "HKEY_USERS (HKU) khác HKEY_CURRENT_USER (HKCU) ở điểm nào?",
+    "options": [
+      "HKU chứa cấu hình các tài khoản; HKCU là cấu hình người dùng hiện tại.",
+      "HKU chứa liên kết phần mở rộng; HKCU là cấu hình các tài khoản.",
+      "HKU chứa cấu hình người dùng hiện tại; HKCU là cấu hình các tài khoản.",
+      "HKU chứa cấu hình phần cứng; HKCU là cấu hình người dùng hiện tại."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "HKCU là phạm vi người dùng đang đăng nhập; HKU bao quát các cấu hình tài khoản. (Nguồn: Windows internal tr. 5.)"
+  },
+  {
+    "id": 341,
+    "chapter": "Chương 3",
+    "question": "Hive nào lưu cấu hình phần cứng hiện tại, như hiển thị hoặc thiết bị?",
+    "options": [
+      "HKEY_CLASSES_ROOT (HKCR).",
+      "HKEY_CURRENT_USER (HKCU).",
+      "HKEY_USERS (HKU).",
+      "HKEY_CURRENT_CONFIG (HKCC)."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "HKCC phản ánh cấu hình phần cứng hiện hành. (Nguồn: Windows internal tr. 5.)"
+  },
+  {
+    "id": 342,
+    "chapter": "Chương 3",
+    "question": "Theo slide, mã độc thường dùng cơ chế nào để thay đổi các giá trị Registry?",
+    "options": [
+      "Gọi các API OpenGL.",
+      "Gọi các API BIOS.",
+      "Gọi các API Win32.",
+      "Gọi các API POSIX."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Tài liệu nói mã độc có thể sửa Registry bằng API Win32. (Nguồn: Windows internal tr. 7.)"
+  },
+  {
+    "id": 343,
+    "chapter": "Chương 3",
+    "question": "Mã độc thay đổi khóa Run để tự khởi chạy khi đăng nhập đang hướng tới cơ chế nào?",
+    "options": [
+      "Chống gỡ lỗi (anti-debugging).",
+      "Duy trì tồn tại (persistence).",
+      "Xóa dấu vết (anti-forensics).",
+      "Nâng quyền (privilege escalation)."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Sửa giá trị Registry để tự chạy sau đăng nhập hoặc khởi động là persistence. (Nguồn: Windows internal tr. 7.)"
+  },
+  {
+    "id": 344,
+    "chapter": "Chương 3",
+    "question": "Registry của Windows tổ chức các mục nhập theo cấu trúc nào?",
+    "options": [
+      "Cấu trúc cây với các gốc cấp thấp gọi là hives.",
+      "Cấu trúc bảng với các gốc cấp cao gọi là hives.",
+      "Cấu trúc tuyến tính với các gốc cấp cao gọi là hives.",
+      "Cấu trúc cây với các gốc cấp cao gọi là hives."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Hive là gốc cấp cao của cây Registry. (Nguồn: Windows internal tr. 4.)"
+  },
+  {
+    "id": 345,
+    "chapter": "Chương 3",
+    "question": "Khi phân tích các dấu vết máy ảo từ Registry, nhận định nào được tài liệu hỗ trợ?",
+    "options": [
+      "Mã độc chỉ dùng Registry để phát hiện mạng chứ không phát hiện VM.",
+      "Mã độc chắc chắn nhận ra VM và luôn dừng lập tức.",
+      "Mã độc có thể nhận ra VM và không biểu hiện hành vi thực.",
+      "Mã độc chắc chắn không phát hiện được VM qua Registry."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Slide mô tả khả năng nhận diện VM và đánh lừa người phân tích; đây là khả năng, không phải tất yếu. (Nguồn: Windows internal tr. 7.)"
+  },
+  {
+    "id": 346,
+    "chapter": "Chương 3",
+    "question": "Đường dẫn Registry nào trong slide được nêu để kiểm tra thông tin BIOS/máy ảo?",
+    "options": [
+      "HKLM\\SOFTWARE\\DESCRIPTION\\System\\BIOS\\SystemProductName.",
+      "HKCU\\HARDWARE\\DESCRIPTION\\System\\BIOS\\SystemProductName.",
+      "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS\\SystemUserName.",
+      "HKLM\\HARDWARE\\DESCRIPTION\\System\\BIOS\\SystemProductName."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Slide chỉ rõ hive HKLM và giá trị SystemProductName. (Nguồn: Windows internal tr. 7.)"
+  },
+  {
+    "id": 347,
+    "chapter": "Chương 3",
+    "question": "Khóa Registry nào gắn trực tiếp với tự chạy khi đăng nhập của người dùng hiện tại trong giáo trình?",
+    "options": [
+      "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run.",
+      "HKCU\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon.",
+      "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall.",
+      "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "HKCU Run là vị trí tự khởi chạy cho người dùng hiện tại. (Nguồn: Giáo trình 2025 tr. 79.)"
+  },
+  {
+    "id": 348,
+    "chapter": "Chương 3",
+    "question": "Khi mã độc truy vấn dấu vết máy ảo trong Registry, mục tiêu gần nhất là gì?",
+    "options": [
+      "Nhận diện môi trường thật để luôn kích hoạt hành vi.",
+      "Nhận diện bộ nhớ ảo để tự động giải nén payload.",
+      "Nhận diện môi trường ảo để thay đổi hoặc che giấu hành vi.",
+      "Nhận diện người dùng để luôn kích hoạt hành vi."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Dấu vết VM trong Registry có thể được dùng để né tránh phân tích. (Nguồn: Windows internal tr. 7.)"
+  },
+  {
+    "id": 349,
+    "chapter": "Chương 3",
+    "question": "Theo slide Windows Internal, Windows sử dụng bao nhiêu hive chính?",
+    "options": [
+      "Bốn hive chính.",
+      "Sáu hive chính.",
+      "Ba hive chính.",
+      "Năm hive chính."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Slide liệt kê HKCR, HKLM, HKU, HKCC và HKCU. (Nguồn: Windows internal tr. 4.)"
+  },
+  {
+    "id": 350,
+    "chapter": "Chương 3",
+    "question": "Một mục trong HKLM\\...\\Run thường có phạm vi cấu hình nào so với HKCU\\...\\Run?",
+    "options": [
+      "Mức một tiến trình so với mức một luồng.",
+      "Mức máy so với mức người dùng hiện tại.",
+      "Mức một phiên đăng nhập so với mức một DLL.",
+      "Mức người dùng so với mức máy."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "HKLM và HKCU là hai hive có phạm vi áp dụng khác nhau. (Nguồn: Windows internal tr. 5; Giáo trình 2025 tr. 79.)"
+  },
+  {
+    "id": 351,
+    "chapter": "Chương 3",
+    "question": "Khác biệt chính giữa khóa Run và RunOnce trong một cơ chế khởi động tự động là gì?",
+    "options": [
+      "Run chạy khi tắt máy; RunOnce chạy khi bật máy.",
+      "Run kích hoạt thường xuyên; RunOnce dùng cho lần chạy kế tiếp.",
+      "Run dùng cho DLL; RunOnce chỉ dùng cho EXE.",
+      "Run kích hoạt một lần; RunOnce dùng cho mọi lần chạy."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Tên RunOnce biểu thị thiết lập chạy một lần, Run dùng cho khởi chạy lặp lại. (Nguồn: Giáo trình 2025 tr. 79.)"
+  },
+  {
+    "id": 352,
+    "chapter": "Chương 3",
+    "question": "Hive nào mô tả cấu hình và tùy chọn của người dùng đang đăng nhập?",
+    "options": [
+      "HKEY_CURRENT_USER (HKCU).",
+      "HKEY_USERS (HKU).",
+      "HKEY_LOCAL_MACHINE (HKLM).",
+      "HKEY_CURRENT_CONFIG (HKCC)."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "HKCU phản ánh cấu hình người dùng hiện tại, khác HKU chứa các hồ sơ người dùng. (Nguồn: Windows internal tr. 5.)"
+  },
+  {
+    "id": 353,
+    "chapter": "Chương 3",
+    "question": "Hive nào chứa liên kết loại tệp, phần mở rộng tệp và đối tượng COM?",
+    "options": [
+      "HKEY_LOCAL_MACHINE (HKLM).",
+      "HKEY_CURRENT_CONFIG (HKCC).",
+      "HKEY_CURRENT_USER (HKCU).",
+      "HKEY_CLASSES_ROOT (HKCR)."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "HKCR quản lý lớp, liên kết định dạng và COM. (Nguồn: Windows internal tr. 5.)"
+  },
+  {
+    "id": 354,
+    "chapter": "Chương 3",
+    "question": "Trong Registry, cặp thành phần trực tiếp lưu trữ cấu hình bên trong một hive là gì?",
+    "options": [
+      "Hive (hives) và giá trị (values).",
+      "Khóa (keys) và luồng (threads).",
+      "Khóa (keys) và giá trị (values).",
+      "Khóa (keys) và tiến trình (processes)."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Các hive chứa key và value liên quan cấu hình. (Nguồn: Windows internal tr. 6.)"
+  },
+  {
+    "id": 355,
+    "chapter": "Chương 3",
+    "question": "Hive nào phù hợp nhất để kiểm tra cấu hình hệ thống, phần cứng và phần mềm ở phạm vi máy?",
+    "options": [
+      "HKEY_CURRENT_USER (HKCU).",
+      "HKEY_LOCAL_MACHINE (HKLM).",
+      "HKEY_CLASSES_ROOT (HKCR).",
+      "HKEY_CURRENT_CONFIG (HKCC)."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "HKLM lưu thông tin cấu hình của máy và phần mềm. (Nguồn: Windows internal tr. 5.)"
+  },
+  {
+    "id": 356,
+    "chapter": "Chương 3",
+    "question": "Đường dẫn Registry nào được slide liệt kê để tra cứu dịch vụ đã đăng ký?",
+    "options": [
+      "HKLM\\SYSTEM\\CurrentControlSet\\services.",
+      "HKLM\\SOFTWARE\\CurrentControlSet\\services.",
+      "HKLM\\SYSTEM\\CurrentControlSet\\Run.",
+      "HKCU\\SYSTEM\\CurrentControlSet\\services."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide Windows Services chỉ rõ nhánh HKLM SYSTEM CurrentControlSet services. (Nguồn: Windows internal tr. 23.)"
+  },
+  {
+    "id": 357,
+    "chapter": "Chương 3",
+    "question": "Theo slide, quyền truy cập trực tiếp phần cứng của chương trình user-mode được mô tả thế nào?",
+    "options": [
+      "Được phép trực tiếp nếu tải DLL từ System32.",
+      "Không được phép trực tiếp; phải thông qua cơ chế kernel.",
+      "Chỉ được phép trực tiếp khi PID là 4.",
+      "Được phép trực tiếp không cần kernel."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Sơ đồ Syscall phân biệt user/kernel và driver. (Nguồn: Windows internal tr. 25.)"
+  },
+  {
+    "id": 358,
+    "chapter": "Chương 3",
+    "question": "Trong mô hình đối tượng Windows, handle được slide định nghĩa gần nhất là gì?",
+    "options": [
+      "Địa chỉ thực thi của mọi DLL đã nạp.",
+      "Tham chiếu trực tiếp tới nội dung tệp trên đĩa.",
+      "Tham chiếu gián tiếp tới đối tượng kernel.",
+      "Địa chỉ trực tiếp của vùng mã người dùng."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Handle giúp ứng dụng thao tác đối tượng kernel mà không truy cập trực tiếp. (Nguồn: Windows internal tr. 18.)"
+  },
+  {
+    "id": 359,
+    "chapter": "Chương 3",
+    "question": "Theo slide, nhóm tiến trình nào thuộc user session thay vì session 0?",
+    "options": [
+      "winlogon.exe, csrss.exe, explorer.exe.",
+      "services.exe, wininit.exe, System.",
+      "services.exe, svchost.exe, System.",
+      "System Idle Process, services.exe, svchost.exe."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide phân biệt nhóm session của dịch vụ hệ thống với tiến trình phiên người dùng. (Nguồn: Windows internal tr. 15.)"
+  },
+  {
+    "id": 360,
+    "chapter": "Chương 3",
+    "question": "Bản chất của Windows Service theo slide là gì?",
+    "options": [
+      "Luồng đặc biệt chỉ chạy khi người dùng mở trình duyệt.",
+      "Tệp cấu hình đặc biệt chỉ chứa mật khẩu của hệ điều hành.",
+      "Tiến trình/dịch vụ đặc biệt chỉ chạy giao diện người dùng.",
+      "Tiến trình/dịch vụ đặc biệt có thể chạy nền do hệ điều hành quản lý."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Services là thành phần chạy nền có cơ chế quản lý bởi hệ điều hành. (Nguồn: Windows internal tr. 20.)"
+  },
+  {
+    "id": 361,
+    "chapter": "Chương 3",
+    "question": "Khi nghi ngờ mã độc tự cài thành Windows Service, thông tin nào nên truy vết tiếp?",
+    "options": [
+      "Đường dẫn executable hoặc DLL đã đăng ký làm dịch vụ.",
+      "Chỉ tên hiển thị của service và màu icon.",
+      "Chỉ phiên bản của trình duyệt mặc định.",
+      "Chỉ thời gian mở Task Manager lần cuối."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide yêu cầu kiểm tra đường dẫn tệp thực thi hoặc DLL đăng ký service. (Nguồn: Windows internal tr. 24.)"
+  },
+  {
+    "id": 362,
+    "chapter": "Chương 3",
+    "question": "Tại sao một mẫu mã độc có thể tạo mutex đặc trưng?",
+    "options": [
+      "Để hạn chế nhiều instance của chính nó cùng chạy.",
+      "Để bắt buộc mọi tiến trình hệ thống phải bị dừng.",
+      "Để bắt buộc nhiều instance của chính nó cùng chạy.",
+      "Để vô hiệu hóa tất cả các tài khoản trên máy."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide ghi malware không muốn tự tái nhiễm nhiều lần. (Nguồn: Windows internal tr. 26.)"
+  },
+  {
+    "id": 363,
+    "chapter": "Chương 3",
+    "question": "Thao tác nào là khả năng trực tiếp khi tiến trình đã có handle hợp lệ đến tệp?",
+    "options": [
+      "Chỉ sửa các hive Registry đã khóa.",
+      "Chỉ thay đổi PID của tiến trình khác.",
+      "Chỉ đọc tên thư mục mà không thể ghi.",
+      "Đọc, ghi hoặc đóng tệp thông qua dịch vụ kernel."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Handle hỗ trợ truy cập đối tượng kernel thông qua API phù hợp. (Nguồn: Windows internal tr. 19.)"
+  },
+  {
+    "id": 364,
+    "chapter": "Chương 3",
+    "question": "Theo sơ đồ trên slide, tiến trình nào là cha trực tiếp của explorer.exe trong nhánh phiên người dùng?",
+    "options": [
+      "userinit.exe.",
+      "wininit.exe.",
+      "services.exe.",
+      "lsass.exe."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Nhánh user session: winlogon → userinit → explorer. (Nguồn: Windows internal tr. 16.)"
+  },
+  {
+    "id": 365,
+    "chapter": "Chương 3",
+    "question": "Trong các thuộc tính tiến trình, PID dùng để phân biệt điều gì?",
+    "options": [
+      "Danh tính của một giá trị Registry tại thời điểm quan sát.",
+      "Danh tính của một tiến trình tại thời điểm quan sát.",
+      "Danh tính của một DLL đang được nạp tại thời điểm quan sát.",
+      "Danh tính của một phiên đăng nhập tại thời điểm quan sát."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "PID là Process ID; Session ID và tên ảnh thực thi là trường khác. (Nguồn: Windows internal tr. 12, 14.)"
+  },
+  {
+    "id": 366,
+    "chapter": "Chương 3",
+    "question": "Hai kỹ thuật được slide nêu khi mã độc sửa đổi tiến trình hệ thống hợp pháp để ẩn hoạt động là gì?",
+    "options": [
+      "Code signing và process hollowing.",
+      "Code injection và process enumeration.",
+      "Code injection và process hollowing.",
+      "Code injection và process termination."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Slide liệt kê code injection và process hollowing. (Nguồn: Windows internal tr. 9.)"
+  },
+  {
+    "id": 367,
+    "chapter": "Chương 3",
+    "question": "Thư mục nào thường bị mã độc lợi dụng để sao chép chính nó theo slide?",
+    "options": [
+      "C:\\Users\\&lt;user&gt;\\AppData\\Roaming.",
+      "C:\\Program Files\\Common Files.",
+      "C:\\Users\\&lt;user&gt;\\Desktop.",
+      "C:\\Users\\&lt;user&gt;\\Documents."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "AppData/Roaming là một vị trí thường được lạm dụng, không phải bằng chứng độc hại tuyệt đối. (Nguồn: Windows internal tr. 8.)"
+  },
+  {
+    "id": 368,
+    "chapter": "Chương 3",
+    "question": "Khi một tiến trình cần ghi tệp, thành phần nào chịu trách nhiệm tạo handle và đưa vào bảng handle?",
+    "options": [
+      "Kernel.",
+      "Debugger.",
+      "Registry hive.",
+      "Shell."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Ví dụ của slide: kernel mở tệp và tạo handle cho tiến trình. (Nguồn: Windows internal tr. 19.)"
+  },
+  {
+    "id": 369,
+    "chapter": "Chương 3",
+    "question": "Đối với DLL service, mã DLL thường được chạy theo hình thức nào?",
+    "options": [
+      "Luôn chạy trực tiếp bằng nhấp đúp vào tệp DLL.",
+      "Luôn tạo một executable con tách khỏi svchost.exe.",
+      "Được nạp vào tiến trình svchost.exe để chạy.",
+      "Luôn tạo session người dùng riêng rồi chạy."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Slide giải thích DLL service dùng không gian tiến trình svchost.exe. (Nguồn: Windows internal tr. 22.)"
+  },
+  {
+    "id": 370,
+    "chapter": "Chương 3",
+    "question": "Ở Windows, thao tác nào gần với một hoạt động đặc quyền khiến chương trình phải yêu cầu dịch vụ kernel?",
+    "options": [
+      "Đổi tên một biến trong mã nguồn chưa chạy.",
+      "Thay đổi một chuỗi trong trình soạn thảo chưa lưu.",
+      "Truy cập tệp trên đĩa qua cơ chế hệ thống.",
+      "Đọc một hằng số trong mã nguồn tĩnh."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Slide lấy ví dụ mở tệp trên đĩa. (Nguồn: Windows internal tr. 11.)"
+  },
+  {
+    "id": 371,
+    "chapter": "Chương 3",
+    "question": "Đường dẫn nào trên slide dành cho các chương trình do người dùng cài đặt?",
+    "options": [
+      "C:\\Windows\\Temp hoặc C:\\Users\\&lt;user&gt;\\AppData\\Local\\Temp.",
+      "C:\\Program Files hoặc C:\\Program Files (x86).",
+      "C:\\Users\\&lt;user&gt;\\AppData hoặc C:\\Users\\&lt;user&gt;\\Desktop.",
+      "C:\\Windows\\system32 hoặc C:\\Windows\\SysWOW64."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Program Files lưu các chương trình cài đặt. (Nguồn: Windows internal tr. 8.)"
+  },
+  {
+    "id": 372,
+    "chapter": "Chương 3",
+    "question": "Một tiến trình có tên system-like nhưng parent process khác cây chuẩn được xem thế nào?",
+    "options": [
+      "Đáng nghi vì quan hệ cha–con không phù hợp.",
+      "Không đáng quan tâm vì PID luôn cố định.",
+      "Chắc chắn hợp lệ vì tên trùng tiến trình chuẩn.",
+      "Chắc chắn độc hại dù chưa kiểm tra gì khác."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Đối chiếu parent process là chỉ báo để nhận diện giả mạo. (Nguồn: Windows internal tr. 16.)"
+  },
+  {
+    "id": 373,
+    "chapter": "Chương 3",
+    "question": "Khi CPU cần thực hiện thao tác có đặc quyền để truy cập tài nguyên hệ thống, luồng thực thi chuyển theo hướng nào?",
+    "options": [
+      "Từ kernel-mode sang process-mode.",
+      "Từ kernel-mode sang user-mode.",
+      "Từ user-mode sang session-mode.",
+      "Từ user-mode sang kernel-mode."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Các thao tác đặc quyền của kernel yêu cầu chuyển từ user sang kernel. (Nguồn: Windows internal tr. 11.)"
+  },
+  {
+    "id": 374,
+    "chapter": "Chương 3",
+    "question": "PID nào thuộc tiến trình System trong sơ đồ của slide?",
+    "options": [
+      "1.",
+      "4.",
+      "0.",
+      "8."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "PID của System là 4 trong ví dụ trên slide. (Nguồn: Windows internal tr. 14.)"
+  },
+  {
+    "id": 375,
+    "chapter": "Chương 3",
+    "question": "PID nào thuộc System Idle Process trong sơ đồ của slide?",
+    "options": [
+      "8.",
+      "0.",
+      "1.",
+      "4."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Slide ghi System Idle Process PID 0, System PID 4. (Nguồn: Windows internal tr. 14.)"
+  },
+  {
+    "id": 376,
+    "chapter": "Chương 3",
+    "question": "Thư mục nào được slide nêu là nơi chứa phần lớn công cụ và tệp nhị phân tiến trình hệ thống Windows?",
+    "options": [
+      "C:\\Users\\&lt;user&gt;\\AppData.",
+      "C:\\Windows\\Temp.",
+      "C:\\Windows\\system32.",
+      "C:\\Program Files."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Phần lớn binary hệ thống ở system32, trong khi Program Files chứa ứng dụng cài đặt. (Nguồn: Windows internal tr. 8-9.)"
+  },
+  {
+    "id": 377,
+    "chapter": "Chương 3",
+    "question": "Công cụ nào được slide liên hệ với đăng ký DLL, không phải lệnh tạo service executable bằng sc create?",
+    "options": [
+      "sc.exe.",
+      "regsvr32.exe.",
+      "svchost.exe.",
+      "services.exe."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Slide nêu regsvr32.exe cho đăng ký DLL, sc.exe cho lệnh service. (Nguồn: Windows internal tr. 23.)"
+  },
+  {
+    "id": 378,
+    "chapter": "Chương 3",
+    "question": "Theo slide, tiến trình hệ thống nào có thể có nhiều instance chạy đồng thời?",
+    "options": [
+      "lsass.exe.",
+      "svchost.exe.",
+      "wininit.exe.",
+      "services.exe."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "svchost.exe là ngoại lệ thường có nhiều bản. (Nguồn: Windows internal tr. 17.)"
+  },
+  {
+    "id": 379,
+    "chapter": "Chương 3",
+    "question": "Theo sơ đồ Session ở slide, đăng nhập tương tác đầu tiên của người dùng thuộc nhóm Session nào?",
+    "options": [
+      "Chỉ Session 0.",
+      "Chỉ Session 0 và 1 đồng thời.",
+      "Session 1 trở đi.",
+      "Chỉ Session 4."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Người dùng tương tác được gán Session 1+ trong mô hình trình bày. (Nguồn: Windows internal tr. 15.)"
+  },
+  {
+    "id": 380,
+    "chapter": "Chương 3",
+    "question": "Syscall có vai trò trực tiếp nào trong sơ đồ giao tiếp với tài nguyên phần cứng?",
+    "options": [
+      "Cầu nối yêu cầu từ Registry sang COM mà không qua kernel.",
+      "Cầu nối yêu cầu từ kernel-mode sang user để vượt kiểm soát.",
+      "Cầu nối yêu cầu từ DLL sang trình duyệt để xử lý mọi gói DNS.",
+      "Cầu nối yêu cầu từ user-mode sang kernel để xử lý có kiểm soát."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "User-mode nhờ syscall tới kernel; kernel điều phối driver/phần cứng. (Nguồn: Windows internal tr. 25.)"
+  },
+  {
+    "id": 381,
+    "chapter": "Chương 3",
+    "question": "Nhận định nào chính xác nhất khi tìm thấy một tên tiến trình hệ thống chạy ngoài đường dẫn kỳ vọng?",
+    "options": [
+      "Đó là dấu hiệu tiến trình luôn thuộc kernel-mode.",
+      "Đó là bằng chứng tuyệt đối không phải mã độc.",
+      "Đó là dấu hiệu nghi ngờ cần xác minh thêm.",
+      "Đó là bằng chứng tuyệt đối đã nhiễm mã độc."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Slide coi khác biệt về đường dẫn là đáng ngờ, không đủ để kết luận. (Nguồn: Windows internal tr. 13.)"
+  },
+  {
+    "id": 382,
+    "chapter": "Chương 3",
+    "question": "Đối với DLL service nằm trong svchost.exe, yếu tố nào không bắt buộc xuất hiện?",
+    "options": [
+      "Một tiến trình svchost.exe phục vụ DLL.",
+      "Một tiến trình con riêng cho từng DLL service.",
+      "Một DLL được nạp trong bộ nhớ của tiến trình.",
+      "Một luồng thực thi của tiến trình lưu trú."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "DLL service có thể chạy trong svchost hiện có, không sinh process con riêng. (Nguồn: Windows internal tr. 22.)"
+  },
+  {
+    "id": 383,
+    "chapter": "Chương 3",
+    "question": "Theo ví dụ trên slide, csrss.exe thường được minh họa với bao nhiêu instance?",
+    "options": [
+      "Hai instance.",
+      "Ba instance.",
+      "Một instance.",
+      "Bốn instance."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide minh họa hai instance csrss.exe theo các session của ví dụ. (Nguồn: Windows internal tr. 17.)"
+  },
+  {
+    "id": 384,
+    "chapter": "Chương 3",
+    "question": "Vị trí nào trong Process Hacker được slide hướng dẫn kiểm tra mutex đã mở?",
+    "options": [
+      "Tab Services.",
+      "Tab Handles.",
+      "Tab Modules.",
+      "Tab Network."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Mutex được quan sát như một handle của tiến trình. (Nguồn: Windows internal tr. 26.)"
+  },
+  {
+    "id": 385,
+    "chapter": "Chương 3",
+    "question": "Theo sơ đồ cây tiến trình của slide, tiến trình nào thường đóng vai trò cha của services.exe?",
+    "options": [
+      "explorer.exe.",
+      "csrss.exe.",
+      "winlogon.exe.",
+      "wininit.exe."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Sơ đồ đặt services.exe bên dưới wininit.exe. (Nguồn: Windows internal tr. 16.)"
+  },
+  {
+    "id": 386,
+    "chapter": "Chương 3",
+    "question": "Lệnh nào được slide liệt kê để tạo một Windows Service dạng executable?",
+    "options": [
+      "rundll32.exe create.",
+      "sc.exe query.",
+      "sc.exe create.",
+      "regsvr32.exe query."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Câu lệnh ví dụ trên slide là sc.exe create với tên dịch vụ và binpath. (Nguồn: Windows internal tr. 23.)"
+  },
+  {
+    "id": 387,
+    "chapter": "Chương 3",
+    "question": "Theo slide, hai kiểu triển khai dịch vụ thường gặp là gì?",
+    "options": [
+      "DLL service và image service.",
+      "Driver service và browser service.",
+      "Executable service và DLL service.",
+      "Executable service và document service."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Dịch vụ có thể đăng ký thực thi dạng executable hoặc DLL. (Nguồn: Windows internal tr. 20, 23.)"
+  },
+  {
+    "id": 388,
+    "chapter": "Chương 3",
+    "question": "Tiến trình nào được sơ đồ trình bày là cha của nhiều bản svchost.exe thuộc nhánh dịch vụ?",
+    "options": [
+      "smss.exe.",
+      "explorer.exe.",
+      "services.exe.",
+      "winlogon.exe."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Sơ đồ nối services.exe đến nhiều svchost.exe. (Nguồn: Windows internal tr. 16, 20.)"
+  },
+  {
+    "id": 389,
+    "chapter": "Chương 3",
+    "question": "Bảng handle của một tiến trình được tổ chức như thế nào theo slide?",
+    "options": [
+      "Mỗi session chỉ có một bảng cho mọi tiến trình.",
+      "Mỗi hệ thống chỉ có một bảng cho mọi tiến trình.",
+      "Mỗi DLL có bảng chung cho mọi tiến trình.",
+      "Mỗi tiến trình có bảng riêng."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Bảng handle riêng cho từng process liên kết các tham chiếu của process đó. (Nguồn: Windows internal tr. 18.)"
+  },
+  {
+    "id": 390,
+    "chapter": "Chương 3",
+    "question": "Mutex (Mutual Exclusion) có chức năng cốt lõi nào trong slide?",
+    "options": [
+      "Đồng bộ, giới hạn truy cập đồng thời giữa luồng hoặc tiến trình.",
+      "Mã hóa, bảo vệ thông tin giữa luồng hoặc tiến trình.",
+      "Giải nén, khôi phục mã máy giữa luồng hoặc tiến trình.",
+      "Định danh, thay thế PID của mọi luồng hoặc tiến trình."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Mutex là đối tượng đồng bộ hóa. (Nguồn: Windows internal tr. 26.)"
+  },
+  {
+    "id": 391,
+    "chapter": "Chương 3",
+    "question": "Session 0 trong mô hình Windows được slide mô tả là loại phiên nào?",
+    "options": [
+      "Tương tác, dành cho người dùng đầu tiên.",
+      "Tương tác, dành riêng cho debugger.",
+      "Phi tương tác, dành riêng cho trình duyệt.",
+      "Phi tương tác, dành cho dịch vụ/hệ thống."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Slide mô tả session 0 là phiên phi tương tác. (Nguồn: Windows internal tr. 15.)"
+  },
+  {
+    "id": 392,
+    "chapter": "Chương 3",
+    "question": "Khi xem csrss.exe có nhiều instance hơn dự kiến trong ví dụ của slide, kết luận thích hợp nhất là gì?",
+    "options": [
+      "Chắc chắn mã độc mà không cần kiểm tra gì thêm.",
+      "Chắc chắn bình thường vì csrss.exe luôn có vô hạn instance.",
+      "Không thể đánh giá vì csrss.exe không có PID.",
+      "Có khả năng bất thường, cần đối chiếu session và cây tiến trình."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Số lượng bất thường là chỉ báo nghi vấn, không tự nó xác minh mã độc. (Nguồn: Windows internal tr. 17.)"
+  },
+  {
+    "id": 393,
+    "chapter": "Chương 3",
+    "question": "Kỹ thuật hooking trong giáo trình giám sát API bằng cách nào?",
+    "options": [
+      "Vô hiệu hóa tất cả API trước khi mẫu được nạp.",
+      "Chuyển hướng tất cả API sang bảng hash tĩnh.",
+      "Thay API bằng tập tin Registry để không cần thực thi.",
+      "Chuyển hướng luồng từ API qua đoạn mã giám sát."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Hooking chèn/ghi đè một phần mã API để quan sát lời gọi. (Nguồn: Giáo trình 2025 tr. 69.)"
+  },
+  {
+    "id": 394,
+    "chapter": "Chương 3",
+    "question": "Tình huống nào minh họa nhược điểm về coverage của sandbox?",
+    "options": [
+      "Mã độc hoạt động ngay và mọi sự kiện đều được ghi đầy đủ.",
+      "Mã độc chỉ hoạt động sau nhiều ngày nhưng phiên quan sát kết thúc sớm.",
+      "Mã độc gửi dữ liệu qua kênh mạng giả được ghi lại.",
+      "Mã độc đã được xác minh có cùng hash với mẫu cũ."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Giới hạn thời gian quan sát có thể bỏ lỡ hành vi kích hoạt muộn. (Nguồn: Phân tích động tr. 8.)"
+  },
+  {
+    "id": 395,
+    "chapter": "Chương 3",
+    "question": "So với emulation, ưu điểm được giáo trình nhấn mạnh của hướng hypervisor là gì?",
+    "options": [
+      "Bắt buộc chạy chậm hơn mọi loại giả lập.",
+      "Độ ẩn mình của lớp giám sát thường tốt hơn.",
+      "Không thể giám sát hành vi khi mẫu đang thực thi.",
+      "Chỉ quan sát được tệp, không quan sát được bộ nhớ."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Giáo trình nêu hypervisor khó bị mẫu phát hiện hơn so với giả lập. (Nguồn: Giáo trình 2025 tr. 69.)"
+  },
+  {
+    "id": 396,
+    "chapter": "Chương 3",
+    "question": "Đặc điểm nổi bật của Any.Run được slide nêu là gì?",
+    "options": [
+      "Cho tương tác trực tiếp với môi trường phân tích.",
+      "Chỉ chạy offline sau khi tự cài đặt local.",
+      "Chỉ phân tích tĩnh mà không chạy tệp.",
+      "Chỉ cho tải tệp nhưng cấm tương tác với phiên phân tích."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Any.Run hỗ trợ tương tác và điều chỉnh trong phiên sandbox. (Nguồn: Phân tích động tr. 9.)"
+  },
+  {
+    "id": 397,
+    "chapter": "Chương 3",
+    "question": "Hạn chế nào vẫn tồn tại dù phân tích động quan sát được hành vi thật?",
+    "options": [
+      "Không bao giờ phát hiện hoạt động mạng.",
+      "Luôn tiết lộ toàn bộ chức năng của mẫu.",
+      "Không thể phát hiện thay đổi Registry.",
+      "Không chắc tiết lộ toàn bộ chức năng của mẫu."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Một nhánh có điều kiện có thể chưa kích hoạt trong lần chạy. (Nguồn: Phân tích động tr. 5; Giáo trình 2025 tr. 70-71.)"
+  },
+  {
+    "id": 398,
+    "chapter": "Chương 3",
+    "question": "Trong mô hình hai VM của slide, máy nào đóng vai trò nạn nhân (victim)?",
+    "options": [
+      "Dịch vụ DNS bên ngoài.",
+      "VM Windows.",
+      "VM Linux sniffer.",
+      "Máy host vật lý."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Sơ đồ có Windows Victim và Linux Sniffer. (Nguồn: Phân tích động tr. 6 (sơ đồ).)"
+  },
+  {
+    "id": 399,
+    "chapter": "Chương 3",
+    "question": "Cơ chế nhận diện mã tái sử dụng của Intezer Analyze được gọi là gì trong slide?",
+    "options": [
+      "Code API logging.",
+      "Code DNS mapping.",
+      "Code DLL injection.",
+      "Code DNA mapping."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Intezer so khớp các mảnh code với mã đã biết. (Nguồn: Phân tích động tr. 12.)"
+  },
+  {
+    "id": 400,
+    "chapter": "Chương 3",
+    "question": "Hạn chế đặc trưng của hooking là gì?",
+    "options": [
+      "Không quan sát được lời gọi API của mẫu.",
+      "Bắt buộc thực thi mẫu trên máy chủ thật.",
+      "Có thể bị phát hiện do kiểm tra tính toàn vẹn API.",
+      "Chắc chắn không bị phát hiện vì hoàn toàn ngoài tiến trình."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "API hook có thể làm thay đổi mã và bị integrity checks phát hiện. (Nguồn: Giáo trình 2025 tr. 69.)"
+  },
+  {
+    "id": 401,
+    "chapter": "Chương 3",
+    "question": "Trong phân tích dựa trên hypervisor, lớp giám sát nằm ở vị trí nào?",
+    "options": [
+      "Giữa phần cứng và hệ điều hành.",
+      "Giữa registry hive và registry key.",
+      "Giữa trình duyệt và trang web.",
+      "Giữa lệnh shell và tham số chương trình."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Hypervisor giám sát ở mức dưới hệ điều hành. (Nguồn: Giáo trình 2025 tr. 69.)"
+  },
+  {
+    "id": 402,
+    "chapter": "Chương 3",
+    "question": "Trong mô hình hai VM của slide, máy nào giữ vai trò sniffer và dịch vụ mạng mô phỏng?",
+    "options": [
+      "Máy host vật lý.",
+      "VM không xác định.",
+      "VM Windows victim.",
+      "VM Linux."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Slide xác định Linux là Sniffer trong mạng host-only. (Nguồn: Phân tích động tr. 6 (sơ đồ).)"
+  },
+  {
+    "id": 403,
+    "chapter": "Chương 3",
+    "question": "Hạn chế nổi bật của bare-metal được nêu trong giáo trình là gì?",
+    "options": [
+      "Không tương thích với mọi tệp thực thi Windows.",
+      "Không thể giám sát kết nối mạng.",
+      "Rủi ro trực tiếp với phần cứng/hệ thống thật cao.",
+      "Không thể chạy phần mềm có mã máy."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Bare-metal yêu cầu kiểm soát chặt vì mẫu thực thi trên máy vật lý. (Nguồn: Giáo trình 2025 tr. 70.)"
+  },
+  {
+    "id": 404,
+    "chapter": "Chương 3",
+    "question": "Trong tiến trình phân tích mã độc, phân tích động thường được dùng sau bước nào?",
+    "options": [
+      "Phân tích động nâng cao.",
+      "Khôi phục dữ liệu production.",
+      "Công bố báo cáo cuối cùng.",
+      "Phân tích tĩnh cơ bản."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Slide nói phân tích động thường sau phân tích tĩnh cơ bản. (Nguồn: Phân tích động tr. 5.)"
+  },
+  {
+    "id": 405,
+    "chapter": "Chương 3",
+    "question": "Bare-metal trong phân loại kiến trúc được hiểu là gì?",
+    "options": [
+      "Chỉ phân tích byte trên đĩa, không thực thi.",
+      "Chạy trên emulator, không qua hệ điều hành.",
+      "Chạy trên phần cứng thực, không qua VM/emulator.",
+      "Chạy trên VM, không qua phần cứng thực."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Bare-metal có độ thực nhưng nguy cơ gây hại máy thật rất lớn. (Nguồn: Giáo trình 2025 tr. 70.)"
+  },
+  {
+    "id": 406,
+    "chapter": "Chương 3",
+    "question": "Dữ liệu nào thường được quan sát trực tiếp trong phân tích động?",
+    "options": [
+      "Tạo tiến trình, thay đổi Registry, tệp và kết nối mạng.",
+      "Chữ ký MZ mà không cần vận hành chương trình.",
+      "Tên hàm trong bảng imports nhưng tuyệt đối không có runtime.",
+      "Chỉ mã băm mà không cần chạy mã độc."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Tài liệu liệt kê nhóm host và network indicators khi mẫu thực thi. (Nguồn: Giáo trình 2025 tr. 67-68.)"
+  },
+  {
+    "id": 407,
+    "chapter": "Chương 3",
+    "question": "Khác biệt quyết định của phân tích động so với phân tích tĩnh là gì?",
+    "options": [
+      "Chỉ tính hash và tra cứu cơ sở dữ liệu trước thực thi.",
+      "Không thực thi mẫu nhưng vẫn quan sát trực tiếp hành vi.",
+      "Chỉ kiểm tra nội dung nhị phân khi mẫu chưa chạy.",
+      "Thực thi mẫu trong môi trường kiểm soát để quan sát hành vi."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Phân tích động chạy mẫu trong môi trường cô lập. (Nguồn: Phân tích động tr. 4; Giáo trình 2025 tr. 67.)"
+  },
+  {
+    "id": 408,
+    "chapter": "Chương 3",
+    "question": "Nhóm sandbox nào nằm trong các loại hình được slide liệt kê?",
+    "options": [
+      "Tự xây dựng, mã nguồn mở và có trả phí.",
+      "Có trả phí, chỉ kiểm tra file signature và chỉ Registry.",
+      "Mã nguồn mở, chỉ tĩnh và chỉ trình gỡ lỗi.",
+      "Tự xây dựng, chỉ BIOS và chỉ bare-metal."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide phân loại các dạng sandbox theo mô hình triển khai/sử dụng. (Nguồn: Phân tích động tr. 7.)"
+  },
+  {
+    "id": 409,
+    "chapter": "Chương 3",
+    "question": "Nguy cơ riêng tư nào gắn với sandbox trực tuyến được slide cảnh báo?",
+    "options": [
+      "Thông tin nhạy cảm trong mẫu có thể bị tiết lộ.",
+      "Thông tin nhạy cảm trong mẫu sẽ không bao giờ được ghi nhận.",
+      "Thông tin nhạy cảm trong mẫu luôn được ẩn danh.",
+      "Thông tin nhạy cảm chỉ tồn tại nếu file là DLL."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide liệt kê lộ thông tin nhạy cảm là nhược điểm của sandbox. (Nguồn: Phân tích động tr. 8.)"
+  },
+  {
+    "id": 410,
+    "chapter": "Chương 3",
+    "question": "Emulation trong phân loại theo kiến trúc mô phỏng trực tiếp những thành phần nào?",
+    "options": [
+      "Chỉ không gian đĩa mà không có bộ nhớ.",
+      "CPU, bộ nhớ và thiết bị ngoại vi bằng phần mềm.",
+      "Chỉ tiến trình hệ thống mà không có CPU.",
+      "Chỉ file hash và địa chỉ DNS bằng phần mềm."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Emulator mô phỏng hệ thống tính toán, đổi lại hiệu năng và khả năng bị phát hiện. (Nguồn: Giáo trình 2025 tr. 69.)"
+  },
+  {
+    "id": 411,
+    "chapter": "Chương 3",
+    "question": "Mục tiêu chính của phân tích động cơ bản so với phân tích tĩnh là gì?",
+    "options": [
+      "Kiểm chứng các nhận định về chức năng chỉ bằng tên tệp.",
+      "Kiểm chứng các nhận định về chức năng chỉ bằng chữ ký MZ.",
+      "Kiểm chứng các nhận định về chức năng bằng hành vi thực thi.",
+      "Kiểm chứng các nhận định về chức năng chỉ bằng entropy."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Động cơ bản kiểm chứng giả định từ tĩnh bằng quan sát hành vi thực. (Nguồn: Giáo trình 2025 tr. 70.)"
+  },
+  {
+    "id": 412,
+    "chapter": "Chương 3",
+    "question": "Theo slide tại thời điểm biên soạn, giới hạn tải lên của Valkyrie là bao nhiêu?",
+    "options": [
+      "150 MB.",
+      "200 MB.",
+      "100 MB.",
+      "20 MB."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide ghi giới hạn 150 MB cho Valkyrie. (Nguồn: Phân tích động tr. 11.)"
+  },
+  {
+    "id": 413,
+    "chapter": "Chương 3",
+    "question": "Theo slide tại thời điểm biên soạn, giới hạn tải lên của Hybrid Analysis được nêu là bao nhiêu?",
+    "options": [
+      "200 MB.",
+      "20 MB.",
+      "150 MB.",
+      "100 MB."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Đây là số liệu trong tài liệu, không khẳng định giới hạn dịch vụ hiện tại. (Nguồn: Phân tích động tr. 10.)"
+  },
+  {
+    "id": 414,
+    "chapter": "Chương 3",
+    "question": "Nếu mẫu chỉ hoạt động khi có Registry key cụ thể mà sandbox thiếu, hệ quả có thể là gì?",
+    "options": [
+      "Hành vi quan trọng không được kích hoạt trong lần phân tích.",
+      "Hành vi quan trọng luôn được kích hoạt trong lần phân tích.",
+      "Toàn bộ phiên phân tích chuyển thành phân tích tĩnh.",
+      "Các Registry key bị tự động thêm vào host thật."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Môi trường sandbox thiếu điều kiện có thể làm mẫu không bộc lộ hành vi. (Nguồn: Phân tích động tr. 8.)"
+  },
+  {
+    "id": 415,
+    "chapter": "Chương 3",
+    "question": "Lựa chọn mạng nào sát với ví dụ lab cô lập trên slide?",
+    "options": [
+      "Linux VM dùng NAT công cộng cho mẫu ở mọi lần chạy.",
+      "Windows và Linux VM trên mạng host-only được kiểm soát.",
+      "Windows VM nối trực tiếp tới hạ tầng thật không kiểm soát.",
+      "Windows và Linux VM cùng bridge vào mạng công cộng."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Slide nêu host-only mode trong môi trường thử nghiệm. (Nguồn: Phân tích động tr. 6 (sơ đồ).)"
+  },
+  {
+    "id": 416,
+    "chapter": "Chương 3",
+    "question": "Trong sơ đồ lab Host-only, DNS và gateway của máy Windows được đặt tới địa chỉ nào?",
+    "options": [
+      "Địa chỉ IP của chính Windows VM (192.168.0.2).",
+      "Địa chỉ IP của Linux VM (192.168.0.1).",
+      "Địa chỉ IP của host thật (192.168.0.3).",
+      "Địa chỉ IP công cộng (8.8.8.8)."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Sơ đồ gán DNS và Gateway của Windows về Linux VM. (Nguồn: Phân tích động tr. 6 (sơ đồ).)"
+  },
+  {
+    "id": 417,
+    "chapter": "Chương 3",
+    "question": "Loại tệp nào được slide nêu là KHÔNG được Intezer Analyze hỗ trợ?",
+    "options": [
+      "Tệp thực thi Linux dạng ELF x86.",
+      "Tài liệu Office như .doc, .ppt, .xls.",
+      "Tệp PE Windows như .exe, .dll, .sys.",
+      "Tệp thực thi Linux dạng ELF x64."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Slide phân biệt executable với tài liệu văn phòng. (Nguồn: Phân tích động tr. 12.)"
+  },
+  {
+    "id": 418,
+    "chapter": "Chương 3",
+    "question": "Một mẫu tự phát hiện đang chạy trong VM có thể dẫn tới sai lệch nào?",
+    "options": [
+      "Dừng hoặc thay đổi hành vi so với môi trường thực.",
+      "Tự xóa mọi snapshot của máy chủ vật lý.",
+      "Luôn bộc lộ đầy đủ hành vi như môi trường thực.",
+      "Chuyển từ DLL sang EXE mà không thay đổi hoạt động."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Anti-VM là một rào cản đối với quan sát hành vi. (Nguồn: Phân tích động tr. 8; Giáo trình 2025 tr. 68.)"
+  },
+  {
+    "id": 419,
+    "chapter": "Chương 3",
+    "question": "Theo slide, giới hạn tải lên của Intezer Analyze được nêu là bao nhiêu?",
+    "options": [
+      "150 MB.",
+      "200 MB.",
+      "100 MB.",
+      "20 MB."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Giới hạn ghi trong slide là 20 MB (thời điểm soạn). (Nguồn: Phân tích động tr. 12.)"
+  },
+  {
+    "id": 420,
+    "chapter": "Chương 3",
+    "question": "Điểm khác nhau giữa dynamic analysis và sandbox là gì?",
+    "options": [
+      "Dynamic analysis là chữ ký; sandbox là họ mã độc.",
+      "Dynamic analysis là môi trường; sandbox là thuật toán băm.",
+      "Dynamic analysis là trình giả lập BIOS; sandbox là bảng API.",
+      "Dynamic analysis là phương pháp; sandbox là môi trường hỗ trợ chạy/quan sát."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Sandbox là môi trường kiểm soát, phân tích động là hoạt động nghiên cứu khi thực thi. (Nguồn: Phân tích động tr. 7; Giáo trình 2025 tr. 71.)"
+  },
+  {
+    "id": 421,
+    "chapter": "Chương 3",
+    "question": "Theo bảng công cụ trong slide, Hybrid Analysis kết hợp những kỹ thuật nào?",
+    "options": [
+      "Phân tích tĩnh và chỉ hash.",
+      "Phân tích động và chỉ fuzzing.",
+      "Phân tích tĩnh và chỉ kiểm tra chứng chỉ.",
+      "Phân tích tĩnh và phân tích động."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Slide nêu Hybrid Analysis kết hợp static/dynamic. (Nguồn: Phân tích động tr. 10.)"
+  },
+  {
+    "id": 422,
+    "chapter": "Chương 3",
+    "question": "Theo slide, Process Hacker được dùng chính để khảo sát gì?",
+    "options": [
+      "Tiến trình đang chạy và các thuộc tính liên quan.",
+      "Chỉ giá trị hash trước khi chạy mẫu.",
+      "Chỉ tệp tin PDF và bảng macro.",
+      "Chỉ các chuỗi hard-coded trong file chưa chạy."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Process Hacker hỗ trợ xem process, service, network, disk. (Nguồn: Phân tích động tr. 23.)"
+  },
+  {
+    "id": 423,
+    "chapter": "Chương 3",
+    "question": "Sau khi DLL được nạp vào một tiến trình, khả năng nào là quan trọng đối với phân tích mã độc?",
+    "options": [
+      "DLL không thể truy cập bộ nhớ của tiến trình chứa nó.",
+      "DLL chỉ truy cập không gian địa chỉ của tiến trình cha.",
+      "DLL có thể truy cập không gian địa chỉ của tiến trình chứa nó.",
+      "DLL chỉ truy cập không gian địa chỉ của một Registry hive."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Tài liệu mô tả DLL có thể tương tác với bộ nhớ process chủ. (Nguồn: Phân tích động tr. 17.)"
+  },
+  {
+    "id": 424,
+    "chapter": "Chương 3",
+    "question": "Trong cú pháp rundll32 trên slide, ký tự nào dùng để gọi export bằng ordinal?",
+    "options": [
+      "Dấu # trước số ordinal.",
+      "Dấu $ trước số ordinal.",
+      "Dấu @ trước số ordinal.",
+      "Dấu % trước số ordinal."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Ví dụ: rundll32.exe lab03-02.dll, #1. (Nguồn: Phân tích động tr. 18.)"
+  },
+  {
+    "id": 425,
+    "chapter": "Chương 3",
+    "question": "Vì sao một DLL có thể thực thi mã trong DLLMain dù rundll32 báo 'Missing entry'?",
+    "options": [
+      "Thông báo Missing entry có nghĩa DLL hoàn toàn chưa được nạp.",
+      "DLLMain chỉ chạy sau khi tìm thấy export hợp lệ.",
+      "DLLMain chạy trong quá trình nạp DLL, trước bước tìm export.",
+      "Thông báo Missing entry tự động vô hiệu hóa DLLMain."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Sơ đồ mô tả DLL được nạp và DLLMain được gọi trước khi truy xuất hàm export. (Nguồn: Phân tích động tr. 19 (sơ đồ).)"
+  },
+  {
+    "id": 426,
+    "chapter": "Chương 3",
+    "question": "Bốn nhóm giám sát chính trong phân tích động cơ bản trên slide là gì?",
+    "options": [
+      "Tiến trình, hệ thống tệp, Registry và mạng.",
+      "Mạng, mã nguồn, bảng import và disassembler.",
+      "Tiến trình, hash, chữ ký và entropy.",
+      "Registry, PE headers, YARA và hash."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide liệt kê process/file system/registry/network monitoring. (Nguồn: Phân tích động tr. 20.)"
+  },
+  {
+    "id": 427,
+    "chapter": "Chương 3",
+    "question": "Khi nghi ngờ một DLL được nạp sau lúc khởi động tiến trình, tài liệu gợi ý đối chiếu gì?",
+    "options": [
+      "Hash trong Regshot với mã IP của DNS server.",
+      "DLL runtime trong Process Explorer với DLL liệt kê bởi Dependency Walker.",
+      "PID trong Task Manager với số cột của tệp PDF.",
+      "MAC trong Wireshark với chữ ký file MZ."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "So sánh runtime DLL và dependency tĩnh để thấy DLL nạp động. (Nguồn: Phân tích động tr. 28.)"
+  },
+  {
+    "id": 428,
+    "chapter": "Chương 3",
+    "question": "Nút Verify trong tab Image theo slide có nhiệm vụ gì?",
+    "options": [
+      "Xác minh tệp thực thi Windows trên đĩa.",
+      "Xác minh mọi byte mã thực thi trong RAM.",
+      "Xác minh dữ liệu Registry sau khởi động.",
+      "Xác minh tính hợp pháp của tất cả kết nối DNS."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide nhấn mạnh Verify kiểm tra image trên đĩa, không bảo đảm mã trong memory sạch. (Nguồn: Phân tích động tr. 27.)"
+  },
+  {
+    "id": 429,
+    "chapter": "Chương 3",
+    "question": "Công cụ nào hiển thị các DLL được nạp vào một tiến trình từ dòng lệnh theo slide?",
+    "options": [
+      "Handle/Handle64.",
+      "Listdlls/Listdlls64.",
+      "Regshot.",
+      "Procmon/Procmon64."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Listdlls tập trung liệt kê DLL đang nạp. (Nguồn: Behavior Addition tr. 11.)"
+  },
+  {
+    "id": 430,
+    "chapter": "Chương 3",
+    "question": "Profiling Events của Procmon liên quan trực tiếp tới loại thông tin nào?",
+    "options": [
+      "Thời gian CPU và bộ nhớ được các tiến trình/luồng sử dụng.",
+      "Chỉ URL trong file nhị phân chưa chạy.",
+      "Chỉ mật khẩu trong Registry Run key.",
+      "Chỉ phiên bản firmware của card mạng."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Profiling đánh dấu hoạt động tài nguyên của process/thread. (Nguồn: Behavior Addition tr. 17.)"
+  },
+  {
+    "id": 431,
+    "chapter": "Chương 3",
+    "question": "Điều gì có thể xảy ra khi Procmon ghi quá nhiều sự kiện vào RAM?",
+    "options": [
+      "Máy ảo luôn nhanh hơn vì dùng nhiều bộ nhớ.",
+      "Tất cả kết nối mạng từ mẫu tự chuyển về 127.0.0.1.",
+      "Máy ảo bị chậm hoặc treo vì dùng nhiều bộ nhớ.",
+      "Toàn bộ mã độc tự động được khôi phục thành mã nguồn."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Slide lưu ý Procmon có thể gây áp lực bộ nhớ. (Nguồn: Phân tích động tr. 24.)"
+  },
+  {
+    "id": 432,
+    "chapter": "Chương 3",
+    "question": "Khi sợ hết RAM trong lúc thu log, tính năng Procmon nào giúp ghi sự kiện xuống đĩa?",
+    "options": [
+      "Resolve Network Addresses.",
+      "Backing Files.",
+      "Drop Filtered Events.",
+      "Boot Logging."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Backing file cho phép lưu log vào file thay vì chỉ RAM. (Nguồn: Behavior Addition tr. 23.)"
+  },
+  {
+    "id": 433,
+    "chapter": "Chương 3",
+    "question": "Nhóm sự kiện Registry Activity của Procmon gồm thao tác nào?",
+    "options": [
+      "FileClose, FileWrite và FileDelete.",
+      "CreateProcess, ThreadCreate và TerminateProcess.",
+      "TCP Connect, UDP Send và DNS Response.",
+      "RegCreateKey, RegSetValue và RegQueryValue."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Các sự kiện Reg* thuộc registry activity. (Nguồn: Behavior Addition tr. 16.)"
+  },
+  {
+    "id": 434,
+    "chapter": "Chương 3",
+    "question": "'History Depth' của Procmon kiểm soát nội dung nào?",
+    "options": [
+      "Số lượng tài khoản trong Windows Registry.",
+      "Số lượng địa chỉ DNS có thể trả lời.",
+      "Số lượng process được khởi tạo trong phiên.",
+      "Số lượng bản ghi sự kiện được giữ lại."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "History Depth giới hạn số mục nhật ký còn lưu. (Nguồn: Behavior Addition tr. 23.)"
+  },
+  {
+    "id": 435,
+    "chapter": "Chương 3",
+    "question": "Thứ tự nào khớp sơ đồ chạy rundll32 từ slide?",
+    "options": [
+      "Tìm export → gọi export → kiểm tra cú pháp → nạp DLL/DLLMain.",
+      "Nạp DLL/DLLMain → kiểm tra cú pháp → gọi export → tìm export.",
+      "Kiểm tra cú pháp → gọi export → nạp DLL/DLLMain → tìm export.",
+      "Kiểm tra cú pháp → nạp DLL/DLLMain → tìm export → gọi export."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Sơ đồ nhấn mạnh DLLMain xảy ra lúc nạp, trước tìm hàm xuất. (Nguồn: Phân tích động tr. 19 (sơ đồ).)"
+  },
+  {
+    "id": 436,
+    "chapter": "Chương 3",
+    "question": "Vì sao Verify ảnh thực thi trên đĩa có thể không đủ khi nghi process hollowing?",
+    "options": [
+      "Ảnh trên đĩa có thể hợp lệ nhưng mã trong bộ nhớ đã bị thay thế.",
+      "Process hollowing chỉ thay đổi tên tệp và không đụng bộ nhớ.",
+      "Ảnh trên đĩa luôn đồng nhất với mã đang chạy trong mọi tình huống.",
+      "Verify tự phân tích mọi vùng nhớ của mọi process cùng lúc."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide gợi ý so sánh strings trên đĩa và memory khi image được thay thế. (Nguồn: Phân tích động tr. 27-28.)"
+  },
+  {
+    "id": 437,
+    "chapter": "Chương 3",
+    "question": "Dữ liệu nào có thể xem trong phần Threads của Process Explorer?",
+    "options": [
+      "Thông tin về các luồng thuộc tiến trình.",
+      "Chỉ bảng phân vùng PE trên đĩa.",
+      "Chỉ các file macro trong tài liệu Office.",
+      "Chỉ mối quan hệ DNS giữa hai server."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Threads tab hiển thị luồng và hoạt động liên quan. (Nguồn: Phân tích động tr. 27.)"
+  },
+  {
+    "id": 438,
+    "chapter": "Chương 3",
+    "question": "Khác nhau giữa kết quả .txt và .csv của Noriben theo slide là gì?",
+    "options": [
+      ".txt là sự kiện theo thời gian; .csv là sự kiện phân loại.",
+      ".txt là sự kiện phân loại; .csv là sự kiện theo thời gian.",
+      ".txt là file thực thi; .csv là bản dump bộ nhớ.",
+      ".txt là chữ ký YARA; .csv là mã nhị phân."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Slide mô tả hai đầu ra với cách tổ chức khác nhau. (Nguồn: Phân tích động tr. 25.)"
+  },
+  {
+    "id": 439,
+    "chapter": "Chương 3",
+    "question": "Công cụ nào được slide nêu để tự động thử gọi nhiều export của DLL?",
+    "options": [
+      "DLLRunner.",
+      "ApateDNS.",
+      "Regshot.",
+      "ListDLLs."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "DLLRunner được dẫn để thử các export function. (Nguồn: Phân tích động tr. 18.)"
+  },
+  {
+    "id": 440,
+    "chapter": "Chương 3",
+    "question": "Trong Process Explorer, tab TCP/IP cung cấp thông tin gì?",
+    "options": [
+      "Địa chỉ export của DLL và mã giả.",
+      "Tất cả các khóa Registry bị xóa.",
+      "Kết nối đang hoạt động và cổng đang lắng nghe.",
+      "Thứ tự ưu tiên của thư mục Program Files."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Slide định nghĩa TCP/IP tab về network connection. (Nguồn: Phân tích động tr. 27.)"
+  },
+  {
+    "id": 441,
+    "chapter": "Chương 3",
+    "question": "Ưu điểm cụ thể của Noriben khi hỗ trợ Procmon là gì?",
+    "options": [
+      "Chỉ trích xuất strings từ file mà không quan sát chạy.",
+      "Có bộ lọc mặc định giúp bớt sự kiện nhiễu.",
+      "Tự chạy malware trên host thật để dễ đối chiếu.",
+      "Tắt mọi tính năng ghi sự kiện của Procmon."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Noriben giảm nhiễu qua bộ lọc mặc định. (Nguồn: Phân tích động tr. 25.)"
+  },
+  {
+    "id": 442,
+    "chapter": "Chương 3",
+    "question": "Đặc điểm nào khiến phân tích DLL độc hại thường khó hơn EXE trong slide?",
+    "options": [
+      "DLL luôn có giao diện riêng để hiển thị hành vi.",
+      "DLL cần được nạp/gọi đúng hàm qua một tiến trình chủ.",
+      "DLL không thể chứa hàm xuất và không thể chứa mã thực thi.",
+      "DLL luôn tự thực thi ngay khi được sao chép vào đĩa."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "DLL có cơ chế nạp và hàm xuất, không phải executable độc lập. (Nguồn: Phân tích động tr. 17-18.)"
+  },
+  {
+    "id": 443,
+    "chapter": "Chương 3",
+    "question": "Procmon có thể tạo bộ lọc theo tập thuộc tính nào?",
+    "options": [
+      "PID, CommandLine, Image Path, Process Name.",
+      "PID, PDB signature, section hash, packer ID.",
+      "PID, MD5, fuzzy hash, TLSH.",
+      "PID, entropy, magic byte, YARA rule."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide chỉ ra các thuộc tính lọc hành vi runtime. (Nguồn: Behavior Addition tr. 19.)"
+  },
+  {
+    "id": 444,
+    "chapter": "Chương 3",
+    "question": "Công cụ Sysinternals nào dùng để liệt kê handle của tiến trình?",
+    "options": [
+      "Autoruns/Autoruns64.",
+      "Procmon/Procmon64.",
+      "Listdlls/Listdlls64.",
+      "Handle/Handle64."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Handle liệt kê tham chiếu đối tượng kernel của process. (Nguồn: Behavior Addition tr. 12.)"
+  },
+  {
+    "id": 445,
+    "chapter": "Chương 3",
+    "question": "Trong Process Explorer, tab Image cung cấp thông tin gì?",
+    "options": [
+      "Đường dẫn tệp thực thi của tiến trình trên đĩa.",
+      "Danh sách tất cả packet trong mạng.",
+      "Lịch sử mọi lần login của máy.",
+      "Giá trị của toàn bộ Registry hive."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Image tab hiển thị đường dẫn đến executable image. (Nguồn: Phân tích động tr. 27.)"
+  },
+  {
+    "id": 446,
+    "chapter": "Chương 3",
+    "question": "Vì sao một DLL độc hại thường cần tiến trình chủ để chạy?",
+    "options": [
+      "DLL chỉ có thể được thực thi ở chế độ BIOS.",
+      "DLL bắt buộc được Windows mở như tài liệu PDF.",
+      "DLL luôn bị Windows cấm nạp vào tiến trình.",
+      "DLL không phải chương trình được chạy bằng nhấp đúp như EXE."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Slide phân tích động nói DLL cần host process và có thể được nạp vào process hợp pháp. (Nguồn: Phân tích động tr. 17.)"
+  },
+  {
+    "id": 447,
+    "chapter": "Chương 3",
+    "question": "Nhóm Network Activity trong Procmon ghi lại thành phần nào?",
+    "options": [
+      "Nguồn và đích của các hive Registry.",
+      "Nguồn và đích của mọi tệp ZIP trên đĩa.",
+      "Nguồn và đích trong hoạt động TCP/UDP.",
+      "Nguồn và đích của từng đoạn mã assembly."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Slide mô tả Procmon ghi địa chỉ mạng của TCP và UDP. (Nguồn: Behavior Addition tr. 18.)"
+  },
+  {
+    "id": 448,
+    "chapter": "Chương 3",
+    "question": "Nhóm File System Activity của Procmon bao gồm gì?",
+    "options": [
+      "Mở, ghi, đóng và truy vấn tên hive.",
+      "Mở, ghi, đóng và truy vấn thuộc tính tệp.",
+      "Mở, ghi, đóng và truy vấn chính sách DNS.",
+      "Mở, ghi, đóng và truy vấn giá trị PID."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Slide nêu các hoạt động trên file và thư mục. (Nguồn: Behavior Addition tr. 17.)"
+  },
+  {
+    "id": 449,
+    "chapter": "Chương 3",
+    "question": "Trong ví dụ rundll32.exe lab03-02.dll, Install, 'Install' đại diện cho gì?",
+    "options": [
+      "Tên hàm export được gọi.",
+      "Tên tệp DLL được nạp.",
+      "Số ordinal của DLL.",
+      "Tên tiến trình cha của rundll32."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Sau dấu phẩy là tên hàm export. (Nguồn: Phân tích động tr. 18.)"
+  },
+  {
+    "id": 450,
+    "chapter": "Chương 3",
+    "question": "Process Explorer hỗ trợ xem quan hệ nào giữa các tiến trình?",
+    "options": [
+      "Tệp ZIP cha và tệp ZIP con.",
+      "Registry hive cha và registry hive con.",
+      "Hệ điều hành cha và hệ điều hành con.",
+      "Tiến trình cha và tiến trình con."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Procexp cung cấp cây quan hệ process. (Nguồn: Phân tích động tr. 26.)"
+  },
+  {
+    "id": 451,
+    "chapter": "Chương 3",
+    "question": "Trong cú pháp rundll32, phần 'optional arguments' được truyền cho thành phần nào?",
+    "options": [
+      "Hàm export được gọi.",
+      "Cơ sở dữ liệu mẫu VirusTotal.",
+      "Bảng hash của tệp DLL.",
+      "Hệ điều hành chủ, không truyền vào hàm."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Đối số tùy chọn theo slide được truyền vào hàm xuất. (Nguồn: Phân tích động tr. 18.)"
+  },
+  {
+    "id": 452,
+    "chapter": "Chương 3",
+    "question": "Lệnh rundll32.exe trong slide dùng để thực hiện thao tác gì?",
+    "options": [
+      "Nạp EXE và giải mã mọi chuỗi trong tiến trình.",
+      "Nạp DLL và liệt kê mọi Registry hive tự động.",
+      "Nạp EXE và gọi hàm import theo tên hoặc ordinal.",
+      "Nạp DLL và gọi hàm export theo tên hoặc ordinal."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "rundll32 là công cụ nạp DLL và gọi entry được chỉ định. (Nguồn: Phân tích động tr. 18.)"
+  },
+  {
+    "id": 453,
+    "chapter": "Chương 3",
+    "question": "Ba kiểu sự kiện nào phản ánh hoạt động tạo hoặc khởi chạy thực thể trong Procmon?",
+    "options": [
+      "RegQueryValue, RegOpenKey, RegCloseKey.",
+      "TCP Connect, TCP Send, UDP Receive.",
+      "CreateFile, ReadFile, CloseFile.",
+      "Process Create, Process Start, Thread Create."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Các operation Process/Thread giúp thấy tiến trình và luồng mới. (Nguồn: Behavior Addition tr. 21.)"
+  },
+  {
+    "id": 454,
+    "chapter": "Chương 3",
+    "question": "Boot Logging của Procmon có lợi ích gì khi phân tích persistence?",
+    "options": [
+      "Ghi sự kiện từ giai đoạn sớm của quá trình khởi động.",
+      "Chỉ ghi sự kiện sau khi user mở Procmon thủ công.",
+      "Chỉ ghi sự kiện khi tiến trình đã kết thúc.",
+      "Chỉ ghi sự kiện từ ứng dụng Office."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Boot logging thấy driver, dịch vụ, đăng nhập trước hoặc trong startup. (Nguồn: Behavior Addition tr. 22.)"
+  },
+  {
+    "id": 455,
+    "chapter": "Chương 3",
+    "question": "Muốn chỉ xem các DLL hoặc executable được mã độc nạp, nên chọn operation nào trong Procmon?",
+    "options": [
+      "TCP Send.",
+      "RegSetValue.",
+      "CreateFile.",
+      "Load Image."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Lọc Load Image để quan sát nạp module. (Nguồn: Behavior Addition tr. 20.)"
+  },
+  {
+    "id": 456,
+    "chapter": "Chương 3",
+    "question": "Process Monitor khác Process Explorer nổi bật ở đặc điểm nào?",
+    "options": [
+      "Chỉ cho thấy cây tiến trình và không ghi sự kiện.",
+      "Chỉ tính giá trị MD5 của file thực thi.",
+      "Ghi các sự kiện thao tác cấp thấp theo thời gian thực.",
+      "Chỉ liệt kê DLL được nạp trước lúc chạy."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Procmon ghi event; Procexp phục vụ quan sát trạng thái và handles/DLL. (Nguồn: Behavior Addition tr. 13.)"
+  },
+  {
+    "id": 457,
+    "chapter": "Chương 3",
+    "question": "Điểm rủi ro của tùy chọn 'Drop Filtered Events' là gì?",
+    "options": [
+      "Event ngoài bộ lọc không được lưu nên không thể khôi phục.",
+      "Event ngoài bộ lọc được gửi tự động lên VirusTotal.",
+      "Event ngoài bộ lọc được chuyển thành registry key.",
+      "Event ngoài bộ lọc vẫn được lưu đầy đủ mặc định."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide cảnh báo có thể mất vĩnh viễn bằng chứng ngoài điều kiện lọc. (Nguồn: Behavior Addition tr. 23.)"
+  },
+  {
+    "id": 458,
+    "chapter": "Chương 3",
+    "question": "Nhóm Process and Thread Activity của Procmon gồm sự kiện nào?",
+    "options": [
+      "Chỉ ghi các bản tin DNS từ server.",
+      "Tạo hoặc kết thúc registry hive và ghi AV signature.",
+      "Chỉ so sánh các hash trước/sau phân tích.",
+      "Tạo hoặc kết thúc process/thread và nạp DLL."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Process/thread events bao gồm tạo/hủy và load image/DLL. (Nguồn: Behavior Addition tr. 18.)"
+  },
+  {
+    "id": 459,
+    "chapter": "Chương 3",
+    "question": "Noriben hoạt động cùng công cụ nào để tổng hợp nhật ký hành vi?",
+    "options": [
+      "Process Explorer (Procexp).",
+      "Dependency Walker (Depends).",
+      "IDA Pro (Disassembler).",
+      "Process Monitor (Procmon)."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Noriben là script Python dựa trên Procmon. (Nguồn: Phân tích động tr. 25.)"
+  },
+  {
+    "id": 460,
+    "chapter": "Chương 3",
+    "question": "Bộ lọc Procmon nào được slide nhấn mạnh để giảm nhiễu khi theo dõi một mẫu?",
+    "options": [
+      "Process Name, Entropy và Signature.",
+      "Process Name, Family và Packer.",
+      "Process Name, MD5 và SHA256.",
+      "Process Name, Operation và Detail."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Ba trường lọc được nêu trực tiếp trên slide. (Nguồn: Phân tích động tr. 24.)"
+  },
+  {
+    "id": 461,
+    "chapter": "Chương 3",
+    "question": "Sự khác biệt giữa một handle mở và một hoạt động đọc/ghi trên file được phản ánh ở đâu?",
+    "options": [
+      "Procexp cho thấy handle; Procmon cho thấy thao tác thực tế.",
+      "Procexp cho thấy thao tác thực tế; Procmon chỉ thấy handle.",
+      "Cả hai công cụ chỉ hiển thị tên file, không thấy thao tác.",
+      "Cả hai công cụ chỉ theo dõi mã băm của file."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide so sánh trạng thái handle với event cấp thấp. (Nguồn: Behavior Addition tr. 13.)"
+  },
+  {
+    "id": 462,
+    "chapter": "Chương 3",
+    "question": "Trong ví dụ rundll32.exe lab03-02.dll, #1, '#1' biểu thị gì?",
+    "options": [
+      "Ordinal của hàm export.",
+      "PID của tiến trình host.",
+      "Session ID của tiến trình.",
+      "Số lượng luồng của DLL."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "rundll32 hỗ trợ gọi export theo ordinal. (Nguồn: Phân tích động tr. 18.)"
+  },
+  {
+    "id": 463,
+    "chapter": "Chương 3",
+    "question": "Khi đọc một sự kiện CreateFile từ Procmon, kết luận nào là chính xác nhất?",
+    "options": [
+      "Chắc chắn file đó đã bị xóa khỏi hệ thống.",
+      "Chắc chắn một file mới đã được tạo trên đĩa.",
+      "Có thao tác với đối tượng file; phải xem Detail để biết loại truy cập.",
+      "Chắc chắn file được mã hóa hoặc đóng gói."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "CreateFile API có thể dùng để mở tệp cho đọc/ghi, không chỉ tạo file mới. (Nguồn: Behavior Addition tr. 21.)"
+  },
+  {
+    "id": 464,
+    "chapter": "Chương 3",
+    "question": "Trong sơ đồ lab, vì sao không nên cấu hình sample truy cập C2 thật khi có thể mô phỏng?",
+    "options": [
+      "Vì điều đó tạo nguy cơ phát tán và tác động hệ thống ngoài phạm vi.",
+      "Vì DNS thật luôn chặn mọi mẫu mã độc.",
+      "Vì Wireshark không thể ghi gói của kết nối mạng thật.",
+      "Vì C2 thật luôn là dịch vụ nội bộ của máy ảo."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Tài liệu đặt ưu tiên cô lập và mô phỏng các kết nối. (Nguồn: Giáo trình 2025 tr. 96.)"
+  },
+  {
+    "id": 465,
+    "chapter": "Chương 3",
+    "question": "Cửa sổ 'Packet Details' của Wireshark được dùng chính để làm gì?",
+    "options": [
+      "Chỉ xem hàm DLL đang được nạp.",
+      "Xem các trường giao thức của gói đã chọn.",
+      "Chỉ xem nội dung tất cả hive Registry.",
+      "Chỉ xem toàn bộ tiến trình Windows."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Slide phân biệt packet list, details và hex. (Nguồn: Phân tích động tr. 31.)"
+  },
+  {
+    "id": 466,
+    "chapter": "Chương 3",
+    "question": "Mục đích của so sánh hai Registry snapshot là gì?",
+    "options": [
+      "Phát hiện thay đổi byte trong PE header của mẫu.",
+      "Phát hiện thay đổi tên miền bằng cách quét chữ ký DNS.",
+      "Phát hiện thay đổi Registry trước và sau khi chạy mẫu.",
+      "Phát hiện thay đổi Registry chỉ trong lúc tệp chưa chạy."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Regshot chụp hai trạng thái và đối chiếu. (Nguồn: Phân tích động tr. 34.)"
+  },
+  {
+    "id": 467,
+    "chapter": "Chương 3",
+    "question": "Thứ tự cấu hình ApateDNS nào khớp slide?",
+    "options": [
+      "Set IP → Select interface → Start server → Run malware.",
+      "Select interface → Run malware → Set IP → Start server.",
+      "Run malware → Start server → Set IP → Select interface.",
+      "Start server → Run malware → Select interface → Set IP."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Các bước slide đặt máy chủ giả trước lúc chạy mẫu. (Nguồn: Phân tích động tr. 29.)"
+  },
+  {
+    "id": 468,
+    "chapter": "Chương 3",
+    "question": "Trong câu lệnh nc -l -p 80, tùy chọn -l mang ý nghĩa gì?",
+    "options": [
+      "Chuyển Netcat sang chế độ giải mã DLL.",
+      "Chuyển Netcat sang chế độ lắng nghe.",
+      "Chuyển Netcat sang chế độ quét Registry.",
+      "Chuyển Netcat sang chế độ kết nối ra."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "-l biểu thị listen mode. (Nguồn: Phân tích động tr. 30.)"
+  },
+  {
+    "id": 469,
+    "chapter": "Chương 3",
+    "question": "Sự kiện nào gần nhất biểu thị khả năng tải thêm payload qua mạng?",
+    "options": [
+      "Tiến trình chỉ mở handle tới mutex.",
+      "Tiến trình chỉ đọc khóa Run trong Registry.",
+      "Tiến trình chỉ được cấp thêm một Session ID.",
+      "Tiến trình kết nối và nhận dữ liệu từ host nghi vấn."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Trao đổi dữ liệu mạng có thể liên quan tải payload hoặc exfiltration, cần đối chiếu. (Nguồn: Giáo trình 2025 tr. 78.)"
+  },
+  {
+    "id": 470,
+    "chapter": "Chương 3",
+    "question": "Vùng Hex trong Wireshark khác Packet Listing ở điểm nào?",
+    "options": [
+      "Hex thể hiện Registry; Listing liệt kê file trên đĩa.",
+      "Hex liệt kê tiến trình; Listing thể hiện byte gói.",
+      "Hex thể hiện byte gói; Listing liệt kê các gói thu được.",
+      "Hex thể hiện DLL; Listing liệt kê khóa dịch vụ."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Hai vùng có vai trò byte view và packet list. (Nguồn: Phân tích động tr. 31.)"
+  },
+  {
+    "id": 471,
+    "chapter": "Chương 3",
+    "question": "Vì sao mẫu có thể kết nối tới listener Netcat thay vì C2 thật trong lab?",
+    "options": [
+      "Procmon tự cấp IP công cộng cho Netcat.",
+      "Regshot thay đổi bảng điều khiển TCP của mẫu.",
+      "VirusTotal tự tải C2 về thay thế DLL.",
+      "ApateDNS chuyển hướng tên miền của mẫu về IP trong lab."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Slide mô tả dùng DNS giả chuyển hướng lưu lượng sang listener nội bộ. (Nguồn: Phân tích động tr. 29-30.)"
+  },
+  {
+    "id": 472,
+    "chapter": "Chương 3",
+    "question": "Mục đích phân tích an toàn khi bật INETSim thay cho kết nối C2 thật là gì?",
+    "options": [
+      "Cho mẫu giao tiếp C2 thật để nhận payload thật.",
+      "Quan sát tương tác mạng nhưng không để mẫu giao tiếp C2 thật.",
+      "Buộc mẫu tự tải lên VirusTotal khi kết nối.",
+      "Cho mẫu khai thác mạng công cộng thay vì giả lập."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Giả lập phản hồi mạng giúp thu dấu vết mà không kết nối server thật. (Nguồn: Phân tích động tr. 32.)"
+  },
+  {
+    "id": 473,
+    "chapter": "Chương 3",
+    "question": "Đâu là nhóm dịch vụ được INETSim hỗ trợ theo slide?",
+    "options": [
+      "DNS, PE, DLL, IRC, SMTP.",
+      "DNS, HTTP/HTTPS, FTP, IRC, SMTP.",
+      "DNS, SHA256, FTP, PDB, SMTP.",
+      "HTTP, Registry, DLL, PDB, PE."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Slide liệt kê trực tiếp các giao thức mô phỏng. (Nguồn: Phân tích động tr. 32.)"
+  },
+  {
+    "id": 474,
+    "chapter": "Chương 3",
+    "question": "Nếu Linux VM không có DNS server trong ví dụ trên slide, bước truy cập C2 thường dừng ở đâu?",
+    "options": [
+      "Luôn ghi được Registry RunOnce.",
+      "Luôn tải được settings.ini từ C2.",
+      "Không thể tạo bất cứ process nào.",
+      "Không phân giải được tên miền C2."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Sơ đồ cho thấy không có DNS thì domain không được resolve. (Nguồn: Phân tích động tr. 33 (sơ đồ).)"
+  },
+  {
+    "id": 475,
+    "chapter": "Chương 3",
+    "question": "Khi INETSim chạy trong Linux VM theo sơ đồ, mẫu có thể thực hiện tiếp hành động nào?",
+    "options": [
+      "Phân giải tên miền thật và bắt buộc kết nối Internet công cộng.",
+      "Khôi phục snapshot rồi tự động ngừng ghi log.",
+      "Phân giải tên miền giả và gửi HTTP tới dịch vụ mô phỏng.",
+      "Chỉ quan sát strings trên đĩa mà không tạo yêu cầu mạng."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "INETSim cho mẫu phản hồi DNS/HTTP trong mạng thí nghiệm. (Nguồn: Phân tích động tr. 33 (sơ đồ).)"
+  },
+  {
+    "id": 476,
+    "chapter": "Chương 3",
+    "question": "Netcat ở listen mode sử dụng lựa chọn nào để chỉ định cổng trong ví dụ?",
+    "options": [
+      "Tùy chọn -l.",
+      "Tùy chọn -e.",
+      "Tùy chọn -p.",
+      "Tùy chọn -n."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Trong ví dụ nc -l -p 80, -l là listen, -p chọn port. (Nguồn: Phân tích động tr. 30.)"
+  },
+  {
+    "id": 477,
+    "chapter": "Chương 3",
+    "question": "Trong Wireshark, thao tác nào cho phép xem nội dung phiên TCP như slide?",
+    "options": [
+      "Follow DLL Import.",
+      "Follow UDP Registry.",
+      "Follow Process PID.",
+      "Follow TCP Stream."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Follow TCP Stream ghép dữ liệu phiên TCP để phân tích. (Nguồn: Phân tích động tr. 31.)"
+  },
+  {
+    "id": 478,
+    "chapter": "Chương 3",
+    "question": "ApateDNS trong mô hình phân tích động có chức năng chính nào?",
+    "options": [
+      "Giả lập phản hồi HTTP body mà không xử lý DNS.",
+      "Giả lập phản hồi Registry về địa chỉ IP do người phân tích chỉ định.",
+      "Giả lập phản hồi TCP về địa chỉ IP do người phân tích chỉ định.",
+      "Giả lập phản hồi DNS về địa chỉ IP do người phân tích chỉ định."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "ApateDNS đáp ứng DNS bằng IP kiểm soát. (Nguồn: Phân tích động tr. 29.)"
+  },
+  {
+    "id": 479,
+    "chapter": "Chương 3",
+    "question": "Phân biệt Regshot với Wireshark theo đối tượng quan sát là gì?",
+    "options": [
+      "Regshot bắt gói mạng; Wireshark so sánh Registry.",
+      "Regshot thực thi DLL; Wireshark thực thi EXE.",
+      "Regshot phân tích export; Wireshark phân tích import.",
+      "Regshot so sánh Registry; Wireshark bắt và phân tích gói mạng."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Mỗi công cụ giám sát nhóm artefact riêng. (Nguồn: Phân tích động tr. 31, 34.)"
+  },
+  {
+    "id": 480,
+    "chapter": "Chương 3",
+    "question": "Sự kiện nào là Network Indicator hơn là Host Indicator?",
+    "options": [
+      "Tạo tệp trong thư mục Temp.",
+      "Nạp DLL trong tiến trình.",
+      "Tạo khóa Registry Run.",
+      "Yêu cầu kết nối tới tên miền C2."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Tên miền và IP/C2 là dấu hiệu mạng; file/Registry/process là dấu hiệu máy chủ. (Nguồn: Giáo trình 2025 tr. 67-68, 78.)"
+  },
+  {
+    "id": 481,
+    "chapter": "Chương 3",
+    "question": "Dịch vụ nào được giáo trình nêu là tra cứu lịch sử IP bị báo cáo lạm dụng?",
+    "options": [
+      "Regshot.",
+      "ScyllaHide.",
+      "ListDLLs.",
+      "AbuseIPDB."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "AbuseIPDB dùng báo cáo về địa chỉ IP. (Nguồn: Giáo trình 2025 tr. 78.)"
+  },
+  {
+    "id": 482,
+    "chapter": "Chương 3",
+    "question": "Trong Network Activities của giáo trình, một địa chỉ IP nghi vấn nên được xử lý thế nào?",
+    "options": [
+      "Mặc định kết luận an toàn nếu địa chỉ trả lời ping.",
+      "Đăng nhập trực tiếp vào hệ thống trên IP để xác minh.",
+      "Tra cứu nguồn uy tín và đối chiếu bối cảnh trước kết luận.",
+      "Mặc định kết luận độc hại chỉ vì IP chưa quen."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Giáo trình gợi ý VirusTotal, IPVoid, AbuseIPDB, không suy đoán chỉ từ IP. (Nguồn: Giáo trình 2025 tr. 78.)"
+  },
+  {
+    "id": 483,
+    "chapter": "Chương 3",
+    "question": "Một phần mềm cần khởi tạo DNS giả và bắt lưu lượng, cặp công cụ nào phù hợp nhất theo slide?",
+    "options": [
+      "Regshot và ListDLLs.",
+      "Process Explorer và HashMyFiles.",
+      "ApateDNS và Wireshark.",
+      "Dependency Walker và PEStudio."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "ApateDNS đáp DNS giả, Wireshark bắt gói. (Nguồn: Phân tích động tr. 29, 31.)"
+  },
+  {
+    "id": 484,
+    "chapter": "Chương 3",
+    "question": "Theo slide, ApateDNS lắng nghe truy vấn DNS trên cổng nào?",
+    "options": [
+      "TCP 53.",
+      "UDP 80.",
+      "UDP 53.",
+      "TCP 443."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Mô tả công cụ nói lắng nghe UDP 53. (Nguồn: Phân tích động tr. 29.)"
+  },
+  {
+    "id": 485,
+    "chapter": "Chương 3",
+    "question": "INETSim được slide mô tả là giải pháp loại nào?",
+    "options": [
+      "Phần mềm Windows chỉ bắt packet.",
+      "Phần mềm Linux chỉ tính mã hash.",
+      "Phần mềm Windows chỉ ghi Registry.",
+      "Phần mềm Linux giả lập các dịch vụ Internet."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "INETSim giả lập DNS, HTTP(S), FTP, IRC, SMTP. (Nguồn: Phân tích động tr. 32.)"
+  },
+  {
+    "id": 486,
+    "chapter": "Chương 3",
+    "question": "Sau khi mẫu thực thi theo quy trình của slide, Regshot được dùng tiếp ra sao?",
+    "options": [
+      "Chỉ so sánh hash với VirusTotal.",
+      "Chỉ so sánh cấu trúc export DLL.",
+      "Chụp lần 2 rồi so sánh với lần 1.",
+      "Xóa lần 1 và không chụp lần 2."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Second shot được chụp lúc dừng giám sát. (Nguồn: Phân tích động tr. 34-35.)"
+  },
+  {
+    "id": 487,
+    "chapter": "Chương 3",
+    "question": "Các cơ chế IPC được giáo trình gợi ý kiểm tra trong Process Activities là gì?",
+    "options": [
+      "MD5, SHA1 và SHA256.",
+      "Pipes, sockets và shared memory.",
+      "PE header, DOS stub và file signature.",
+      "Cookies, certificates và packet TTL."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Pipes/sockets/shared memory trao đổi dữ liệu giữa các process. (Nguồn: Giáo trình 2025 tr. 77.)"
+  },
+  {
+    "id": 488,
+    "chapter": "Chương 3",
+    "question": "Bốn nhóm hành vi trong sơ đồ tổng quan phân tích động gồm gì?",
+    "options": [
+      "Process, String, Packer, Compiler.",
+      "Process, Session, Hive, COM.",
+      "Process, Network, Registry, File.",
+      "Process, Hash, Entropy, PE."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Sơ đồ nhánh sandbox theo bốn nhóm hành vi runtime. (Nguồn: Giáo trình 2025 tr. 72-73 (sơ đồ).)"
+  },
+  {
+    "id": 489,
+    "chapter": "Chương 3",
+    "question": "Pha nào của quy trình bốn pha dành để tổng hợp kết quả và tài liệu hóa?",
+    "options": [
+      "Phase 4: Pre-Execution.",
+      "Phase 4: Analyze and Document.",
+      "Phase 4: Baseline.",
+      "Phase 4: Post-Execution."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Pha 4 phục vụ phân tích kết quả và ghi nhận. (Nguồn: Behavior Addition tr. 4.)"
+  },
+  {
+    "id": 490,
+    "chapter": "Chương 3",
+    "question": "Đối tượng nào cần kiểm tra để tìm persistence theo nhóm Process/Service Activities?",
+    "options": [
+      "Chỉ magic bytes của bản nén ZIP.",
+      "Chỉ PDF metadata và font tài liệu.",
+      "Scheduled tasks và services mới bất thường.",
+      "Chỉ màn hình đăng nhập và wallpaper."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Task Scheduler và services là cơ chế bám trụ phổ biến. (Nguồn: Giáo trình 2025 tr. 77.)"
+  },
+  {
+    "id": 491,
+    "chapter": "Chương 3",
+    "question": "Khi chưa có báo cáo AV đầy đủ, quy trình giáo trình khuyến nghị làm gì?",
+    "options": [
+      "Tiếp tục quan sát và trích lọc hành vi runtime.",
+      "Kết luận mẫu chắc chắn thuộc họ mới.",
+      "Kết luận mẫu chắc chắn an toàn.",
+      "Dừng phân tích vì không thể lập báo cáo."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Có thể phân tích động và map hành vi thu được với ATT&amp;CK. (Nguồn: Giáo trình 2025 tr. 75-76.)"
+  },
+  {
+    "id": 492,
+    "chapter": "Chương 3",
+    "question": "Ba API nào được giáo trình nêu là chỉ báo đáng kiểm tra trong kỹ thuật tiêm mã tiến trình?",
+    "options": [
+      "CreateRemoteThread, WriteProcessMemory, VirtualAllocEx.",
+      "RegSetValue, RegOpenKey, RegQueryValue.",
+      "CreateFile, ReadFile, CloseHandle.",
+      "CreateProcess, TerminateProcess, GetTickCount."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Các API cấp phát/ghi và tạo remote thread liên quan tiêm mã. (Nguồn: Giáo trình 2025 tr. 77.)"
+  },
+  {
+    "id": 493,
+    "chapter": "Chương 3",
+    "question": "Trong nhóm File Activities, dấu hiệu nào đáng phân tích theo giáo trình?",
+    "options": [
+      "Chỉ thứ tự cột của tệp CSV báo cáo.",
+      "Chỉ màu tên tiến trình trong GUI.",
+      "Tệp mới tạo hoặc sửa trong AppData, Temp, System32.",
+      "Chỉ độ sáng màn hình desktop."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Giáo trình ưu tiên đường dẫn có thể liên quan lưu trú hay staging. (Nguồn: Giáo trình 2025 tr. 80-81.)"
+  },
+  {
+    "id": 494,
+    "chapter": "Chương 3",
+    "question": "Phần Process Activities cần kiểm tra thao tác nào để phát hiện tiến trình mới?",
+    "options": [
+      "TCP Disconnect.",
+      "CreateProcess.",
+      "TerminateProcess.",
+      "RegDeleteValue."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "CreateProcess là API tạo tiến trình, khác TerminateProcess. (Nguồn: Giáo trình 2025 tr. 77.)"
+  },
+  {
+    "id": 495,
+    "chapter": "Chương 3",
+    "question": "Khi đối chiếu kết quả VirusTotal với MITRE ATT&amp;CK, nhận định đúng là gì?",
+    "options": [
+      "Dùng thông tin họ mã độc thay hoàn toàn giám sát runtime.",
+      "Dùng thông tin họ mã độc để khẳng định mọi technique đã diễn ra.",
+      "Dùng thông tin họ mã độc để bỏ mọi IOC từ máy chủ.",
+      "Dùng thông tin họ mã độc làm giả thuyết để kiểm chứng technique."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Giáo trình yêu cầu tra technique thường gặp rồi kiểm chứng trên mẫu. (Nguồn: Giáo trình 2025 tr. 75.)"
+  },
+  {
+    "id": 496,
+    "chapter": "Chương 3",
+    "question": "Một mẫu tự xóa file thực thi sau thời gian chờ theo ví dụ giáo trình thuộc nhóm nào?",
+    "options": [
+      "Chỉ PE Imports, không liên quan tiến trình.",
+      "Chỉ Hash Analysis, không liên quan tiến trình.",
+      "File Activities kết hợp Process Activities.",
+      "Chỉ Registry Activities, không liên quan tệp."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Ví dụ chạy cmd ping rồi Del, phối hợp tiến trình và thao tác file. (Nguồn: Giáo trình 2025 tr. 78, 81.)"
+  },
+  {
+    "id": 497,
+    "chapter": "Chương 3",
+    "question": "Trong Baseline, thao tác nào giúp khôi phục môi trường giữa các lượt thử?",
+    "options": [
+      "Tạo và lưu snapshot máy ảo sạch.",
+      "Đăng tải sample lên dịch vụ công cộng.",
+      "Kết nối tới máy chủ C2 thực.",
+      "Ghi đè mọi snapshot máy ảo sạch."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Clean snapshot là điểm quay lại nhất quán. (Nguồn: Behavior Addition tr. 6; Phân tích động tr. 35.)"
+  },
+  {
+    "id": 498,
+    "chapter": "Chương 3",
+    "question": "Theo slide, những pha nào thường được lặp nhiều lần trước kết luận cuối?",
+    "options": [
+      "Pha 2, 3 và 4.",
+      "Pha 1, 3 và 4.",
+      "Pha 1, 2 và 3.",
+      "Chỉ pha 1 và 4."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Slide nói lặp Pre-Execution, Post-Execution, Analyze &amp; Document. (Nguồn: Behavior Addition tr. 4.)"
+  },
+  {
+    "id": 499,
+    "chapter": "Chương 3",
+    "question": "Nếu kết quả chưa đủ, sơ đồ bốn pha yêu cầu trở về bước nào trước một vòng thử tiếp?",
+    "options": [
+      "Reset to Baseline.",
+      "Submit to Production.",
+      "Publish Sample.",
+      "Skip Baseline."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Sơ đồ lặp lại từ phân tích về baseline chuẩn. (Nguồn: Behavior Addition tr. 5 (sơ đồ).)"
+  },
+  {
+    "id": 500,
+    "chapter": "Chương 3",
+    "question": "Nhóm Registry Activities hướng tới việc so sánh gì?",
+    "options": [
+      "Các mã hash bị tạo, sửa hoặc xóa.",
+      "Các hàm DLL export bị thêm, sửa hoặc xóa.",
+      "Các khóa và giá trị Registry bị tạo, sửa hoặc xóa.",
+      "Các gói dữ liệu TCP bị gửi, sửa hoặc xóa."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Registry activity phân biệt keys và values thay đổi. (Nguồn: Giáo trình 2025 tr. 79.)"
+  },
+  {
+    "id": 501,
+    "chapter": "Chương 3",
+    "question": "Kết luận nào đúng về kết quả phân tích động sau một lần chạy ngắn?",
+    "options": [
+      "Phản ánh tuyệt đối tất cả nhánh chức năng kể cả chưa kích hoạt.",
+      "Bảo đảm không có hành vi khác nếu chưa ghi nhận network.",
+      "Bảo đảm mẫu là benign nếu không thấy thay đổi Registry.",
+      "Phản ánh hành vi quan sát được, không đảm bảo toàn bộ nhánh chức năng."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Giáo trình lưu ý thời gian, điều kiện và anti-analysis có thể bỏ lỡ hành vi. (Nguồn: Giáo trình 2025 tr. 70-71.)"
+  },
+  {
+    "id": 502,
+    "chapter": "Chương 3",
+    "question": "Phần Process Activities kiểm tra thao tác nào khi nghi mã độc kết thúc tiến trình bảo mật?",
+    "options": [
+      "RegSetValue.",
+      "TerminateProcess.",
+      "CreateProcess.",
+      "LoadLibrary."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "TerminateProcess được gợi ý để phát hiện kết thúc tiến trình. (Nguồn: Giáo trình 2025 tr. 77.)"
+  },
+  {
+    "id": 503,
+    "chapter": "Chương 3",
+    "question": "Quy trình bốn pha trong slide Behavior Addition bắt đầu bằng pha nào?",
+    "options": [
+      "Phase 1: Post-Execution.",
+      "Phase 1: Baseline.",
+      "Phase 1: Pre-Execution.",
+      "Phase 1: Analyze and Document."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Pha đầu tiên là tạo trạng thái chuẩn Baseline. (Nguồn: Behavior Addition tr. 4.)"
+  },
+  {
+    "id": 504,
+    "chapter": "Chương 3",
+    "question": "Trong quy trình slide phân tích động tr. 35, bước nào phải diễn ra trước lần thực thi để có cơ sở so sánh Registry?",
+    "options": [
+      "Chụp Regshot lần 1.",
+      "Đóng tất cả công cụ giám sát.",
+      "Gỡ mọi công cụ mạng giả lập.",
+      "Chụp Regshot lần 2."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Snapshot đầu của Registry cần có trước chạy mẫu. (Nguồn: Phân tích động tr. 35 (sơ đồ).)"
+  },
+  {
+    "id": 505,
+    "chapter": "Chương 3",
+    "question": "Pha nào của quy trình bốn pha chuẩn bị môi trường trước khi chạy mẫu?",
+    "options": [
+      "Phase 2: Analyze and Document.",
+      "Phase 2: Post-Execution.",
+      "Phase 2: Pre-Execution.",
+      "Phase 2: Baseline."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Pre-Execution là giai đoạn chuẩn bị trước thực thi. (Nguồn: Behavior Addition tr. 4-6.)"
+  },
+  {
+    "id": 506,
+    "chapter": "Chương 3",
+    "question": "Bước dừng giám sát trong sơ đồ sử dụng công cụ nào?",
+    "options": [
+      "Dừng Regshot trước khi lấy baseline.",
+      "Dừng Noriben, INETSim và Wireshark.",
+      "Dừng mọi công cụ trước khi chạy sample.",
+      "Dừng Process Hacker trước khi quan sát tiến trình."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Sau run, slide yêu cầu dừng Noriben/INETSim/Wireshark rồi chụp Regshot lần 2. (Nguồn: Phân tích động tr. 35.)"
+  },
+  {
+    "id": 507,
+    "chapter": "Chương 3",
+    "question": "Theo quy trình trên slide, việc chuyển mẫu vào VM nên thực hiện khi nào?",
+    "options": [
+      "Sau khi phá hủy mọi snapshot của máy ảo.",
+      "Sau khi dựng VM và chuẩn bị các công cụ cần thiết.",
+      "Trước khi thiết lập VM và chọn hệ điều hành.",
+      "Sau khi công bố toàn bộ kết quả phân tích."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Slide liệt kê VM/công cụ/snapshot trước đưa mẫu vào và bật giám sát. (Nguồn: Behavior Addition tr. 6.)"
+  },
+  {
+    "id": 508,
+    "chapter": "Chương 3",
+    "question": "Pha nào trong quy trình bốn pha thu thập và xử lý trạng thái sau lần chạy?",
+    "options": [
+      "Phase 3: Analyze and Document.",
+      "Phase 3: Post-Execution.",
+      "Phase 3: Baseline.",
+      "Phase 3: Pre-Execution."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Post-Execution nối sau phiên chạy và trước pha tổng hợp phân tích. (Nguồn: Behavior Addition tr. 4-5 (sơ đồ).)"
+  },
+  {
+    "id": 509,
+    "chapter": "Chương 3",
+    "question": "Trong sơ đồ quy trình ở slide tr.35, Wireshark được chạy ở thời điểm nào?",
+    "options": [
+      "Sau khi khôi phục bản sạch cuối cùng, không chạy mẫu.",
+      "Trước khi thực thi mẫu, để bắt phiên kết nối.",
+      "Sau khi phân tích xong báo cáo, để bắt phiên kết nối.",
+      "Chỉ khi mọi kết nối đã kết thúc."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Bật công cụ capture trước khi chạy mẫu để thu sự kiện từ đầu. (Nguồn: Phân tích động tr. 35 (sơ đồ).)"
+  },
+  {
+    "id": 510,
+    "chapter": "Chương 3",
+    "question": "Theo ví dụ phân tích anti-debug trong giáo trình, cờ BeingDebugged bằng 1 thường biểu thị gì?",
+    "options": [
+      "Có dấu hiệu chương trình đã khởi tạo Session 1.",
+      "Có dấu hiệu tiến trình không bị debugger giám sát.",
+      "Có dấu hiệu chương trình đã unpack thành công.",
+      "Có dấu hiệu tiến trình đang bị debugger giám sát."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Ví dụ đặt BeingDebugged=0 để che việc đang debug. (Nguồn: Giáo trình 2025 tr. 91.)"
+  },
+  {
+    "id": 511,
+    "chapter": "Chương 3",
+    "question": "Trong ví dụ giáo trình, cờ BeingDebugged nằm trong cấu trúc nào?",
+    "options": [
+      "PEB (Process Environment Block).",
+      "TLS (Thread Local Storage).",
+      "PE Header (Portable Executable Header).",
+      "IAT (Import Address Table)."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "BeingDebugged thuộc Process Environment Block của tiến trình. (Nguồn: Giáo trình 2025 tr. 91.)"
+  },
+  {
+    "id": 512,
+    "chapter": "Chương 3",
+    "question": "Trong ba nhóm lẩn trốn của sơ đồ giáo trình, nhóm nào liên quan việc thao túng luồng điều khiển để thoát giám sát?",
+    "options": [
+      "Debugger escaping.",
+      "File signature detection.",
+      "Direct detection.",
+      "Timing detection."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Sơ đồ anti-debugger có nhánh debugger escaping riêng. (Nguồn: Giáo trình 2025 tr. 87 (sơ đồ).)"
+  },
+  {
+    "id": 513,
+    "chapter": "Chương 3",
+    "question": "Phương thức gỡ lỗi nào đặt quyền kiểm soát trước entry point của chương trình?",
+    "options": [
+      "Gắn debugger sau khi chương trình kết thúc.",
+      "Chỉ tra cứu tệp trong cơ sở dữ liệu hash.",
+      "Khởi chạy chương trình trực tiếp dưới debugger.",
+      "Chỉ dùng Wireshark bắt DNS trước khi chạy."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Start under debugger giúp dừng trước entry point. (Nguồn: Giáo trình 2025 tr. 85.)"
+  },
+  {
+    "id": 514,
+    "chapter": "Chương 3",
+    "question": "Stepping-over tại một lời gọi hàm có tác động như thế nào?",
+    "options": [
+      "Đi sâu từng lệnh trong hàm được gọi.",
+      "Luôn ngăn hàm được gọi thực thi.",
+      "Bỏ qua việc đi sâu từng lệnh trong hàm được gọi.",
+      "Luôn xóa hàm được gọi khỏi bộ nhớ."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Step-over thực thi lời gọi và dừng ở luồng chính khi phù hợp. (Nguồn: Giáo trình 2025 tr. 85-86.)"
+  },
+  {
+    "id": 515,
+    "chapter": "Chương 3",
+    "question": "Debugger kiểu source-level khác assembly-level ở đâu?",
+    "options": [
+      "Source-level chỉ phân tích file; assembly-level chỉ phân tích packet.",
+      "Source-level chỉ chạy trong kernel; assembly-level chỉ chạy trên browser.",
+      "Source-level làm việc trên dòng nguồn; assembly-level trên lệnh hợp ngữ.",
+      "Source-level làm việc trên hợp ngữ; assembly-level trên dòng nguồn."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Giáo trình phân biệt dựa theo mức biểu diễn mã. (Nguồn: Giáo trình 2025 tr. 83.)"
+  },
+  {
+    "id": 516,
+    "chapter": "Chương 3",
+    "question": "Conditional breakpoint khác breakpoint thông thường ở chỗ nào?",
+    "options": [
+      "Chỉ dừng khi mọi tiến trình hệ thống đã kết thúc.",
+      "Luôn dừng mỗi khi chương trình bắt đầu.",
+      "Chỉ dừng khi không có điều kiện nào.",
+      "Chỉ dừng khi điều kiện chỉ định được thỏa mãn."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Conditional breakpoint kiểm tra điều kiện trên biến hoặc tham số. (Nguồn: Giáo trình 2025 tr. 86.)"
+  },
+  {
+    "id": 517,
+    "chapter": "Chương 3",
+    "question": "Debugger hỗ trợ người phân tích theo dõi trực tiếp yếu tố nào?",
+    "options": [
+      "Chỉ tên đuôi tệp và chữ ký PE ban đầu.",
+      "Thanh ghi, bộ nhớ, tham số API và luồng thực thi.",
+      "Chỉ mã băm đã tra trong database.",
+      "Chỉ kích thước của ảnh logo trong slide."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Giáo trình mô tả khả năng quan sát và sửa trạng thái runtime. (Nguồn: Giáo trình 2025 tr. 82.)"
+  },
+  {
+    "id": 518,
+    "chapter": "Chương 3",
+    "question": "Hàm nào được giáo trình nêu để đo thời gian nhằm nhận diện độ trễ do debugger?",
+    "options": [
+      "QueryPerformanceCounter.",
+      "GetProcAddress.",
+      "CreateRemoteThread.",
+      "RegQueryValue."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Timing detection xem chênh lệch thời gian do debugger. (Nguồn: Giáo trình 2025 tr. 52.)"
+  },
+  {
+    "id": 519,
+    "chapter": "Chương 3",
+    "question": "Anti-debugging dựa trên exceptions thường tận dụng hiện tượng nào?",
+    "options": [
+      "Debugger luôn tự vô hiệu hóa mọi ngoại lệ.",
+      "Ngoại lệ chỉ tồn tại trong mã PE tĩnh trên đĩa.",
+      "Ngoại lệ luôn tự thay thế API Win32.",
+      "Debugger có thể can thiệp cách xử lý ngoại lệ."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Đường đi xử lý exception có thể bộc lộ sự giám sát. (Nguồn: Giáo trình 2025 tr. 52.)"
+  },
+  {
+    "id": 520,
+    "chapter": "Chương 3",
+    "question": "Hạn chế thường gặp của conditional breakpoint là gì?",
+    "options": [
+      "Luôn chạy nhanh hơn breakpoint thường.",
+      "Tốn thời gian vì phải kiểm tra điều kiện nhiều lần.",
+      "Không cần đánh giá trạng thái hay biến.",
+      "Chắc chắn không bị ảnh hưởng bởi điều kiện sai."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Debugger có thể chậm khi kiểm tra điều kiện thường xuyên. (Nguồn: Giáo trình 2025 tr. 86.)"
+  },
+  {
+    "id": 521,
+    "chapter": "Chương 3",
+    "question": "Stepping-into tại một lời gọi hàm có tác động như thế nào?",
+    "options": [
+      "Tự vô hiệu hóa mọi hàm được gọi.",
+      "Chỉ hiển thị hash của hàm mà không thực thi.",
+      "Bỏ qua hàm và chỉ theo dõi mã sau lệnh gọi.",
+      "Đi vào hàm để quan sát từng lệnh bên trong."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Step-into dùng khi cần nghiên cứu chi tiết logic hàm. (Nguồn: Giáo trình 2025 tr. 85-86.)"
+  },
+  {
+    "id": 522,
+    "chapter": "Chương 3",
+    "question": "Memory dumping trong phân tích động nâng cao có ý nghĩa gì?",
+    "options": [
+      "Chỉ chụp giao diện máy ảo để nhận diện màu sắc.",
+      "Chỉ tính MD5 cho các file trên đĩa mà không chạy mẫu.",
+      "Chỉ trích xuất tên Registry hive đã tồn tại từ trước.",
+      "Trích xuất vùng nhớ để tìm payload hoặc chuỗi đã giải mã."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Bản dump có thể chứa dữ liệu chỉ hiện diện khi runtime. (Nguồn: Giáo trình 2025 tr. 82.)"
+  },
+  {
+    "id": 523,
+    "chapter": "Chương 3",
+    "question": "IDAPython có công dụng gì trong bối cảnh IDA Pro?",
+    "options": [
+      "Tạo Registry snapshot trước và sau chạy.",
+      "Ghi trực tiếp DNS giả cho INETSim.",
+      "Thay thế kernel Windows bằng máy ảo.",
+      "Viết script tự động hóa quá trình phân tích."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "IDAPython là giao diện lập trình mở rộng trong IDA. (Nguồn: Giáo trình 2025 tr. 82.)"
+  },
+  {
+    "id": 524,
+    "chapter": "Chương 3",
+    "question": "Trong phân loại anti-debug của giáo trình, nhóm timing-based detection dựa trên gì?",
+    "options": [
+      "Sự khác thường trong tên tệp thực thi.",
+      "Sự khác thường trong giá trị entropy tĩnh.",
+      "Sự khác thường trong phần mở rộng tệp.",
+      "Sự khác thường trong thời gian thực thi."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Các hàm đo thời gian kiểm tra tác động của debugger. (Nguồn: Giáo trình 2025 tr. 88-89.)"
+  },
+  {
+    "id": 525,
+    "chapter": "Chương 3",
+    "question": "Kỹ thuật stepping có bản chất nào?",
+    "options": [
+      "Chỉ liệt kê các Registry hive trước thời gian chạy.",
+      "Chỉ tính hash của từng lệnh trên đĩa.",
+      "Thực thi từng lệnh để theo dõi biến đổi trạng thái.",
+      "Thực thi toàn bộ chương trình mà không quan sát trạng thái."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Stepping thực hiện code theo từng bước. (Nguồn: Giáo trình 2025 tr. 82, 85.)"
+  },
+  {
+    "id": 526,
+    "chapter": "Chương 3",
+    "question": "Điểm phân biệt phân tích động nâng cao với cơ bản trong giáo trình là gì?",
+    "options": [
+      "Chỉ tra cứu mã hash trong cơ sở dữ liệu.",
+      "Chỉ đọc tên tệp và kích thước trên đĩa.",
+      "Chỉ quan sát cửa sổ GUI qua ảnh chụp.",
+      "Đi sâu luồng thực thi mã assembly bằng debugger."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Advanced dynamic analysis giám sát từng lệnh và state. (Nguồn: Giáo trình 2025 tr. 81-82.)"
+  },
+  {
+    "id": 527,
+    "chapter": "Chương 3",
+    "question": "Trong phân tích động nâng cao, breakpoint dùng để làm gì?",
+    "options": [
+      "Tự động gửi mẫu lên hệ thống phân tích công cộng.",
+      "Kết thúc vĩnh viễn chương trình mỗi khi gọi bất kỳ API.",
+      "Tạm dừng chương trình tại vị trí xác định để xem trạng thái.",
+      "Mã hóa chương trình tại vị trí xác định để ẩn trạng thái."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Breakpoint đặt điểm dừng tại địa chỉ/lệnh cụ thể. (Nguồn: Giáo trình 2025 tr. 84, 86.)"
+  },
+  {
+    "id": 528,
+    "chapter": "Chương 3",
+    "question": "Tracing khác stepping chủ yếu ở mục tiêu nào?",
+    "options": [
+      "Tracing chỉ phân tích hash; stepping chỉ phân tích chữ ký.",
+      "Tracing chỉ dừng một lần; stepping ghi toàn bộ logs mạng.",
+      "Tracing không quan sát lệnh; stepping chỉ quan sát DNS.",
+      "Tracing ghi lại chuỗi lệnh/sự kiện; stepping điều khiển từng bước."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Tracing phục vụ tái dựng chuỗi đã chạy, stepping đi từng lệnh. (Nguồn: Giáo trình 2025 tr. 82.)"
+  },
+  {
+    "id": 529,
+    "chapter": "Chương 3",
+    "question": "Kỹ thuật anti-debug kiểm tra process parent thường nhằm nhận diện điều gì?",
+    "options": [
+      "Dấu vết tiến trình được khởi chạy qua debugger.",
+      "Dấu vết chương trình được cài trong Program Files.",
+      "Dấu vết HTTP response của máy chủ DNS.",
+      "Dấu vết tệp được tạo từ chương trình nén."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Tài liệu mô tả phát hiện debugger từ môi trường và cấu trúc tiến trình. (Nguồn: Giáo trình 2025 tr. 88-89.)"
+  },
+  {
+    "id": 530,
+    "chapter": "Chương 3",
+    "question": "Khi kết quả IsDebuggerPresent được lưu trong EAX, lệnh 'test eax, eax' có vai trò nào?",
+    "options": [
+      "Tải tên DLL từ bảng export sang Registry.",
+      "Đặt EAX thành hash MD5 của tiến trình.",
+      "Kiểm tra giá trị trả về để quyết định nhánh rẽ.",
+      "Xóa toàn bộ mã lệnh trong thanh ghi EAX."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "test eax,eax thường đặt cờ cho nhánh dựa trên giá trị trả về. (Nguồn: Giáo trình 2025 tr. 91.)"
+  },
+  {
+    "id": 531,
+    "chapter": "Chương 3",
+    "question": "Trong phân loại chống phân tích của giáo trình, 'anti-VM' khác 'anti-debugging' ở chỗ nào?",
+    "options": [
+      "Anti-VM nhận diện trình gỡ lỗi; anti-debug nhận diện môi trường ảo.",
+      "Anti-VM chỉ nhận diện DNS; anti-debug chỉ nhận diện PDF.",
+      "Anti-VM nhận diện môi trường ảo; anti-debug nhận diện trình gỡ lỗi.",
+      "Anti-VM chỉ nhận diện hash; anti-debug chỉ nhận diện extension."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Hai nhóm né phân tích có đối tượng giám sát khác nhau. (Nguồn: Giáo trình 2025 tr. 68, 93-94.)"
+  },
+  {
+    "id": 532,
+    "chapter": "Chương 3",
+    "question": "Kỹ thuật anti-debug kiểm tra các lệnh INT3 có liên quan nhất tới gì?",
+    "options": [
+      "Bảng mở rộng tệp trong Registry HKCR.",
+      "Bảng tên miền của yêu cầu DNS.",
+      "Dấu vết breakpoint và ngắt phần mềm.",
+      "Bảng import của một PE chưa nạp."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "INT3 là software interrupt dùng bởi breakpoints. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 533,
+    "chapter": "Chương 3",
+    "question": "IsDebuggerPresent được malware dùng cho mục đích nào?",
+    "options": [
+      "Kiểm tra khả năng Registry thiếu khóa Run.",
+      "Kiểm tra khả năng máy không có DNS.",
+      "Kiểm tra khả năng tiến trình đang được nén UPX.",
+      "Kiểm tra khả năng tiến trình đang bị gỡ lỗi."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "IsDebuggerPresent là API kiểm tra sự hiện diện debugger. (Nguồn: Giáo trình 2025 tr. 52, 91.)"
+  },
+  {
+    "id": 534,
+    "chapter": "Chương 3",
+    "question": "Nhóm thanh ghi nào được nêu khi phát hiện hardware breakpoint?",
+    "options": [
+      "EAX–EBX.",
+      "CS–DS.",
+      "RSP–RBP.",
+      "DR0–DR7."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Debug registers DR0-DR7 liên quan hardware breakpoints. (Nguồn: Giáo trình 2025 tr. 52.)"
+  },
+  {
+    "id": 535,
+    "chapter": "Chương 3",
+    "question": "Vì sao debugger kernel thường cần máy khác làm máy điều khiển?",
+    "options": [
+      "Vì máy đích không thể có tiến trình user-mode.",
+      "Khi kernel của máy đích dừng, ứng dụng trên chính máy đó cũng ngừng.",
+      "Vì debugger user-mode chỉ chạy trên trình duyệt.",
+      "Vì kernel không bao giờ có điểm dừng thực thi."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Dừng kernel làm hệ thống đích khó tự vận hành debugger. (Nguồn: Giáo trình 2025 tr. 83.)"
+  },
+  {
+    "id": 536,
+    "chapter": "Chương 3",
+    "question": "Khác biệt thực tế của kernel-mode debugging so với user-mode trong giáo trình là gì?",
+    "options": [
+      "Chỉ kiểm tra mã người dùng không đụng kernel.",
+      "Thường dùng hai hệ thống được kết nối để gỡ lỗi nhân.",
+      "Không cần cấu hình hệ điều hành hỗ trợ gỡ lỗi nhân.",
+      "Luôn dùng một hệ thống không cần liên kết để gỡ lỗi nhân."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Kernel debugger thường tách hệ thống điều khiển và hệ thống đích. (Nguồn: Giáo trình 2025 tr. 83.)"
+  },
+  {
+    "id": 537,
+    "chapter": "Chương 3",
+    "question": "Rủi ro khi lạm dụng step-over là gì?",
+    "options": [
+      "Không bao giờ ảnh hưởng kết quả với hàm không trả về.",
+      "Có thể bỏ lỡ logic quan trọng bên trong hàm.",
+      "Luôn tự chuyển chương trình sang kernel-mode.",
+      "Chắc chắn khám phá tất cả logic bên trong hàm."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Giáo trình lưu ý step-over có thể bỏ sót hoặc mất điều khiển với non-returning calls. (Nguồn: Giáo trình 2025 tr. 86.)"
+  },
+  {
+    "id": 538,
+    "chapter": "Chương 3",
+    "question": "FindWindow được giáo trình liên hệ tới kỹ thuật anti-debug nào?",
+    "options": [
+      "Tìm mọi mẫu malware đã có trong VirusTotal.",
+      "Tìm cửa sổ của công cụ gỡ lỗi đang chạy.",
+      "Tìm dữ liệu keylogger đã được mã hóa.",
+      "Tìm DLL import mà chưa nạp vào tiến trình."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "FindWindow có thể nhận diện debugger qua cửa sổ. (Nguồn: Giáo trình 2025 tr. 52.)"
+  },
+  {
+    "id": 539,
+    "chapter": "Chương 3",
+    "question": "Vì sao phân tích mã độc thường dùng debugger cấp độ assembly?",
+    "options": [
+      "Thường không có mã nguồn gốc của mẫu.",
+      "Không thể đặt breakpoint trên assembly.",
+      "Luôn có mã nguồn gốc nhưng không có file nhị phân.",
+      "Không thể kiểm tra thanh ghi trên assembly."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Assembly debugger cho phép khảo sát mã máy không có source. (Nguồn: Giáo trình 2025 tr. 83.)"
+  },
+  {
+    "id": 540,
+    "chapter": "Chương 3",
+    "question": "Nhận định nào đúng về kỹ thuật thay đổi nhánh trong debugger để khảo sát anti-debug?",
+    "options": [
+      "Cho phép khẳng định toàn bộ hành vi không cần ghi lại.",
+      "Cho phép mặc định bỏ các bước kiểm soát lab.",
+      "Cho phép an toàn phát tán bản mã độc đã patch lên Internet.",
+      "Cho phép thử một nhánh khác trong môi trường nghiên cứu cô lập."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Giáo trình mô tả patching để khảo sát nhánh nhưng cũng nhấn mạnh trách nhiệm kiểm soát mẫu. (Nguồn: Giáo trình 2025 tr. 91-92, 96-100.)"
+  },
+  {
+    "id": 541,
+    "chapter": "Chương 3",
+    "question": "ScyllaHide trong giáo trình được giới thiệu theo vai trò nào?",
+    "options": [
+      "Plugin chỉ quét registry hive.",
+      "Plugin che giấu sự hiện diện của debugger.",
+      "Plugin chỉ tạo báo cáo hash tĩnh.",
+      "Plugin chỉ bắt gói TCP/UDP."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "ScyllaHide phục vụ nghiên cứu anti-debug trong môi trường kiểm soát. (Nguồn: Giáo trình 2025 tr. 82.)"
+  },
+  {
+    "id": 542,
+    "chapter": "Chương 3",
+    "question": "Phương thức gỡ lỗi nào phù hợp khi cần quan sát tiến trình đã chạy?",
+    "options": [
+      "Chỉ đọc chữ ký MZ của mẫu.",
+      "Chỉ tạo hash cho ảnh trên đĩa.",
+      "Chỉ khởi động lại máy host thật.",
+      "Attach debugger vào tiến trình đang chạy."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Debugger có thể attach để kiểm soát tiến trình đang hoạt động. (Nguồn: Giáo trình 2025 tr. 85.)"
+  },
+  {
+    "id": 543,
+    "chapter": "Chương 3",
+    "question": "Hành vi nào là anti-debugging dựa trên kiểm tra tính toàn vẹn mã?",
+    "options": [
+      "So sánh hash của hai sample để tìm cùng họ.",
+      "So sánh mã đang chạy với mã gốc và phản ứng khi khác biệt.",
+      "So sánh TCP packet để tái dựng phiên mạng.",
+      "So sánh tên file với đuôi mở rộng rồi đăng xuất người dùng."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Mã độc có thể kiểm tra mã bị sửa do breakpoint/patching. (Nguồn: Giáo trình 2025 tr. 52.)"
+  },
+  {
+    "id": 544,
+    "chapter": "Chương 3",
+    "question": "Điều nào mô tả đúng giá trị và hạn chế của phân tích động nâng cao?",
+    "options": [
+      "Chi tiết ở cấp lệnh nhưng tốn kỹ năng, thời gian và vẫn có rủi ro thực thi.",
+      "Chỉ kiểm tra tệp tĩnh nên hoàn toàn không phải chạy mẫu.",
+      "Chỉ xem ảnh giao diện nhưng bảo đảm khám phá mọi nhánh mã.",
+      "Chi tiết ở cấp lệnh nhưng không cần kỹ năng, thời gian và không có rủi ro."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Nâng cao cung cấp nhiều dữ liệu runtime nhưng có chi phí và rủi ro. (Nguồn: Giáo trình 2025 tr. 81-82.)"
+  },
+  {
+    "id": 545,
+    "chapter": "Chương 3",
+    "question": "Đối với thiết bị IoT/SCADA thật, yêu cầu nào được giáo trình nhấn mạnh trước thử nghiệm?",
+    "options": [
+      "Chỉ cần có tài liệu cấu hình công khai.",
+      "Có sự chấp thuận rõ ràng của đơn vị sở hữu/phụ trách.",
+      "Chỉ cần có kết nối mạng tới thiết bị.",
+      "Chỉ cần xuất được hash của firmware."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Không kiểm thử hạ tầng thật khi chưa được cho phép. (Nguồn: Giáo trình 2025 tr. 98.)"
+  },
+  {
+    "id": 546,
+    "chapter": "Chương 3",
+    "question": "Vì sao rủi ro kỹ thuật của phân tích động lớn hơn phân tích tĩnh?",
+    "options": [
+      "Phân tích động luôn tránh mọi hành vi của mẫu.",
+      "Phân tích động thực sự kích hoạt mẫu trong môi trường chạy.",
+      "Phân tích động không thu thập dữ liệu hệ thống.",
+      "Phân tích động chỉ xem tệp trên đĩa mà không thực thi."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Thực thi mẫu có nguy cơ tác động môi trường, nên cần cô lập. (Nguồn: Giáo trình 2025 tr. 95-96.)"
+  },
+  {
+    "id": 547,
+    "chapter": "Chương 3",
+    "question": "Khi thấy dấu hiệu mã độc thoát VM hoặc lan ngoài dự kiến, phản ứng đúng là gì?",
+    "options": [
+      "Báo ngay cho bộ phận quản lý phòng lab/ATTT.",
+      "Đăng chi tiết địa chỉ host bị ảnh hưởng lên diễn đàn.",
+      "Xóa mọi log và không thông báo cho ai.",
+      "Tiếp tục chạy trên mạng thật để xác minh."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Sự cố bất thường phải được báo cáo và xử lý ngay. (Nguồn: Giáo trình 2025 tr. 99.)"
+  },
+  {
+    "id": 548,
+    "chapter": "Chương 3",
+    "question": "Mẫu đã thu được từ môi trường phân tích có thể tải lên dịch vụ công khai khi nào?",
+    "options": [
+      "Bất cứ khi nào người học muốn đối chiếu nhanh.",
+      "Bất cứ khi nào đã tắt antivirus trong VM.",
+      "Bất cứ khi nào file được đổi đuôi sang .zip.",
+      "Chỉ khi có mục đích nghiên cứu rõ và được đơn vị phụ trách phê duyệt."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Giáo trình cảnh báo upload mẫu/log/artefact có thể gây phát tán. (Nguồn: Giáo trình 2025 tr. 97.)"
+  },
+  {
+    "id": 549,
+    "chapter": "Chương 3",
+    "question": "Trong các thí nghiệm phục vụ bài học, việc ping/quét tới IP ngoài phạm vi lab không được phép vì sao?",
+    "options": [
+      "Vượt phạm vi kiểm soát và có thể tác động hệ thống không được ủy quyền.",
+      "Không thể thực hiện ping khi máy dùng IP private.",
+      "Chỉ vì Wireshark không hỗ trợ các gói ICMP.",
+      "Không thu được bất kỳ thông tin nào từ mạng trong mọi trường hợp."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Giáo trình giới hạn các hành động mạng trong phạm vi đã phê duyệt. (Nguồn: Giáo trình 2025 tr. 98.)"
+  },
+  {
+    "id": 550,
+    "chapter": "Chương 3",
+    "question": "Trường hợp ransomware trong VM mã hóa thư mục chia sẻ với host cho thấy điều gì?",
+    "options": [
+      "Shared folder chỉ ảnh hưởng giao diện, không ảnh hưởng file.",
+      "Cấu hình shared folder có thể phá vỡ ranh giới cô lập.",
+      "Ransomware không thể truy cập thư mục host nếu dùng VM.",
+      "VM luôn cách ly tuyệt đối dù bật shared folders."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Ví dụ đạo đức minh họa nguy cơ lây qua shared folders. (Nguồn: Giáo trình 2025 tr. 96.)"
+  },
+  {
+    "id": 551,
+    "chapter": "Chương 3",
+    "question": "Khi mẫu tạo payload thứ hai trong sandbox, xử lý nào đúng theo bảng đạo đức?",
+    "options": [
+      "Đăng payload công khai kèm báo cáo.",
+      "Gửi payload cho bạn bè để thử.",
+      "Giữ payload trong sandbox, không mở hoặc chạy trên máy cá nhân.",
+      "Giải nén payload và chạy trên máy cá nhân."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Bảng 3.3 coi việc lưu có kiểm soát và không chạy ngoài lab là đúng. (Nguồn: Giáo trình 2025 tr. 100.)"
+  },
+  {
+    "id": 552,
+    "chapter": "Chương 3",
+    "question": "Một kết luận về malware chỉ dựa trên một phiên chạy phải được trình bày thế nào?",
+    "options": [
+      "Nêu phạm vi quan sát và giới hạn bằng chứng.",
+      "Báo cáo hành vi chưa từng quan sát như bằng chứng đã xảy ra.",
+      "Khẳng định đã phát hiện tất cả hành vi của mẫu.",
+      "Bỏ qua mọi sự kiện không phù hợp giả thuyết."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Báo cáo trung thực, không suy diễn quá mức chứng cứ. (Nguồn: Giáo trình 2025 tr. 99.)"
+  },
+  {
+    "id": 553,
+    "chapter": "Chương 3",
+    "question": "Nếu phát hiện một botnet còn hoạt động, giải pháp nào phù hợp theo bảng 3.3?",
+    "options": [
+      "Báo cáo cơ quan quản lý hoặc CERT.",
+      "Kết nối vào botnet để thử điều khiển.",
+      "Đăng toàn bộ thông tin đăng nhập botnet.",
+      "Dùng botnet kiểm tra DDoS trên mạng công cộng."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Bảng 3.3 khuyến nghị thông báo cơ quan có thẩm quyền. (Nguồn: Giáo trình 2025 tr. 100.)"
+  },
+  {
+    "id": 554,
+    "chapter": "Chương 3",
+    "question": "Khi cần minh họa dữ liệu người dùng trong báo cáo phân tích, nên làm gì?",
+    "options": [
+      "Đăng toàn bộ PCAP gốc kèm bài viết.",
+      "Giữ nguyên mọi email và mật khẩu để tăng tính chính xác.",
+      "Ẩn danh hoặc thay bằng dữ liệu mô phỏng.",
+      "Đưa nguyên văn khóa API vào file ví dụ."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Báo cáo cần tôn trọng riêng tư, có thể redact dữ liệu. (Nguồn: Giáo trình 2025 tr. 97.)"
+  },
+  {
+    "id": 555,
+    "chapter": "Chương 3",
+    "question": "Khi báo cáo một chiến dịch nghiêm trọng với C2 còn hoạt động, nên gửi dữ liệu tới đâu?",
+    "options": [
+      "Máy chủ C2 thật để hỏi lại tác nhân đe dọa.",
+      "Kho lưu trữ không kiểm soát cho toàn bộ cộng đồng.",
+      "Diễn đàn công cộng để mọi người truy cập trực tiếp.",
+      "CERT hoặc đơn vị chức năng có thẩm quyền."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Dữ liệu nhạy cảm cần chuyển đúng kênh. (Nguồn: Giáo trình 2025 tr. 99-100.)"
+  },
+  {
+    "id": 556,
+    "chapter": "Chương 3",
+    "question": "Bản báo cáo về sample độc hại mới nên xử lý mã khai thác như thế nào?",
+    "options": [
+      "Mô tả cơ chế và tránh công khai code có thể tái sử dụng để tấn công.",
+      "Đăng toàn bộ exploit code trước khi cảnh báo đơn vị liên quan.",
+      "Cung cấp trực tiếp đường dẫn C2 để người đọc tự thử.",
+      "Gắn binary chạy được vào phần phụ lục công khai."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Bảng 3.3 yêu cầu mô tả kỹ thuật theo hướng phòng thủ và công bố có trách nhiệm. (Nguồn: Giáo trình 2025 tr. 100.)"
+  },
+  {
+    "id": 557,
+    "chapter": "Chương 3",
+    "question": "Nguyên tắc quan trọng nhất khi thực thi mẫu nguy hiểm theo giáo trình là gì?",
+    "options": [
+      "Chỉ thực thi trên máy cá nhân có mạng công cộng.",
+      "Chỉ thực thi trên máy chủ thật của tổ chức.",
+      "Chỉ thực thi trong môi trường cô lập, đã kiểm soát.",
+      "Chỉ thực thi khi đã tắt hoàn toàn giám sát."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Không để hành vi mẫu ảnh hưởng ngoài phạm vi nghiên cứu. (Nguồn: Giáo trình 2025 tr. 96.)"
+  },
+  {
+    "id": 558,
+    "chapter": "Chương 3",
+    "question": "Nếu cần nghiên cứu tương tác C2, biện pháp nào phù hợp theo giáo trình?",
+    "options": [
+      "Tắt firewall để mẫu kết nối tự do.",
+      "Cho mẫu kết nối C2 thật để thu đầy đủ lệnh.",
+      "Mô phỏng DNS/Internet bằng FakeNet hoặc INETSim nội bộ.",
+      "Dùng proxy công cộng không kiểm soát."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Giáo trình yêu cầu giả lập thay vì tương tác C2 thật. (Nguồn: Giáo trình 2025 tr. 96.)"
+  },
+  {
+    "id": 559,
+    "chapter": "Chương 3",
+    "question": "Khi công bố kết quả phân tích, nội dung nào thường phù hợp hơn mã nhị phân malware?",
+    "options": [
+      "Mã khai thác hoàn chỉnh kèm thông số thật.",
+      "IoC và mô tả hành vi đã được kiểm duyệt.",
+      "Bản chụp memory dump chứa tài khoản cá nhân.",
+      "File thực thi độc hại có thể chạy trực tiếp."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Báo cáo ưu tiên thông tin phục vụ phòng thủ, không phát tán thực thể nguy hiểm. (Nguồn: Giáo trình 2025 tr. 99.)"
+  },
+  {
+    "id": 560,
+    "chapter": "Chương 3",
+    "question": "Khi mẫu cố kết nối một IP thật, phản ứng phù hợp là gì?",
+    "options": [
+      "Thử đăng nhập IP bằng mật khẩu phát hiện trong log.",
+      "Chặn kết nối và ghi log; không tự ping hoặc truy cập IP.",
+      "Cho mẫu tiếp tục gửi dữ liệu đến IP không kiểm soát.",
+      "Mở trình duyệt truy cập IP để kiểm tra server."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Bảng 3.3 yêu cầu không tương tác với hạ tầng thật. (Nguồn: Giáo trình 2025 tr. 100.)"
+  },
+  {
+    "id": 561,
+    "chapter": "Chương 3",
+    "question": "Khi muốn minh họa cơ chế malware mà không tái sử dụng code độc hại, cách nào phù hợp?",
+    "options": [
+      "Dùng mô hình mô phỏng vô hại cho mục đích phòng thủ.",
+      "Phát tán phiên bản mẫu đã patch ra cộng đồng.",
+      "Sao chép mã độc thật vào công cụ công khai.",
+      "Tái triển khai payload thật để thử lên host khác."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Giáo trình yêu cầu không tái sử dụng mã độc làm công cụ tấn công. (Nguồn: Giáo trình 2025 tr. 98.)"
+  },
+  {
+    "id": 562,
+    "chapter": "Chương 3",
+    "question": "Tại sao log PCAP hoặc memory dump cần được bảo vệ?",
+    "options": [
+      "Chúng luôn được tự động ẩn danh khi xuất.",
+      "Chúng có thể chứa mật khẩu, địa chỉ IP và dữ liệu cá nhân.",
+      "Chúng chắc chắn chỉ chứa tên tiến trình công khai.",
+      "Chúng không thể ghi thông tin định danh."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Dữ liệu quan sát runtime có thể thu thông tin thực của người dùng. (Nguồn: Giáo trình 2025 tr. 97.)"
+  },
+  {
+    "id": 563,
+    "chapter": "Chương 3",
+    "question": "Nhật ký thí nghiệm nào nên ghi để bảo đảm khả năng tái lập phân tích?",
+    "options": [
+      "Chỉ màu giao diện công cụ và tên người dùng giả.",
+      "Chỉ độ phân giải màn hình máy chủ.",
+      "Hash mẫu, công cụ, thời gian, snapshot và sự kiện.",
+      "Chỉ số lần mở slide học tập."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SOP phòng lab yêu cầu ghi đủ bằng chứng quá trình. (Nguồn: Giáo trình 2025 tr. 99.)"
+  },
+  {
+    "id": 564,
+    "chapter": "Chương 3",
+    "question": "Nguyên tắc nào KHÔNG thuộc bộ ba kết luận đạo đức của chương 3?",
+    "options": [
+      "Không gây hại.",
+      "Không vượt giới hạn pháp lý.",
+      "Không phát tán.",
+      "Luôn công bố đầy đủ mã độc để tăng minh bạch."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Ba nguyên tắc kết chương 3: không gây hại, không phát tán, không vượt giới hạn pháp lý. (Nguồn: Giáo trình 2025 tr. 101.)"
   }
 ]
