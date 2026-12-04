@@ -228,12 +228,12 @@
     "chapter": "Chương 1",
     "question": "Theo giáo trình, botnet Mirai thường khai thác nhóm thiết bị nào?",
     "options": [
-      "Thiết bị IoT bảo mật mạnh",
-      "Thiết bị IoT không có mạng",
       "Thiết bị IoT bảo mật yếu",
-      "Thiết bị IoT được cách ly"
+      "Máy chủ web bảo mật yếu",
+      "Thiết bị di động bảo mật yếu",
+      "Máy tính để bàn đã cập nhật đầy đủ bản vá"
     ],
-    "answer": 2,
+    "answer": 0,
     "type": "MCQ",
     "explanation": "Mirai lợi dụng thiết bị IoT yếu để tạo botnet DDoS. (Nguồn: Giáo trình tr. 9.)"
   },
@@ -7754,5 +7754,327 @@
     "answer": 3,
     "type": "MCQ",
     "explanation": "Ba nguyên tắc kết chương 3: không gây hại, không phát tán, không vượt giới hạn pháp lý. (Nguồn: Giáo trình 2025 tr. 101.)"
+  },
+  {
+    "id": 560,
+    "chapter": "Chương 1",
+    "question": "Năm 1966, John von Neumann công bố công trình lý thuyết nào đặt nền móng cho virus máy tính hiện đại?",
+    "options": [
+      "Theory of Self-Reproducing Automata",
+      "Theory of Distributed Computing Systems",
+      "Principles of Packet Switching Networks",
+      "Foundations of Symbolic Logic Machines"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Công trình “Theory of Self-Reproducing Automata” (1966) đặt nền móng cho khái niệm chương trình tự nhân bản. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 561,
+    "chapter": "Chương 1",
+    "question": "Ray Tomlinson, người lập trình ra Reaper, còn được biết đến vì đã phát minh ra điều gì?",
+    "options": [
+      "Thư điện tử (email)",
+      "Giao thức HTTP",
+      "Trình duyệt web đầu tiên",
+      "Hệ điều hành Unix"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Giáo trình nêu Ray Tomlinson là người phát minh ra email. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 562,
+    "chapter": "Chương 1",
+    "question": "Theo giáo trình, Reaper được xem là gì trong lịch sử?",
+    "options": [
+      "Trình diệt virus đầu tiên",
+      "Virus đầu tiên lây qua mạng",
+      "Trojan đầu tiên trên Apple II",
+      "Botnet đầu tiên trên Internet"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Reaper là công cụ đầu tiên tìm và xóa mã độc, được xem như trình diệt virus đầu tiên. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 563,
+    "chapter": "Chương 1",
+    "question": "Elk Cloner được lập trình bởi ai?",
+    "options": [
+      "Bob Thomas",
+      "Rich Skrenta, một học sinh 15 tuổi",
+      "Ray Tomlinson",
+      "Robert Morris"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Elk Cloner do Rich Skrenta, một học sinh 15 tuổi, lập trình. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 564,
+    "chapter": "Chương 1",
+    "question": "Virus Brain được Amjad và Basit Alvi phát triển với mục đích ban đầu là gì?",
+    "options": [
+      "Đánh cắp dữ liệu ngân hàng",
+      "Ngăn chặn việc sao chép phần mềm y tế",
+      "Phá hủy dữ liệu trên đĩa mềm",
+      "Đo lường tốc độ máy tính IBM"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Brain được tạo ra để ngăn việc sao chép phần mềm y tế, nhưng vô tình lan toàn cầu. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 565,
+    "chapter": "Chương 1",
+    "question": "Brain được xem là virus đầu tiên dành cho nền tảng nào?",
+    "options": [
+      "Apple II",
+      "Máy tính IBM",
+      "Commodore 64",
+      "Macintosh"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Theo giáo trình, Brain là virus đầu tiên cho máy tính IBM. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 566,
+    "chapter": "Chương 1",
+    "question": "Morris Worm (1988) do ai tạo ra và ban đầu nhằm mục đích gì?",
+    "options": [
+      "Robert Morris, nhằm kiểm tra bảo mật",
+      "Robert Morris, nhằm đánh cắp mật khẩu",
+      "Amjad Alvi, nhằm kiểm tra bảo mật",
+      "Rich Skrenta, nhằm phá hoại Internet"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Morris Worm do Robert Morris, sinh viên MIT, tạo ra với mục đích ban đầu là kiểm tra bảo mật. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 567,
+    "chapter": "Chương 1",
+    "question": "Theo giáo trình, Morris Worm đã gây tê liệt khoảng bao nhiêu phần trăm hệ thống Internet thời đó?",
+    "options": [
+      "2%",
+      "10%",
+      "25%",
+      "50%"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Giáo trình nêu Morris Worm vô tình gây tê liệt 10% hệ thống Internet thời đó. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 568,
+    "chapter": "Chương 1",
+    "question": "Robert Morris là người đầu tiên bị truy tố vì tội phạm mạng ở nơi nào theo giáo trình?",
+    "options": [
+      "Hoa Kỳ",
+      "Anh",
+      "Nhật Bản",
+      "Philippines"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Morris là người đầu tiên bị truy tố vì tội phạm mạng ở Hoa Kỳ. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 569,
+    "chapter": "Chương 1",
+    "question": "Virus ILOVEYOU lan truyền toàn cầu với tiêu đề email nào và xuất phát từ quốc gia nào?",
+    "options": [
+      "“I LOVE YOU” – Philippines",
+      "“I LOVE YOU” – Việt Nam",
+      "“Happy New Year” – Philippines",
+      "“Urgent Invoice” – Nhật Bản"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "ILOVEYOU từ Philippines, lan truyền với tiêu đề “I LOVE YOU”. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 570,
+    "chapter": "Chương 1",
+    "question": "ILOVEYOU gây thiệt hại chủ yếu bằng hành vi nào?",
+    "options": [
+      "Mã hóa toàn bộ ổ đĩa để đòi tiền chuộc",
+      "Đánh cắp mật khẩu và xóa file",
+      "Tạo botnet để tấn công DDoS",
+      "Chiếm quyền điều khiển camera an ninh"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "ILOVEYOU đánh cắp mật khẩu, xóa file và gây thiệt hại hàng tỷ USD. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 571,
+    "chapter": "Chương 1",
+    "question": "Melissa (1999) và ILOVEYOU (2000) có điểm chung nào theo giáo trình?",
+    "options": [
+      "Đều lây qua email và khai thác tâm lý người dùng",
+      "Đều lây qua đĩa mềm trên Apple II",
+      "Đều nhắm vào hệ thống ngân hàng Nhật Bản",
+      "Đều là ransomware mã hóa bằng Bitcoin"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Cuối thập niên 1990, mã độc bắt đầu khai thác email và tâm lý người dùng; Melissa và ILOVEYOU là ví dụ tiêu biểu. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 572,
+    "chapter": "Chương 1",
+    "question": "Năm 2004, Mydoom được ghi nhận chiếm bao nhiêu phần trăm lưu lượng email toàn cầu?",
+    "options": [
+      "5%",
+      "15%",
+      "25%",
+      "40%"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Mydoom chiếm 25% lưu lượng email toàn cầu và tạo botnet tấn công DDoS. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 573,
+    "chapter": "Chương 1",
+    "question": "Mydoom xác lập kỷ lục mã độc gây thiệt hại lớn nhất lịch sử với mức ước tính bao nhiêu?",
+    "options": [
+      "3,5 tỷ USD",
+      "35 tỷ USD",
+      "350 tỷ USD",
+      "35 triệu USD"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Giáo trình ghi Mydoom gây thiệt hại ước tính 35 tỷ USD. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 574,
+    "chapter": "Chương 1",
+    "question": "CryptoLocker (2013) được xem là ransomware hiện đại đầu tiên sử dụng cơ chế mã hóa nào?",
+    "options": [
+      "Mã hóa đối xứng",
+      "Hàm băm (hash)",
+      "Mã hóa bất đối xứng",
+      "Mã hóa Base64"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "CryptoLocker dùng mã hóa bất đối xứng và yêu cầu nạn nhân trả tiền chuộc bằng Bitcoin. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 575,
+    "chapter": "Chương 1",
+    "question": "Emotet được giáo trình dùng làm ví dụ tiêu biểu cho loại mã độc nào?",
+    "options": [
+      "Mã độc đa hình (polymorphic)",
+      "Rootkit ẩn sâu trong nhân hệ điều hành",
+      "Mã độc không tệp (fileless)",
+      "Bootkit lây qua MBR"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Emotet thay đổi mã mỗi khi lây lan nên khó bị phần mềm diệt virus phát hiện. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 576,
+    "chapter": "Chương 1",
+    "question": "NotPetya được cho là do quốc gia nào phát triển để tấn công Ukraine?",
+    "options": [
+      "Nga",
+      "Trung Quốc",
+      "Triều Tiên",
+      "Iran"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Giáo trình nêu NotPetya được cho là do Nga phát triển để tấn công Ukraine. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 577,
+    "chapter": "Chương 1",
+    "question": "WannaCry và NotPetya đều tận dụng lỗ hổng nào do NSA phát hiện nhưng bị rò rỉ?",
+    "options": [
+      "Heartbleed",
+      "EternalBlue",
+      "Shellshock",
+      "Log4Shell"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Cả hai tận dụng lỗ hổng EternalBlue do NSA phát hiện nhưng bị rò rỉ. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 578,
+    "chapter": "Chương 1",
+    "question": "Mô hình Ransomware-as-a-Service (RaaS) từ năm 2019 cho phép ai cũng có thể tấn công mà không cần gì?",
+    "options": [
+      "Giấy phép hành nghề an ninh mạng",
+      "Kỹ năng lập trình",
+      "VPN trả phí",
+      "Phần cứng chuyên dụng"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Hacker chuyên nghiệp cung cấp công cụ ransomware trên dark web, nên người không biết lập trình vẫn tấn công được. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 579,
+    "chapter": "Chương 1",
+    "question": "Cuộc tấn công ransomware vào Colonial Pipeline (2021) đã khiến ai ban bố tình trạng khẩn cấp?",
+    "options": [
+      "Tổng thống Biden",
+      "Thủ tướng Anh",
+      "Chủ tịch Ủy ban châu Âu",
+      "Tổng thống Nga"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Colonial Pipeline là hệ thống nhiên liệu chính của bờ Đông Mỹ; Tổng thống Biden đã ban bố tình trạng khẩn cấp. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 580,
+    "chapter": "Chương 1",
+    "question": "Sắp xếp đúng thứ tự thời gian xuất hiện của các mã độc sau: Creeper (1971), Morris Worm (1988), Mydoom (2004), CryptoLocker (2013).",
+    "options": [
+      "Creeper → Morris Worm → Mydoom → CryptoLocker",
+      "Creeper → Mydoom → Morris Worm → CryptoLocker",
+      "Morris Worm → Creeper → CryptoLocker → Mydoom",
+      "Creeper → Morris Worm → CryptoLocker → Mydoom"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Theo thời gian: Creeper 1971, Morris Worm 1988, Mydoom 2004, CryptoLocker 2013. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 581,
+    "chapter": "Chương 1",
+    "question": "Theo giáo trình, botnet Mirai từng gây hệ quả nào ở Hoa Kỳ?",
+    "options": [
+      "Hàng triệu người mất Internet trong vài giờ",
+      "Đánh cắp hàng triệu thẻ tín dụng châu Âu",
+      "Làm sập hệ thống điện lưới của ba bang",
+      "Phá hủy toàn bộ dữ liệu tại các ngân hàng Nhật Bản"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Mirai khai thác thiết bị IoT yếu, tạo mạng DDoS quy mô lớn khiến hàng triệu người Mỹ mất Internet trong vài giờ. (Nguồn: Giáo trình tr. 7–9.)"
+  },
+  {
+    "id": 582,
+    "chapter": "Chương 1",
+    "question": "Trojan horse ANIMAL (1975) ngụy trang dưới dạng gì để lừa người dùng?",
+    "options": [
+      "Trò chơi đố vui",
+      "Bản vá hệ điều hành",
+      "Trình duyệt web",
+      "Phần mềm diệt virus"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "ANIMAL giả dạng trò chơi đố vui, mở đầu cho khái niệm đánh lừa người dùng (social engineering). (Nguồn: Giáo trình tr. 7–9.)"
   }
 ]
