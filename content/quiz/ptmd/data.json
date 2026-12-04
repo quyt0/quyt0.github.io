@@ -252,62 +252,6 @@
     "explanation": "Giáo trình đề cập hai cuộc tấn công năm 2017. (Nguồn: Giáo trình tr. 10.)"
   },
   {
-    "id": 19,
-    "chapter": "Chương 1",
-    "question": "Theo hình thống kê Norton ở slide 6, quốc gia nào chiếm tỷ trọng lớn nhất trong biểu đồ \"Targeted Attacks\"?",
-    "options": [
-      "Hoa Kỳ (38%)",
-      "Hoa Kỳ (28%)",
-      "Hoa Kỳ (18%)",
-      "Hoa Kỳ (48%)"
-    ],
-    "answer": 0,
-    "type": "MCQ",
-    "explanation": "Biểu đồ tròn trong slide 6 có lát cắt lớn nhất là United States 38%. (Nguồn: Slide tr. 6.)"
-  },
-  {
-    "id": 20,
-    "chapter": "Chương 1",
-    "question": "Theo biểu đồ tròn ở slide 6, Ấn Độ chiếm bao nhiêu phần trăm các cuộc tấn công có chủ đích trong hình?",
-    "options": [
-      "7%",
-      "17%",
-      "11%",
-      "27%"
-    ],
-    "answer": 1,
-    "type": "MCQ",
-    "explanation": "Lát cắt India được ghi 17%. Đây là số liệu theo hình minh họa, không phải thống kê hiện tại. (Nguồn: Slide tr. 6.)"
-  },
-  {
-    "id": 21,
-    "chapter": "Chương 1",
-    "question": "Hình minh họa vụ Vietnam Airlines trên slide 7 nói đến thời điểm nào?",
-    "options": [
-      "Tháng 6/2016",
-      "Tháng 7/2017",
-      "Tháng 7/2016",
-      "Tháng 8/2016"
-    ],
-    "answer": 2,
-    "type": "MCQ",
-    "explanation": "Timeline ở slide 7 ghi 7/2016. (Nguồn: Slide tr. 7.)"
-  },
-  {
-    "id": 22,
-    "chapter": "Chương 1",
-    "question": "Theo hình vụ Vietnam Airlines ở slide 7, cụm số liệu nào được ghi cho thông tin khách hàng bị đánh cắp?",
-    "options": [
-      "Hơn 410.000",
-      "Hơn 411.000",
-      "Hơn 411.100",
-      "Hơn 411.010"
-    ],
-    "answer": 1,
-    "type": "MCQ",
-    "explanation": "Chú thích trên hình ghi hơn 411.000 thông tin khách hàng bị đánh cắp. (Nguồn: Slide tr. 7.)"
-  },
-  {
     "id": 23,
     "chapter": "Chương 1",
     "question": "Mã độc nào thường giả dạng chương trình hữu ích để lừa người dùng kích hoạt?",
@@ -2854,20 +2798,6 @@
     "answer": 3,
     "type": "MCQ",
     "explanation": "-el dùng để trích chuỗi UTF-16LE dạng 2 byte/ký tự. (Nguồn: Slide tr. 25; Giáo trình 2025 tr. 37.)"
-  },
-  {
-    "id": 205,
-    "chapter": "Chương 2",
-    "question": "Dòng lệnh nào khớp với ví dụ trích chuỗi Unicode trên slide 25?",
-    "options": [
-      "strings -n -el multi.exe.",
-      "strings -a -eS multi.exe.",
-      "strings -a -el multi.exe.",
-      "strings -a -eb multi.exe."
-    ],
-    "answer": 2,
-    "type": "MCQ",
-    "explanation": "Slide dùng `strings -a -el multi.exe`. (Nguồn: Slide tr. 25; Giáo trình 2025 tr. 37.)"
   },
   {
     "id": 206,
