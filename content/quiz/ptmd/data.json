@@ -252,6 +252,34 @@
     "explanation": "Giáo trình đề cập hai cuộc tấn công năm 2017. (Nguồn: Giáo trình tr. 10.)"
   },
   {
+    "id": 21,
+    "chapter": "Chương 1",
+    "question": "Hình minh họa vụ Vietnam Airlines trên slide 7 nói đến thời điểm nào?",
+    "options": [
+      "Tháng 6/2016",
+      "Tháng 7/2017",
+      "Tháng 7/2016",
+      "Tháng 8/2016"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Timeline ở slide 7 ghi 7/2016. (Nguồn: Slide tr. 7.)"
+  },
+  {
+    "id": 22,
+    "chapter": "Chương 1",
+    "question": "Theo hình vụ Vietnam Airlines ở slide 7, cụm số liệu nào được ghi cho thông tin khách hàng bị đánh cắp?",
+    "options": [
+      "Hơn 410.000",
+      "Hơn 411.000",
+      "Hơn 411.100",
+      "Hơn 411.010"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Chú thích trên hình ghi hơn 411.000 thông tin khách hàng bị đánh cắp. (Nguồn: Slide tr. 7.)"
+  },
+  {
     "id": 23,
     "chapter": "Chương 1",
     "question": "Mã độc nào thường giả dạng chương trình hữu ích để lừa người dùng kích hoạt?",
