@@ -59,6 +59,8 @@ button.b.primary{background:var(--accent);border-color:var(--accent);color:#fff;
 .result h2{margin:.2em 0}
 .big{font-size:2.4rem;font-weight:800;color:var(--accent)}
 .hint{color:var(--muted);font-size:.8rem;margin-top:10px}
+.qimg{display:block;text-align:center;margin:0 0 16px}.qimg img{max-width:100%;max-height:480px;border:1px solid var(--border);border-radius:8px;background:#fff}
+.meme{text-align:center;margin-top:12px}.meme img{width:224px;max-width:70%;border-radius:8px}
 </style>
 </head>
 <body>
@@ -137,7 +139,9 @@ function renderGrid(){
 function renderQ(){
   const idx=list(), q=cur(), a=st.ans[q.id], answered=a!==undefined;
   let h=`<div class="qnum">Câu ${st.pos+1} / ${idx.length}${subset?" · đang ôn câu sai":""}</div>`;
-  h+=`<p class="q">${esc(q.question)}</p><div class="opts">`;
+  h+=`<p class="q">${esc(q.question)}</p>`;
+  if(q.image) h+=`<a class="qimg" href="${esc(q.image)}" target="_blank" rel="noopener" title="Bấm để xem ảnh gốc"><img src="${esc(q.image)}" alt="Hình minh họa cho câu hỏi"></a>`;
+  h+=`<div class="opts">`;
   q.options.forEach((o,i)=>{
     let cls="opt", mark="";
     if(answered){
@@ -150,6 +154,7 @@ function renderQ(){
   if(answered){
     const ok=a===q.answer;
     h+=`<div class="verdict ${ok?"ok":"bad"}">${ok?"✔ Chính xác!":"✘ Sai rồi. Đáp án đúng: "+L[q.answer]+". "+esc(q.options[q.answer])}</div>`;
+    if(!ok) h+=`<div class="meme"><img src="../wrong-meme.png" alt="Trả lời sai rồi"></div>`;
     if(q.explanation) h+=`<div class="expl">💡 ${esc(q.explanation)}</div>`;
   }
   h+=`<div class="nav"><button class="b" id="bPrev" ${st.pos===0?"disabled":""}>← Câu trước</button>

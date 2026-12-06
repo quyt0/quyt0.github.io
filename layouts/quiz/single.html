@@ -246,6 +246,10 @@
             .replace(/\u0000(\d+)\u0000/g, (_, i) => `<code class="md-code">${codes[i]}</code>`);
     }
 
+    function wrongMemeHtml() {
+        return `<div style="text-align: center; margin-top: 14px;"><img src="{{ "quiz/wrong-meme.png" | relURL }}" alt="Trả lời sai rồi" loading="lazy" style="width: 224px; max-width: 70%; border-radius: 8px;"></div>`;
+    }
+
     function explanationHtml(q) {
         if (!q.explanation) return '';
         return `<div style="margin-top: 12px; padding: 12px 15px; border-left: 4px solid var(--primary); background: var(--bg-color); border-radius: 6px; line-height: 1.6; font-size: 0.95rem; color: var(--text-color);">💡 <b>Giải thích:</b> ${md(q.explanation)}</div>`;
@@ -489,6 +493,7 @@
                 }
             });
 
+            if (hasSelection && !isFullyCorrect) document.getElementById(`q-card-${qIndex}`).insertAdjacentHTML('beforeend', wrongMemeHtml());
             if (q.explanation) document.getElementById(`q-card-${qIndex}`).insertAdjacentHTML('beforeend', explanationHtml(q));
         });
 
@@ -607,6 +612,7 @@
                 </div>`;
             });
             html += `</div>`;
+            if (hasSelection && !isFullyCorrect) html += wrongMemeHtml();
             html += explanationHtml(q);
             html += `</div>`;
 
