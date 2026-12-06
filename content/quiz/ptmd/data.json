@@ -263,7 +263,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Timeline ở slide 7 ghi 7/2016. (Nguồn: Slide tr. 7.)"
+    "explanation": "Timeline ở slide 7 ghi 7/2016. (Nguồn: Slide tr. 7.)",
+    "image": "img/slide-1-07.jpg"
   },
   {
     "id": 22,
@@ -277,7 +278,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Chú thích trên hình ghi hơn 411.000 thông tin khách hàng bị đánh cắp. (Nguồn: Slide tr. 7.)"
+    "explanation": "Chú thích trên hình ghi hơn 411.000 thông tin khách hàng bị đánh cắp. (Nguồn: Slide tr. 7.)",
+    "image": "img/slide-1-07.jpg"
   },
   {
     "id": 23,
@@ -613,7 +615,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Sơ đồ slide 14 chia nhóm dựa trên yêu cầu chương trình chủ; worm thuộc nhánh không cần. (Nguồn: Slide tr. 14.)"
+    "explanation": "Sơ đồ slide 14 chia nhóm dựa trên yêu cầu chương trình chủ; worm thuộc nhánh không cần. (Nguồn: Slide tr. 14.)",
+    "image": "img/slide-1-14.jpg"
   },
   {
     "id": 47,
@@ -627,7 +630,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Sơ đồ liệt kê Trojan horses ở nhóm cần chương trình chủ. (Nguồn: Slide tr. 14.)"
+    "explanation": "Sơ đồ liệt kê Trojan horses ở nhóm cần chương trình chủ. (Nguồn: Slide tr. 14.)",
+    "image": "img/slide-1-14.jpg"
   },
   {
     "id": 48,
@@ -641,7 +645,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Slide 13 có biểu tượng cửa/ổ khóa đặt cạnh nhãn Backdoor. (Nguồn: Slide tr. 13.)"
+    "explanation": "Slide 13 có biểu tượng cửa/ổ khóa đặt cạnh nhãn Backdoor. (Nguồn: Slide tr. 13.)",
+    "image": "img/slide-1-13.jpg"
   },
   {
     "id": 49,
@@ -655,7 +660,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Hình giải thích cấu trúc: Type : Platform / Family . Variant ! Suffix. (Nguồn: Slide tr. 22.)"
+    "explanation": "Hình giải thích cấu trúc: Type : Platform / Family . Variant ! Suffix. (Nguồn: Slide tr. 22.)",
+    "image": "img/slide-1-22.jpg"
   },
   {
     "id": 50,
@@ -711,7 +717,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Sơ đồ năm bước bắt đầu từ xâm nhập. (Nguồn: Slide tr. 23; Giáo trình tr. 14.)"
+    "explanation": "Sơ đồ năm bước bắt đầu từ xâm nhập. (Nguồn: Slide tr. 23; Giáo trình tr. 14.)",
+    "image": "img/slide-1-23.jpg"
   },
   {
     "id": 54,
@@ -725,7 +732,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Sơ đồ đưa bước kiểm soát sau xâm nhập. (Nguồn: Slide tr. 23; Giáo trình tr. 15.)"
+    "explanation": "Sơ đồ đưa bước kiểm soát sau xâm nhập. (Nguồn: Slide tr. 23; Giáo trình tr. 15.)",
+    "image": "img/slide-1-23.jpg"
   },
   {
     "id": 55,
@@ -739,7 +747,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Thứ tự slide: xâm nhập → kiểm soát → mở cửa hậu → hành vi độc hại → che giấu. (Nguồn: Slide tr. 23; Giáo trình tr. 15.)"
+    "explanation": "Thứ tự slide: xâm nhập → kiểm soát → mở cửa hậu → hành vi độc hại → che giấu. (Nguồn: Slide tr. 23; Giáo trình tr. 15.)",
+    "image": "img/slide-1-23.jpg"
   },
   {
     "id": 56,
@@ -865,7 +874,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Hình của Europol/EC3 thể hiện xâm nhập, lan truyền và mã hóa đòi Bitcoin. (Nguồn: Slide tr. 28.)"
+    "explanation": "Hình của Europol/EC3 thể hiện xâm nhập, lan truyền và mã hóa đòi Bitcoin. (Nguồn: Slide tr. 28.)",
+    "image": "img/slide-1-28.jpg"
   },
   {
     "id": 65,
@@ -893,7 +903,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Hàng tập tin văn bản trong bảng ghi tập tin lô BAT. (Nguồn: Slide tr. 29.)"
+    "explanation": "Hàng tập tin văn bản trong bảng ghi tập tin lô BAT. (Nguồn: Slide tr. 29.)",
+    "image": "img/slide-1-29.jpg"
   },
   {
     "id": 67,
@@ -907,7 +918,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Bảng các định dạng nêu VBS, JS cho tập tin script. (Nguồn: Slide tr. 29.)"
+    "explanation": "Bảng các định dạng nêu VBS, JS cho tập tin script. (Nguồn: Slide tr. 29.)",
+    "image": "img/slide-1-29.jpg"
   },
   {
     "id": 68,
@@ -921,7 +933,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Hàng tập tin registry ghi REG. (Nguồn: Slide tr. 29.)"
+    "explanation": "Hàng tập tin registry ghi REG. (Nguồn: Slide tr. 29.)",
+    "image": "img/slide-1-29.jpg"
   },
   {
     "id": 69,
@@ -935,7 +948,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Bảng định dạng phân biệt COM là tập tin lệnh. (Nguồn: Slide tr. 29.)"
+    "explanation": "Bảng định dạng phân biệt COM là tập tin lệnh. (Nguồn: Slide tr. 29.)",
+    "image": "img/slide-1-29.jpg"
   },
   {
     "id": 70,
@@ -949,7 +963,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Slide 29 nêu EXE, SCR cho tập tin thi hành. (Nguồn: Slide tr. 29.)"
+    "explanation": "Slide 29 nêu EXE, SCR cho tập tin thi hành. (Nguồn: Slide tr. 29.)",
+    "image": "img/slide-1-29.jpg"
   },
   {
     "id": 71,
@@ -963,7 +978,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Các đuôi thư viện được liệt kê DLL, CPL, SYS, VXD. (Nguồn: Slide tr. 29.)"
+    "explanation": "Các đuôi thư viện được liệt kê DLL, CPL, SYS, VXD. (Nguồn: Slide tr. 29.)",
+    "image": "img/slide-1-29.jpg"
   },
   {
     "id": 72,
@@ -977,7 +993,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Bảng gắn DOC, DOT với tập tin tư liệu MS Office. (Nguồn: Slide tr. 29.)"
+    "explanation": "Bảng gắn DOC, DOT với tập tin tư liệu MS Office. (Nguồn: Slide tr. 29.)",
+    "image": "img/slide-1-29.jpg"
   },
   {
     "id": 73,
@@ -991,7 +1008,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "XLS và XLT là ví dụ cho bảng tính. (Nguồn: Slide tr. 29.)"
+    "explanation": "XLS và XLT là ví dụ cho bảng tính. (Nguồn: Slide tr. 29.)",
+    "image": "img/slide-1-29.jpg"
   },
   {
     "id": 74,
@@ -1005,7 +1023,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "PPT, POT là định dạng tập tin trình diễn. (Nguồn: Slide tr. 29.)"
+    "explanation": "PPT, POT là định dạng tập tin trình diễn. (Nguồn: Slide tr. 29.)",
+    "image": "img/slide-1-29.jpg"
   },
   {
     "id": 75,
@@ -1019,7 +1038,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Bảng slide liệt kê vùng khởi động đĩa mềm, đĩa cứng và phân khu. (Nguồn: Slide tr. 29.)"
+    "explanation": "Bảng slide liệt kê vùng khởi động đĩa mềm, đĩa cứng và phân khu. (Nguồn: Slide tr. 29.)",
+    "image": "img/slide-1-29.jpg"
   },
   {
     "id": 76,
@@ -1159,7 +1179,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Khối Rootkit ghi rõ ẩn các thành phần của chính nó. (Nguồn: Slide tr. 35.)"
+    "explanation": "Khối Rootkit ghi rõ ẩn các thành phần của chính nó. (Nguồn: Slide tr. 35.)",
+    "image": "img/slide-1-35.jpg"
   },
   {
     "id": 86,
@@ -1173,7 +1194,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Slide mô tả chèn mã vào tiến trình hoặc sử dụng các lời gọi hệ thống. (Nguồn: Slide tr. 35.)"
+    "explanation": "Slide mô tả chèn mã vào tiến trình hoặc sử dụng các lời gọi hệ thống. (Nguồn: Slide tr. 35.)",
+    "image": "img/slide-1-35.jpg"
   },
   {
     "id": 87,
@@ -1201,7 +1223,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Ảnh slide 37 cho thấy một đối tượng dùng icon thư mục nhưng cột Type lại là Application (tệp thực thi), tức có thể là file giả mạo icon. (Nguồn: Slide tr. 37.)"
+    "explanation": "Ảnh slide 37 cho thấy một đối tượng dùng icon thư mục nhưng cột Type lại là Application (tệp thực thi), tức có thể là file giả mạo icon. (Nguồn: Slide tr. 37.)",
+    "image": "img/slide-1-37.jpg"
   },
   {
     "id": 89,
@@ -1215,7 +1238,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Shortcut giả có thể trỏ tới cmd.exe hoặc tập lệnh độc hại. (Nguồn: Slide tr. 38; Giáo trình tr. 17.)"
+    "explanation": "Shortcut giả có thể trỏ tới cmd.exe hoặc tập lệnh độc hại. (Nguồn: Slide tr. 38; Giáo trình tr. 17.)",
+    "image": "img/slide-1-38.jpg"
   },
   {
     "id": 90,
@@ -1243,7 +1267,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Ảnh trên slide nêu tình huống tệp giả mạo phần mềm Chrome. (Nguồn: Slide tr. 40.)"
+    "explanation": "Ảnh trên slide nêu tình huống tệp giả mạo phần mềm Chrome. (Nguồn: Slide tr. 40.)",
+    "image": "img/slide-1-40.jpg"
   },
   {
     "id": 92,
@@ -1257,7 +1282,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Slide mô tả fileless không hiện diện dưới dạng file như malware truyền thống. (Nguồn: Slide tr. 41.)"
+    "explanation": "Slide mô tả fileless không hiện diện dưới dạng file như malware truyền thống. (Nguồn: Slide tr. 41.)",
+    "image": "img/slide-1-41.jpg"
   },
   {
     "id": 93,
@@ -1271,7 +1297,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Hình hiển thị Registry Editor với khóa chứa lệnh đáng ngờ. (Nguồn: Slide tr. 41.)"
+    "explanation": "Hình hiển thị Registry Editor với khóa chứa lệnh đáng ngờ. (Nguồn: Slide tr. 41.)",
+    "image": "img/slide-1-41.jpg"
   },
   {
     "id": 94,
@@ -1285,7 +1312,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Slide ghi mã độc có thể ghi đè MBR để ẩn trước hệ điều hành. (Nguồn: Slide tr. 42.)"
+    "explanation": "Slide ghi mã độc có thể ghi đè MBR để ẩn trước hệ điều hành. (Nguồn: Slide tr. 42.)",
+    "image": "img/slide-1-42.jpg"
   },
   {
     "id": 95,
@@ -1299,7 +1327,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Mã độc có thể hẹn giờ hoặc chờ điều kiện kích hoạt. (Nguồn: Slide tr. 43.)"
+    "explanation": "Mã độc có thể hẹn giờ hoặc chờ điều kiện kích hoạt. (Nguồn: Slide tr. 43.)",
+    "image": "img/slide-1-43.jpg"
   },
   {
     "id": 96,
@@ -1327,7 +1356,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Slide 45 nhấn mạnh Injection vào tiến trình/service hệ thống. (Nguồn: Slide tr. 45.)"
+    "explanation": "Slide 45 nhấn mạnh Injection vào tiến trình/service hệ thống. (Nguồn: Slide tr. 45.)",
+    "image": "img/slide-1-45.jpg"
   },
   {
     "id": 98,
@@ -1341,7 +1371,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Hình bảng section và mũi tên _virus minh họa lây vào executable. (Nguồn: Slide tr. 46.)"
+    "explanation": "Hình bảng section và mũi tên _virus minh họa lây vào executable. (Nguồn: Slide tr. 46.)",
+    "image": "img/slide-1-46.jpg"
   },
   {
     "id": 99,
@@ -1537,7 +1568,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "TCPView hiển thị process, giao thức, địa chỉ local/remote và cổng. (Nguồn: Slide tr. 53; Giáo trình tr. 19.)"
+    "explanation": "TCPView hiển thị process, giao thức, địa chỉ local/remote và cổng. (Nguồn: Slide tr. 53; Giáo trình tr. 19.)",
+    "image": "img/slide-1-53.jpg"
   },
   {
     "id": 113,
@@ -1551,7 +1583,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Ảnh chụp cho thấy Windows Logs và các bản ghi Security. (Nguồn: Slide tr. 55; Giáo trình tr. 19.)"
+    "explanation": "Ảnh chụp cho thấy Windows Logs và các bản ghi Security. (Nguồn: Slide tr. 55; Giáo trình tr. 19.)",
+    "image": "img/slide-1-55.jpg"
   },
   {
     "id": 114,
@@ -1565,7 +1598,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Procmon thu thập các sự kiện liên quan tiến trình, file, registry. (Nguồn: Slide tr. 56; Giáo trình tr. 20.)"
+    "explanation": "Procmon thu thập các sự kiện liên quan tiến trình, file, registry. (Nguồn: Slide tr. 56; Giáo trình tr. 20.)",
+    "image": "img/slide-1-56.jpg"
   },
   {
     "id": 115,
@@ -1733,7 +1767,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Hình vẽ đầu vào malware sample → static/dynamic analysis → report. (Nguồn: Slide tr. 65; Giáo trình tr. 21.)"
+    "explanation": "Hình vẽ đầu vào malware sample → static/dynamic analysis → report. (Nguồn: Slide tr. 65; Giáo trình tr. 21.)",
+    "image": "img/slide-1-65.jpg"
   },
   {
     "id": 127,
@@ -1859,7 +1894,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Phân tích động cơ bản sử dụng các công cụ monitor. (Nguồn: Slide tr. 69; Giáo trình tr. 21.)"
+    "explanation": "Phân tích động cơ bản sử dụng các công cụ monitor. (Nguồn: Slide tr. 69; Giáo trình tr. 21.)",
+    "image": "img/slide-1-69.jpg"
   },
   {
     "id": 136,
@@ -1901,7 +1937,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Sơ đồ liệt kê Virtualization software (VMware or VirtualBox). (Nguồn: Slide tr. 71; Giáo trình tr. 23.)"
+    "explanation": "Sơ đồ liệt kê Virtualization software (VMware or VirtualBox). (Nguồn: Slide tr. 71; Giáo trình tr. 23.)",
+    "image": "img/slide-1-71.jpg"
   },
   {
     "id": 139,
@@ -2237,7 +2274,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Sơ đồ: File Attributes → Hash → Existing Analysis → String. (Nguồn: Bảng/sơ đồ slide tr. 10; Giáo trình 2025 tr. 34.)"
+    "explanation": "Sơ đồ: File Attributes → Hash → Existing Analysis → String. (Nguồn: Bảng/sơ đồ slide tr. 10; Giáo trình 2025 tr. 34.)",
+    "image": "img/slide-2-10.jpg"
   },
   {
     "id": 163,
@@ -2251,7 +2289,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Hash được dùng để đối chiếu kết quả đã biết. (Nguồn: Bảng/sơ đồ slide tr. 10; Giáo trình 2025 tr. 34.)"
+    "explanation": "Hash được dùng để đối chiếu kết quả đã biết. (Nguồn: Bảng/sơ đồ slide tr. 10; Giáo trình 2025 tr. 34.)",
+    "image": "img/slide-2-10.jpg"
   },
   {
     "id": 164,
@@ -2265,7 +2304,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Sơ đồ đi từ String Analysis tới kiểm tra obfuscation/packer. (Nguồn: Bảng/sơ đồ slide tr. 10; Giáo trình 2025 tr. 34.)"
+    "explanation": "Sơ đồ đi từ String Analysis tới kiểm tra obfuscation/packer. (Nguồn: Bảng/sơ đồ slide tr. 10; Giáo trình 2025 tr. 34.)",
+    "image": "img/slide-2-10.jpg"
   },
   {
     "id": 165,
@@ -2279,7 +2319,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Nếu đã packed, sơ đồ yêu cầu unpack trước khi phân tích PE. (Nguồn: Bảng/sơ đồ slide tr. 10; Giáo trình 2025 tr. 41.)"
+    "explanation": "Nếu đã packed, sơ đồ yêu cầu unpack trước khi phân tích PE. (Nguồn: Bảng/sơ đồ slide tr. 10; Giáo trình 2025 tr. 41.)",
+    "image": "img/slide-2-10.jpg"
   },
   {
     "id": 166,
@@ -2293,7 +2334,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Sau PE là phân loại họ mã độc. (Nguồn: Bảng/sơ đồ slide tr. 10; Giáo trình 2025 tr. 34.)"
+    "explanation": "Sau PE là phân loại họ mã độc. (Nguồn: Bảng/sơ đồ slide tr. 10; Giáo trình 2025 tr. 34.)",
+    "image": "img/slide-2-10.jpg"
   },
   {
     "id": 167,
@@ -2349,7 +2391,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "4D 5A tương ứng MZ của PE. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)"
+    "explanation": "4D 5A tương ứng MZ của PE. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)",
+    "image": "img/slide-2-13.jpg"
   },
   {
     "id": 171,
@@ -2363,7 +2406,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Chuỗi 7F 45 4C 46 chứa ELF. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)"
+    "explanation": "Chuỗi 7F 45 4C 46 chứa ELF. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)",
+    "image": "img/slide-2-13.jpg"
   },
   {
     "id": 172,
@@ -2377,7 +2421,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Mach-O dùng chữ ký FE ED FA CE trong bảng. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)"
+    "explanation": "Mach-O dùng chữ ký FE ED FA CE trong bảng. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)",
+    "image": "img/slide-2-13.jpg"
   },
   {
     "id": 173,
@@ -2391,7 +2436,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "25 50 44 46 tương ứng %PDF. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 46.)"
+    "explanation": "25 50 44 46 tương ứng %PDF. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 46.)",
+    "image": "img/slide-2-13.jpg"
   },
   {
     "id": 174,
@@ -2405,7 +2451,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "PK là chữ ký đầu của ZIP. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)"
+    "explanation": "PK là chữ ký đầu của ZIP. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)",
+    "image": "img/slide-2-13.jpg"
   },
   {
     "id": 175,
@@ -2419,7 +2466,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "AVI dùng container RIFF. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)"
+    "explanation": "AVI dùng container RIFF. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)",
+    "image": "img/slide-2-13.jpg"
   },
   {
     "id": 176,
@@ -2433,7 +2481,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Bảng phân biệt SWF và FLV. (Nguồn: Slide tr. 13; Giáo trình 2025 tr. 38.)"
+    "explanation": "Bảng phân biệt SWF và FLV. (Nguồn: Slide tr. 13; Giáo trình 2025 tr. 38.)",
+    "image": "img/slide-2-13.jpg"
   },
   {
     "id": 177,
@@ -2447,7 +2496,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "FLV tương ứng 46 4C 56. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)"
+    "explanation": "FLV tương ứng 46 4C 56. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 38.)",
+    "image": "img/slide-2-13.jpg"
   },
   {
     "id": 178,
@@ -2461,7 +2511,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Slide ghi D0 CF cho Microsoft document. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 45.)"
+    "explanation": "Slide ghi D0 CF cho Microsoft document. (Nguồn: Bảng/sơ đồ slide tr. 13; Giáo trình 2025 tr. 45.)",
+    "image": "img/slide-2-13.jpg"
   },
   {
     "id": 179,
@@ -2517,7 +2568,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Ví dụ minh họa import magic và đọc log.exe. (Nguồn: Slide tr. 17; Giáo trình 2025 tr. 38.)"
+    "explanation": "Ví dụ minh họa import magic và đọc log.exe. (Nguồn: Slide tr. 17; Giáo trình 2025 tr. 38.)",
+    "image": "img/slide-2-17.jpg"
   },
   {
     "id": 183,
@@ -2531,7 +2583,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Ví dụ gọi m.file trên đối tượng magic. (Nguồn: Slide tr. 17; Giáo trình 2025 tr. 38.)"
+    "explanation": "Ví dụ gọi m.file trên đối tượng magic. (Nguồn: Slide tr. 17; Giáo trình 2025 tr. 38.)",
+    "image": "img/slide-2-17.jpg"
   },
   {
     "id": 184,
@@ -2615,7 +2668,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Lệnh sha256sum trên Linux. (Nguồn: Slide tr. 21; Giáo trình 2025 tr. 36.)"
+    "explanation": "Lệnh sha256sum trên Linux. (Nguồn: Slide tr. 21; Giáo trình 2025 tr. 36.)",
+    "image": "img/slide-2-21.jpg"
   },
   {
     "id": 190,
@@ -2629,7 +2683,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "HashMyFiles là công cụ Windows được minh họa. (Nguồn: Slide tr. 21; Giáo trình 2025 tr. 36.)"
+    "explanation": "HashMyFiles là công cụ Windows được minh họa. (Nguồn: Slide tr. 21; Giáo trình 2025 tr. 36.)",
+    "image": "img/slide-2-21.jpg"
   },
   {
     "id": 191,
@@ -2643,7 +2698,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Nhánh ĐÚNG dẫn tới lưu mẫu mã độc và thông tin phân tích. (Nguồn: Bảng/sơ đồ slide tr. 18; Giáo trình 2025 tr. 35.)"
+    "explanation": "Nhánh ĐÚNG dẫn tới lưu mẫu mã độc và thông tin phân tích. (Nguồn: Bảng/sơ đồ slide tr. 18; Giáo trình 2025 tr. 35.)",
+    "image": "img/gt-035.jpg"
   },
   {
     "id": 192,
@@ -2657,7 +2713,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Có nhánh tra cứu VirusTotal/VirusBay/Malpedia. (Nguồn: Bảng/sơ đồ slide tr. 18; Giáo trình 2025 tr. 35.)"
+    "explanation": "Có nhánh tra cứu VirusTotal/VirusBay/Malpedia. (Nguồn: Bảng/sơ đồ slide tr. 18; Giáo trình 2025 tr. 35.)",
+    "image": "img/gt-035.jpg"
   },
   {
     "id": 193,
@@ -2685,7 +2742,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "VirusTotal Graph biểu diễn liên kết mẫu–indicator. (Nguồn: Bảng/sơ đồ slide tr. 22; Giáo trình 2025 tr. 36.)"
+    "explanation": "VirusTotal Graph biểu diễn liên kết mẫu–indicator. (Nguồn: Bảng/sơ đồ slide tr. 22; Giáo trình 2025 tr. 36.)",
+    "image": "img/slide-2-22.jpg"
   },
   {
     "id": 195,
@@ -2713,7 +2771,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Trang 23 liệt kê virusscan.jotti.org, metadefender.opswat.com, virscan.org. (Nguồn: Slide tr. 23; Giáo trình 2025 tr. 36.)"
+    "explanation": "Trang 23 liệt kê virusscan.jotti.org, metadefender.opswat.com, virscan.org. (Nguồn: Slide tr. 23; Giáo trình 2025 tr. 36.)",
+    "image": "img/slide-2-23.jpg"
   },
   {
     "id": 197,
@@ -2727,7 +2786,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Đám mây Features liệt kê identifier, signature info. (Nguồn: Bảng/sơ đồ slide tr. 23; Giáo trình 2025 tr. 36.)"
+    "explanation": "Đám mây Features liệt kê identifier, signature info. (Nguồn: Bảng/sơ đồ slide tr. 23; Giáo trình 2025 tr. 36.)",
+    "image": "img/slide-2-23.jpg"
   },
   {
     "id": 198,
@@ -2853,7 +2913,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Slide 26 ghi PEstudio, PPEE, strings utility, bintext. (Nguồn: Slide tr. 26; Giáo trình 2025 tr. 37.)"
+    "explanation": "Slide 26 ghi PEstudio, PPEE, strings utility, bintext. (Nguồn: Slide tr. 26; Giáo trình 2025 tr. 37.)",
+    "image": "img/slide-2-26.jpg"
   },
   {
     "id": 208,
@@ -2881,7 +2942,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Hình 2.3 có bước giải mã chuỗi động, khi cần. (Nguồn: Bảng/sơ đồ slide tr. 25; Giáo trình 2025 tr. 37.)"
+    "explanation": "Hình 2.3 có bước giải mã chuỗi động, khi cần. (Nguồn: Bảng/sơ đồ slide tr. 25; Giáo trình 2025 tr. 37.)",
+    "image": "img/gt-037.jpg"
   },
   {
     "id": 210,
@@ -2895,7 +2957,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Hai nhánh là tạo báo cáo và phân tích động. (Nguồn: Bảng/sơ đồ slide tr. 25; Giáo trình 2025 tr. 37.)"
+    "explanation": "Hai nhánh là tạo báo cáo và phân tích động. (Nguồn: Bảng/sơ đồ slide tr. 25; Giáo trình 2025 tr. 37.)",
+    "image": "img/gt-037.jpg"
   },
   {
     "id": 211,
@@ -3063,7 +3126,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "1 XOR 1 = 0. (Nguồn: Bảng/sơ đồ slide tr. 29; Giáo trình 2025 tr. 49.)"
+    "explanation": "1 XOR 1 = 0. (Nguồn: Bảng/sơ đồ slide tr. 29; Giáo trình 2025 tr. 49.)",
+    "image": "img/slide-2-29.jpg"
   },
   {
     "id": 223,
@@ -3077,7 +3141,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "0 XOR 1 = 1 và 1 XOR 0 = 1. (Nguồn: Bảng/sơ đồ slide tr. 29; Giáo trình 2025 tr. 49.)"
+    "explanation": "0 XOR 1 = 1 và 1 XOR 0 = 1. (Nguồn: Bảng/sơ đồ slide tr. 29; Giáo trình 2025 tr. 49.)",
+    "image": "img/slide-2-29.jpg"
   },
   {
     "id": 224,
@@ -3147,7 +3212,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "ROT13 là phép dịch bảng chữ cái 13 vị trí. (Nguồn: Slide tr. 31; Giáo trình 2025 tr. 49.)"
+    "explanation": "ROT13 là phép dịch bảng chữ cái 13 vị trí. (Nguồn: Slide tr. 31; Giáo trình 2025 tr. 49.)",
+    "image": "img/slide-2-31.jpg"
   },
   {
     "id": 229,
@@ -3161,7 +3227,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "ROT13: HELLO → URYYB. (Nguồn: Slide tr. 31; Giáo trình 2025 tr. 49.)"
+    "explanation": "ROT13: HELLO → URYYB. (Nguồn: Slide tr. 31; Giáo trình 2025 tr. 49.)",
+    "image": "img/slide-2-31.jpg"
   },
   {
     "id": 230,
@@ -3189,7 +3256,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Bảng minh họa fragmentation: chia và nối chuỗi. (Nguồn: Bảng/sơ đồ slide tr. 32; Giáo trình 2025 tr. 49.)"
+    "explanation": "Bảng minh họa fragmentation: chia và nối chuỗi. (Nguồn: Bảng/sơ đồ slide tr. 32; Giáo trình 2025 tr. 49.)",
+    "image": "img/slide-2-32.jpg"
   },
   {
     "id": 232,
@@ -3203,7 +3271,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Hình mô tả Hex encoding chuỗi. (Nguồn: Bảng/sơ đồ slide tr. 32; Giáo trình 2025 tr. 49.)"
+    "explanation": "Hình mô tả Hex encoding chuỗi. (Nguồn: Bảng/sơ đồ slide tr. 32; Giáo trình 2025 tr. 49.)",
+    "image": "img/slide-2-32.jpg"
   },
   {
     "id": 233,
@@ -3231,7 +3300,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "FLOSS hỗ trợ giải/nhận diện chuỗi bị rối. (Nguồn: Slide tr. 33; Giáo trình 2025 tr. 49.)"
+    "explanation": "FLOSS hỗ trợ giải/nhận diện chuỗi bị rối. (Nguồn: Slide tr. 33; Giáo trình 2025 tr. 49.)",
+    "image": "img/slide-2-33.jpg"
   },
   {
     "id": 235,
@@ -3301,7 +3371,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Sơ đồ Packer sử dụng Compression. (Nguồn: Bảng/sơ đồ slide tr. 35; Giáo trình 2025 tr. 41.)"
+    "explanation": "Sơ đồ Packer sử dụng Compression. (Nguồn: Bảng/sơ đồ slide tr. 35; Giáo trình 2025 tr. 41.)",
+    "image": "img/slide-2-35.jpg"
   },
   {
     "id": 240,
@@ -3315,7 +3386,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Sơ đồ Cryptors sử dụng Encryption. (Nguồn: Bảng/sơ đồ slide tr. 36; Giáo trình 2025 tr. 41.)"
+    "explanation": "Sơ đồ Cryptors sử dụng Encryption. (Nguồn: Bảng/sơ đồ slide tr. 36; Giáo trình 2025 tr. 41.)",
+    "image": "img/slide-2-36.jpg"
   },
   {
     "id": 241,
@@ -3329,7 +3401,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Wrapper unpack chương trình khi khởi chạy. (Nguồn: Bảng/sơ đồ slide tr. 37; Giáo trình 2025 tr. 41.)"
+    "explanation": "Wrapper unpack chương trình khi khởi chạy. (Nguồn: Bảng/sơ đồ slide tr. 37; Giáo trình 2025 tr. 41.)",
+    "image": "img/slide-2-37.jpg"
   },
   {
     "id": 242,
@@ -3343,7 +3416,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Packing làm mờ binary và chuỗi gốc. (Nguồn: Bảng/sơ đồ slide tr. 37; Giáo trình 2025 tr. 41.)"
+    "explanation": "Packing làm mờ binary và chuỗi gốc. (Nguồn: Bảng/sơ đồ slide tr. 37; Giáo trình 2025 tr. 41.)",
+    "image": "img/slide-2-37.jpg"
   },
   {
     "id": 243,
@@ -3357,7 +3431,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Lệnh upx -o spybot_packed.exe spybot.exe. (Nguồn: Slide tr. 39; Giáo trình 2025 tr. 41.)"
+    "explanation": "Lệnh upx -o spybot_packed.exe spybot.exe. (Nguồn: Slide tr. 39; Giáo trình 2025 tr. 41.)",
+    "image": "img/slide-2-39.jpg"
   },
   {
     "id": 244,
@@ -3399,7 +3474,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Slide còn liệt kê RDG Packer Detector. (Nguồn: Slide tr. 42; Giáo trình 2025 tr. 41.)"
+    "explanation": "Slide còn liệt kê RDG Packer Detector. (Nguồn: Slide tr. 42; Giáo trình 2025 tr. 41.)",
+    "image": "img/slide-2-42.jpg"
   },
   {
     "id": 247,
@@ -3441,7 +3517,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Rất ít import là dấu hiệu, không đủ kết luận tuyệt đối. (Nguồn: Slide tr. 53; Giáo trình 2025 tr. 41.)"
+    "explanation": "Rất ít import là dấu hiệu, không đủ kết luận tuyệt đối. (Nguồn: Slide tr. 53; Giáo trình 2025 tr. 41.)",
+    "image": "img/slide-2-53.jpg"
   },
   {
     "id": 250,
@@ -3595,7 +3672,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Chúng thường gợi ý chức năng mạng. (Nguồn: Slide tr. 52; Giáo trình 2025 tr. 39.)"
+    "explanation": "Chúng thường gợi ý chức năng mạng. (Nguồn: Slide tr. 52; Giáo trình 2025 tr. 39.)",
+    "image": "img/slide-2-52.jpg"
   },
   {
     "id": 261,
@@ -3805,7 +3883,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Section .text/CODE dành cho code. (Nguồn: Bảng/sơ đồ slide tr. 57; Giáo trình 2025 tr. 39.)"
+    "explanation": "Section .text/CODE dành cho code. (Nguồn: Bảng/sơ đồ slide tr. 57; Giáo trình 2025 tr. 39.)",
+    "image": "img/slide-2-57.jpg"
   },
   {
     "id": 276,
@@ -3889,7 +3968,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Debug Information Section = .debug. (Nguồn: Bảng/sơ đồ slide tr. 57; Giáo trình 2025 tr. 39.)"
+    "explanation": "Debug Information Section = .debug. (Nguồn: Bảng/sơ đồ slide tr. 57; Giáo trình 2025 tr. 39.)",
+    "image": "img/slide-2-57.jpg"
   },
   {
     "id": 282,
@@ -4071,7 +4151,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Imphash là chỉ báo mối liên hệ, không khẳng định cùng file. (Nguồn: Slide tr. 65; Giáo trình 2025 tr. 39.)"
+    "explanation": "Imphash là chỉ báo mối liên hệ, không khẳng định cùng file. (Nguồn: Slide tr. 65; Giáo trình 2025 tr. 39.)",
+    "image": "img/slide-2-65.jpg"
   },
   {
     "id": 295,
@@ -4085,7 +4166,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Slide đối chiếu section hash để tìm mẫu liên quan. (Nguồn: Slide tr. 66; Giáo trình 2025 tr. 39.)"
+    "explanation": "Slide đối chiếu section hash để tìm mẫu liên quan. (Nguồn: Slide tr. 66; Giáo trình 2025 tr. 39.)",
+    "image": "img/slide-2-66.jpg"
   },
   {
     "id": 296,
@@ -4981,7 +5063,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Nhánh user session: winlogon → userinit → explorer. (Nguồn: Windows internal tr. 16.)"
+    "explanation": "Nhánh user session: winlogon → userinit → explorer. (Nguồn: Windows internal tr. 16.)",
+    "image": "img/slide-3_1-16.jpg"
   },
   {
     "id": 360,
@@ -5121,7 +5204,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "PID của System là 4 trong ví dụ trên slide. (Nguồn: Windows internal tr. 14.)"
+    "explanation": "PID của System là 4 trong ví dụ trên slide. (Nguồn: Windows internal tr. 14.)",
+    "image": "img/slide-3_1-14.jpg"
   },
   {
     "id": 370,
@@ -5135,7 +5219,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Slide ghi System Idle Process PID 0, System PID 4. (Nguồn: Windows internal tr. 14.)"
+    "explanation": "Slide ghi System Idle Process PID 0, System PID 4. (Nguồn: Windows internal tr. 14.)",
+    "image": "img/slide-3_1-14.jpg"
   },
   {
     "id": 371,
@@ -5191,7 +5276,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Người dùng tương tác được gán Session 1+ trong mô hình trình bày. (Nguồn: Windows internal tr. 15.)"
+    "explanation": "Người dùng tương tác được gán Session 1+ trong mô hình trình bày. (Nguồn: Windows internal tr. 15.)",
+    "image": "img/slide-3_1-15.jpg"
   },
   {
     "id": 375,
@@ -5205,7 +5291,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "User-mode nhờ syscall tới kernel; kernel điều phối driver/phần cứng. (Nguồn: Windows internal tr. 25.)"
+    "explanation": "User-mode nhờ syscall tới kernel; kernel điều phối driver/phần cứng. (Nguồn: Windows internal tr. 25.)",
+    "image": "img/slide-3_1-25.jpg"
   },
   {
     "id": 376,
@@ -5275,7 +5362,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Sơ đồ đặt services.exe bên dưới wininit.exe. (Nguồn: Windows internal tr. 16.)"
+    "explanation": "Sơ đồ đặt services.exe bên dưới wininit.exe. (Nguồn: Windows internal tr. 16.)",
+    "image": "img/slide-3_1-16.jpg"
   },
   {
     "id": 381,
@@ -5317,7 +5405,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Sơ đồ nối services.exe đến nhiều svchost.exe. (Nguồn: Windows internal tr. 16, 20.)"
+    "explanation": "Sơ đồ nối services.exe đến nhiều svchost.exe. (Nguồn: Windows internal tr. 16, 20.)",
+    "image": "img/slide-3_1-16.jpg"
   },
   {
     "id": 384,
@@ -5709,7 +5798,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Sơ đồ gán DNS và Gateway của Windows về Linux VM. (Nguồn: Phân tích động tr. 6 (sơ đồ).)"
+    "explanation": "Sơ đồ gán DNS và Gateway của Windows về Linux VM. (Nguồn: Phân tích động tr. 6 (sơ đồ).)",
+    "image": "img/slide-3_2-06.jpg"
   },
   {
     "id": 412,
@@ -5975,7 +6065,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Sơ đồ nhấn mạnh DLLMain xảy ra lúc nạp, trước tìm hàm xuất. (Nguồn: Phân tích động tr. 19 (sơ đồ).)"
+    "explanation": "Sơ đồ nhấn mạnh DLLMain xảy ra lúc nạp, trước tìm hàm xuất. (Nguồn: Phân tích động tr. 19 (sơ đồ).)",
+    "image": "img/slide-3_2-19.jpg"
   },
   {
     "id": 431,
@@ -6535,7 +6626,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "INETSim cho mẫu phản hồi DNS/HTTP trong mạng thí nghiệm. (Nguồn: Phân tích động tr. 33 (sơ đồ).)"
+    "explanation": "INETSim cho mẫu phản hồi DNS/HTTP trong mạng thí nghiệm. (Nguồn: Phân tích động tr. 33 (sơ đồ).)",
+    "image": "img/slide-3_2-33.jpg"
   },
   {
     "id": 471,
@@ -6717,7 +6809,8 @@
     ],
     "answer": 2,
     "type": "MCQ",
-    "explanation": "Sơ đồ nhánh sandbox theo bốn nhóm hành vi runtime. (Nguồn: Giáo trình 2025 tr. 72-73 (sơ đồ).)"
+    "explanation": "Sơ đồ nhánh sandbox theo bốn nhóm hành vi runtime. (Nguồn: Giáo trình 2025 tr. 72-73 (sơ đồ).)",
+    "image": "img/gt-072.jpg"
   },
   {
     "id": 484,
@@ -6871,7 +6964,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Sơ đồ lặp lại từ phân tích về baseline chuẩn. (Nguồn: Behavior Addition tr. 5 (sơ đồ).)"
+    "explanation": "Sơ đồ lặp lại từ phân tích về baseline chuẩn. (Nguồn: Behavior Addition tr. 5 (sơ đồ).)",
+    "image": "img/slide-3_3-05.jpg"
   },
   {
     "id": 495,
@@ -6969,7 +7063,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Sau run, slide yêu cầu dừng Noriben/INETSim/Wireshark rồi chụp Regshot lần 2. (Nguồn: Phân tích động tr. 35.)"
+    "explanation": "Sau run, slide yêu cầu dừng Noriben/INETSim/Wireshark rồi chụp Regshot lần 2. (Nguồn: Phân tích động tr. 35.)",
+    "image": "img/slide-3_2-35.jpg"
   },
   {
     "id": 502,
@@ -7011,7 +7106,8 @@
     ],
     "answer": 1,
     "type": "MCQ",
-    "explanation": "Bật công cụ capture trước khi chạy mẫu để thu sự kiện từ đầu. (Nguồn: Phân tích động tr. 35 (sơ đồ).)"
+    "explanation": "Bật công cụ capture trước khi chạy mẫu để thu sự kiện từ đầu. (Nguồn: Phân tích động tr. 35 (sơ đồ).)",
+    "image": "img/slide-3_2-35.jpg"
   },
   {
     "id": 505,
@@ -7053,7 +7149,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Sơ đồ anti-debugger có nhánh debugger escaping riêng. (Nguồn: Giáo trình 2025 tr. 87 (sơ đồ).)"
+    "explanation": "Sơ đồ anti-debugger có nhánh debugger escaping riêng. (Nguồn: Giáo trình 2025 tr. 87 (sơ đồ).)",
+    "image": "img/gt-087.jpg"
   },
   {
     "id": 508,
@@ -7627,7 +7724,8 @@
     ],
     "answer": 0,
     "type": "MCQ",
-    "explanation": "Bảng 3.3 khuyến nghị thông báo cơ quan có thẩm quyền. (Nguồn: Giáo trình 2025 tr. 100.)"
+    "explanation": "Bảng 3.3 khuyến nghị thông báo cơ quan có thẩm quyền. (Nguồn: Giáo trình 2025 tr. 100.)",
+    "image": "img/gt-100.jpg"
   },
   {
     "id": 549,
@@ -15621,7 +15719,8 @@
     ],
     "answer": 3,
     "type": "MCQ",
-    "explanation": "Ở giai đoạn Phục hồi, phân tích mã độc đảm bảo không còn backdoor hoặc cronjob gây tái nhiễm. (Nguồn: Giáo trình 2025 tr. 113.)"
+    "explanation": "Ở giai đoạn Phục hồi, phân tích mã độc đảm bảo không còn backdoor hoặc cronjob gây tái nhiễm. (Nguồn: Giáo trình 2025 tr. 113.)",
+    "image": "img/gt-113.jpg"
   },
   {
     "id": 1120,

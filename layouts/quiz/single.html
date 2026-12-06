@@ -246,6 +246,12 @@
             .replace(/\u0000(\d+)\u0000/g, (_, i) => `<code class="md-code">${codes[i]}</code>`);
     }
 
+    function imageHtml(q) {
+        if (!q.image) return '';
+        const src = String(q.image).replace(/"/g, '&quot;');
+        return `<a href="${src}" target="_blank" rel="noopener" title="Bấm để xem ảnh gốc" style="display: block; margin: 0 0 18px; text-align: center;"><img src="${src}" alt="Hình minh họa cho câu hỏi" loading="lazy" style="max-width: 100%; max-height: 520px; border: 1px solid var(--card-border); border-radius: 8px; background: #fff;"></a>`;
+    }
+
     function explanationHtml(q) {
         if (!q.explanation) return '';
         return `<div style="margin-top: 12px; padding: 12px 15px; border-left: 4px solid var(--primary); background: var(--bg-color); border-radius: 6px; line-height: 1.6; font-size: 0.95rem; color: var(--text-color);">💡 <b>Giải thích:</b> ${md(q.explanation)}</div>`;
@@ -298,6 +304,7 @@
                         </button>
                     </div>
                 </div>
+                ${imageHtml(q)}
                 <div style="display: block; margin-top: 15px;">
             `;
             
@@ -560,6 +567,7 @@
             html += `
             <div id="q-card-${qIndex}" class="q-card" style="background: var(--card-bg); border: 1px solid var(--card-border); padding: 25px; border-radius: 12px; margin-bottom: 20px; scroll-margin-top: 100px;">
                 <h3 style="margin: 0; font-size: 1.1rem; line-height: 1.5; color: var(--text-color);">Câu ${qIndex + 1}: ${md(q.question)} ${msqBadge}</h3>
+                ${imageHtml(q)}
                 <div style="display: block; margin-top:15px;">`;
             
             let savedAnswer = record.userAnswers[qIndex];
