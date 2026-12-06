@@ -15062,5 +15062,1335 @@
     "answer": 1,
     "type": "MCQ",
     "explanation": "Đáp án đúng: F7. (Nguồn: không tìm thấy phím tắt trong tài liệu (Giáo trình bản 189 tr. 85 chỉ mô tả single-stepping, stepping-over/into). Theo kiến thức chung OllyDbg: F7 = Step into (single-step), F8 = Step over.)"
+  },
+  {
+    "id": 1080,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, phát hiện dựa trên dấu hiệu (signature-based) hoạt động chủ yếu theo cơ chế nào?",
+    "options": [
+      "So khớp mẫu giữa đối tượng cần kiểm tra và dữ liệu mẫu mã độc đã biết",
+      "Tương quan log từ nhiều nguồn để dựng đồ thị hành vi tổng thể",
+      "Theo dõi hành vi thực tế của chương trình trong môi trường giám sát",
+      "Huấn luyện mô hình học máy từ chuỗi API calls của tiến trình"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Phát hiện dựa trên dấu hiệu là phương pháp truyền thống, so khớp mẫu với dữ liệu mẫu mã độc đã biết trong cơ sở dữ liệu. (Nguồn: Giáo trình 2025 tr. 103.)"
+  },
+  {
+    "id": 1081,
+    "chapter": "Chương 4",
+    "question": "Dạng nào sau đây KHÔNG được giáo trình nêu là một loại dấu hiệu (signature)?",
+    "options": [
+      "Mẫu biểu thức chính quy (regex)",
+      "Địa chỉ MAC của máy nạn nhân",
+      "Chuỗi byte đặc trưng",
+      "Giá trị băm (hash)"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Signature có thể là chuỗi byte đặc trưng, hash, regex hoặc đặc điểm cấu trúc file; địa chỉ MAC của máy nạn nhân không được nêu. (Nguồn: Giáo trình 2025 tr. 103.)"
+  },
+  {
+    "id": 1082,
+    "chapter": "Chương 4",
+    "question": "Trong ví dụ phối hợp hai phương pháp, nếu file mới tải xuống không trùng khớp signature thì antivirus engine xử lý tiếp thế nào?",
+    "options": [
+      "Gửi file đến đội IR để xác định giai đoạn điều tra sự cố",
+      "Đánh dấu file an toàn và lưu hash vào cơ sở dữ liệu signature",
+      "Tính fuzzy hash SSDEEP để so sánh mức độ tương đồng với các mẫu đã biết",
+      "Đưa file vào sandbox để quan sát hành vi nhằm phát hiện zero-day malware"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Khi quét signature không trùng khớp, file được đưa vào sandbox để quan sát hành vi nhằm phát hiện mẫu chưa từng thấy. (Nguồn: Giáo trình 2025 tr. 103.)"
+  },
+  {
+    "id": 1083,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, nhược điểm lớn của việc dùng giá trị băm (MD5, SHA-1, SHA-256) làm dấu hiệu là gì?",
+    "options": [
+      "Không thể dùng một giá trị băm để nhận diện duy nhất một tệp cụ thể",
+      "Chỉ áp dụng được cho các tệp thực thi đã bị pack hoặc mã hóa",
+      "Chỉ khớp tệp trùng hoàn toàn, đổi vài byte là ra hash khác",
+      "Chỉ tính được giá trị băm sau khi tệp đã được thực thi trong sandbox"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Hash chỉ khớp với tệp hoàn toàn trùng; thay đổi vài byte cũng tạo hash khác hoàn toàn. (Nguồn: Giáo trình 2025 tr. 104.)"
+  },
+  {
+    "id": 1084,
+    "chapter": "Chương 4",
+    "question": "Các phương pháp fuzzy hash như SSDEEP hoặc TLSH thường được dùng để làm gì?",
+    "options": [
+      "Kết hợp chuỗi và điều kiện logic thành quy tắc phát hiện",
+      "Đo mức độ mã hóa bất thường của từng section",
+      "Đánh giá mức độ tương đồng giữa các mẫu",
+      "Nhận diện duy nhất một tệp hoàn toàn trùng khớp"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Fuzzy hash như SSDEEP, TLSH dùng để đánh giá mức độ tương đồng giữa các mẫu, khắc phục hạn chế của hash thông thường. (Nguồn: Giáo trình 2025 tr. 104.)"
+  },
+  {
+    "id": 1085,
+    "chapter": "Chương 4",
+    "question": "Công cụ YARA hỗ trợ phát hiện mã độc theo cách nào?",
+    "options": [
+      "Mô phỏng toàn bộ hệ thống để chạy thử mẫu nghi ngờ",
+      "Kết hợp các chuỗi và điều kiện logic để xây dựng quy tắc phát hiện",
+      "Quan sát trực tiếp hành vi file và registry theo thời gian thực",
+      "Thu thập log nâng cao về tiến trình, file và network"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "YARA cho phép xây dựng quy tắc phát hiện bằng cách kết hợp các chuỗi và điều kiện logic. (Nguồn: Giáo trình 2025 tr. 104.)"
+  },
+  {
+    "id": 1086,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, entropy cao bất thường trong một section của file PE gợi ý điều gì?",
+    "options": [
+      "Phần mã có thể đã bị mã hóa hoặc pack",
+      "Section chỉ chứa dữ liệu văn bản thuần dễ đọc",
+      "Tệp đang thực hiện kết nối mạng ra máy chủ bên ngoài",
+      "Tệp đã được so khớp với hash trong cơ sở dữ liệu"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Entropy cao bất thường trong section gợi ý phần mã đã bị mã hóa hoặc pack. (Nguồn: Giáo trình 2025 tr. 104.)"
+  },
+  {
+    "id": 1087,
+    "chapter": "Chương 4",
+    "question": "Với rule WannaCry_Ransomware trong ví dụ, YARA thông báo khả năng nhiễm khi nào?",
+    "options": [
+      "Tệp có tên section lạ như .vmp0 hoặc .aspack",
+      "Tệp chứa đồng thời cả ba chuỗi đã khai báo",
+      "Tệp có hash trùng với mẫu WannaCry đã lưu",
+      "Tệp chứa ít nhất một trong các chuỗi đã khai báo như tasksche.exe"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Quy tắc báo khả năng nhiễm WannaCry nếu file chứa một trong các chuỗi đã khai báo (condition any of). (Nguồn: Giáo trình 2025 tr. 105.)"
+  },
+  {
+    "id": 1088,
+    "chapter": "Chương 4",
+    "question": "Nhược điểm nào sau đây của phát hiện dựa trên dấu hiệu được giáo trình nêu?",
+    "options": [
+      "Tỉ lệ false positive cao hơn nếu cấu hình chưa tối ưu",
+      "Dễ bị vô hiệu hóa bởi packing/obfuscation",
+      "Khó cập nhật và triển khai trên diện rộng",
+      "Tốn tài nguyên, cần môi trường chạy thật hoặc giả lập"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Bảng 4.1 nêu nhược điểm của signature gồm không phát hiện được zero-day và dễ bị vô hiệu hóa bởi packing/obfuscation. (Nguồn: Giáo trình 2025 tr. 105.)"
+  },
+  {
+    "id": 1089,
+    "chapter": "Chương 4",
+    "question": "Vì sao phát hiện dựa trên hành vi vẫn hiệu quả khi mã độc đã mã hóa hoặc nén lại?",
+    "options": [
+      "Hash của tệp đã nén vẫn trùng với hash của mẫu gốc",
+      "Phương pháp tự động giải nén mọi packer trước khi so khớp byte",
+      "Mục tiêu và hành động của mã độc vẫn tương tự dù đổi hình dạng",
+      "Cơ sở dữ liệu signature được cập nhật liên tục theo mẫu mới"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Dù mã độc đổi hình dạng, mã hóa hay nén, mục tiêu và hành động (đánh cắp dữ liệu, mã hóa file, kết nối ra ngoài...) vẫn tương tự. (Nguồn: Giáo trình 2025 tr. 105.)"
+  },
+  {
+    "id": 1090,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, API SetWindowsHookEx thường bị lạm dụng cho mục đích nào?",
+    "options": [
+      "Tải và thực thi file độc hại",
+      "Tạo luồng từ xa trong tiến trình hợp pháp",
+      "Ghi dữ liệu vào bộ nhớ tiến trình khác",
+      "Ghi lại thao tác bàn phím (keylogging)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SetWindowsHookEx được giáo trình nêu là API dùng để keylogging. (Nguồn: Giáo trình 2025 tr. 106.)"
+  },
+  {
+    "id": 1091,
+    "chapter": "Chương 4",
+    "question": "Cuckoo Sandbox được giáo trình mô tả như thế nào?",
+    "options": [
+      "Giải pháp mã nguồn mở hỗ trợ phân tích tự động và sinh báo cáo dạng HTML",
+      "Dịch vụ trực tuyến cho phép tải mẫu và theo dõi process tree theo thời gian thực",
+      "Công cụ thu thập log nâng cao về tiến trình, file và network",
+      "Nền tảng kết hợp Windows Event Log để tự động sinh cảnh báo"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Cuckoo Sandbox là giải pháp mã nguồn mở hỗ trợ phân tích tự động và sinh báo cáo HTML. (Nguồn: Giáo trình 2025 tr. 106.)"
+  },
+  {
+    "id": 1092,
+    "chapter": "Chương 4",
+    "question": "Trong ví dụ phân tích unknown.exe bằng Cuckoo Sandbox, hành vi nào được ghi nhận?",
+    "options": [
+      "Gửi gói tin DNS đến địa chỉ IP trong mạng nội bộ",
+      "Tạo registry key để vô hiệu hóa antivirus",
+      "Tự sao chép vào thư mục C:\\Windows\\Temp",
+      "Gửi gói tin HTTP POST đến domain abc-update.com"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Ví dụ ghi nhận unknown.exe tự sao chép vào system32, tạo registry key khởi động và gửi HTTP POST đến abc-update.com nên có thể kết luận là mã độc. (Nguồn: Giáo trình 2025 tr. 106–107.)"
+  },
+  {
+    "id": 1093,
+    "chapter": "Chương 4",
+    "question": "Đặc trưng hành vi nào được dùng để huấn luyện các mô hình như Random Forest, SVM hay Neural Network?",
+    "options": [
+      "Danh sách domain IOC lấy từ VirusTotal hoặc MISP",
+      "Giá trị băm MD5, SHA-1 hoặc SHA-256 của tệp",
+      "Chuỗi API calls, thời gian thực thi hoặc tần suất hoạt động",
+      "Tên section và entropy trong PE header"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Đặc trưng hành vi như chuỗi API calls, thời gian thực thi, tần suất hoạt động được dùng để huấn luyện mô hình học máy. (Nguồn: Giáo trình 2025 tr. 107.)"
+  },
+  {
+    "id": 1094,
+    "chapter": "Chương 4",
+    "question": "Kỹ thuật phân tích tương quan kết hợp file, process, network và memory đặc biệt hiệu quả để nhận diện điều gì?",
+    "options": [
+      "Chiến dịch APT gồm nhiều hành vi đơn lẻ trông bình thường",
+      "Tệp bị pack bằng packer có tên section đặc trưng quen thuộc",
+      "Mẫu mã độc đã biết có giá trị băm trùng khớp trong cơ sở dữ liệu",
+      "Tệp thực thi chỉ chứa duy nhất một hành vi độc hại đơn lẻ"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Phân tích tương quan dựng đồ thị hành vi tổng thể, đặc biệt hiệu quả với chiến dịch APT. (Nguồn: Giáo trình 2025 tr. 107.)"
+  },
+  {
+    "id": 1095,
+    "chapter": "Chương 4",
+    "question": "Nhược điểm nào sau đây của phát hiện dựa trên hành vi được giáo trình nêu?",
+    "options": [
+      "Dễ bị vô hiệu hóa bởi packing/obfuscation",
+      "Dễ bị né tránh nếu mã độc phát hiện đang bị sandbox giám sát",
+      "Cần duy trì cơ sở dữ liệu mẫu liên tục",
+      "Không phát hiện được mã độc mới, chưa có mẫu"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Bảng 4.2 nêu nhược điểm của phát hiện hành vi gồm tốn tài nguyên, dễ bị né tránh khi mã độc nhận ra sandbox và false positive cao hơn nếu cấu hình chưa tối ưu. (Nguồn: Giáo trình 2025 tr. 107.)"
+  },
+  {
+    "id": 1096,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, hàm Windows API nào thường được dùng để keylogging?",
+    "options": [
+      "SetWindowsHookEx",
+      "WriteProcessMemory",
+      "CreateRemoteThread",
+      "URLDownloadToFile"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SetWindowsHookEx được dùng để keylogging; các hàm còn lại phục vụ tiêm code hoặc tải và thực thi file. (Nguồn: Giáo trình 2025 tr. 106.)"
+  },
+  {
+    "id": 1097,
+    "chapter": "Chương 4",
+    "question": "Ở tầng đầu tiên của phòng thủ đa tầng, antivirus engine truyền thống đóng vai trò gì?",
+    "options": [
+      "Cô lập máy và đẩy cảnh báo lên SOC khi phát hiện tấn công",
+      "Chặn ngay gói tin mang payload độc hại trong lưu lượng mạng",
+      "Sàng lọc nhanh bằng signature, kết hợp heuristic cho mẫu chưa từng thấy",
+      "Tương quan log từ nhiều nguồn để phát hiện chuỗi hành vi phức tạp"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Antivirus engine sàng lọc nhanh nhờ signature và kết hợp heuristic để nhận diện các mẫu chưa từng thấy. (Nguồn: Giáo trình 2025 tr. 108.)"
+  },
+  {
+    "id": 1098,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, IPS dùng rule-based detection (Snort, Suricata) xử lý gói tin mang payload độc hại hoặc liên lạc C2 ra sao?",
+    "options": [
+      "Cô lập thiết bị gửi gói tin rồi báo cho SOC",
+      "Chỉ ghi vào log để tương quan sau đó trong SIEM",
+      "Chuyển lên cloud-sandbox để quan sát trước khi quyết định",
+      "Chặn ngay lập tức các gói tin này"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Trong trường hợp của IPS, gói tin mang payload độc hại hoặc dấu hiệu liên lạc C2 có thể bị chặn ngay lập tức. (Nguồn: Giáo trình 2025 tr. 108.)"
+  },
+  {
+    "id": 1099,
+    "chapter": "Chương 4",
+    "question": "Khi EDR nhận diện dấu hiệu tấn công ở tầng endpoint, giáo trình nêu khả năng tự động nào?",
+    "options": [
+      "Gửi tệp đáng ngờ lên cloud-sandbox của Kaspersky hoặc Bitdefender",
+      "Cô lập máy, chặn tiến trình độc hại và đẩy cảnh báo lên SOC",
+      "Chặn gói tin độc hại trong lưu lượng mạng bằng rule Snort hoặc Suricata",
+      "Tương quan log nhiều nguồn để cập nhật quy tắc tương quan"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "EDR có khả năng tự động cô lập máy, chặn tiến trình độc hại và đẩy cảnh báo lên SOC. (Nguồn: Giáo trình 2025 tr. 108.)"
+  },
+  {
+    "id": 1100,
+    "chapter": "Chương 4",
+    "question": "Vai trò của SIEM trong phòng thủ đa tầng theo giáo trình là gì?",
+    "options": [
+      "Giám sát file, process, registry của từng thiết bị rồi cô lập máy",
+      "Sàng lọc nhanh tệp mới tải xuống bằng signature và heuristic",
+      "Chặn gói tin mang payload độc hại bằng Snort hoặc Suricata",
+      "Tương quan log từ nhiều nguồn để phát hiện chuỗi hành vi phức tạp"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SIEM tập trung sự kiện và tương quan log từ nhiều nguồn để phát hiện chuỗi hành vi mà từng thành phần riêng lẻ không thấy. (Nguồn: Giáo trình 2025 tr. 108.)"
+  },
+  {
+    "id": 1101,
+    "chapter": "Chương 4",
+    "question": "Wazuh, Splunk thường xuyên cập nhật dữ liệu nào từ nguồn Threat Intelligence như VirusTotal, MISP hay AbuseIPDB?",
+    "options": [
+      "YARA rules, hash IOC và domain IOC",
+      "Báo cáo HTML và process tree do sandbox sinh ra",
+      "Chuỗi API calls và thời gian thực thi của các mẫu",
+      "Tên section và entropy trong PE header của mẫu"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Các nền tảng này cập nhật YARA rules, hash IOC và domain IOC từ Threat Intelligence; log trùng khớp sẽ kích hoạt cảnh báo ngay lập tức. (Nguồn: Giáo trình 2025 tr. 108.)"
+  },
+  {
+    "id": 1102,
+    "chapter": "Chương 4",
+    "question": "Theo mục 4.1.4, trong ứng phó sự cố, giai đoạn nào dùng dữ liệu hành vi và IOC để truy vết cách thức lây lan và phạm vi ảnh hưởng?",
+    "options": [
+      "Chuẩn bị (Preparation)",
+      "Điều tra (Investigation)",
+      "Khắc phục (Eradication)",
+      "Xác định sự cố (Identification)"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Ở giai đoạn điều tra, dữ liệu hành vi và IOC hỗ trợ truy vết cách lây lan, phạm vi ảnh hưởng, các tệp bị thay đổi hoặc kết nối ra ngoài. (Nguồn: Giáo trình 2025 tr. 108.)"
+  },
+  {
+    "id": 1103,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, EDR giám sát những đối tượng nào trên thiết bị đầu cuối?",
+    "options": [
+      "Chỉ file và process, không bao gồm registry và network",
+      "Chỉ network và registry, không bao gồm file và process",
+      "File, process, registry và network",
+      "Chỉ file và registry, không bao gồm process và network"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "EDR giám sát file, process, registry, network trên thiết bị rồi đối chiếu IOC hoặc mô hình hành vi. (Nguồn: Giáo trình 2025 tr. 108.)"
+  },
+  {
+    "id": 1104,
+    "chapter": "Chương 4",
+    "question": "IDS/IPS phát hiện mã độc trong lưu lượng mạng dựa trên nguyên lý nào?",
+    "options": [
+      "Giám sát registry và tiến trình trên từng thiết bị đầu cuối",
+      "Phân tích bộ nhớ RAM của endpoint bằng Volatility hoặc Rekall",
+      "Thực thi mẫu trong sandbox rồi sinh báo cáo dạng HTML",
+      "So khớp lưu lượng mạng với các rule, ví dụ Snort, Suricata"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "IDS/IPS phát hiện dấu hiệu mã độc trong lưu lượng mạng bằng rule-based detection như Snort, Suricata. (Nguồn: Giáo trình 2025 tr. 108.)"
+  },
+  {
+    "id": 1105,
+    "chapter": "Chương 4",
+    "question": "SIEM phát hiện các chuỗi hành vi tấn công phức tạp bằng cách nào?",
+    "options": [
+      "Tương quan log từ nhiều nguồn khác nhau",
+      "Chạy thử mẫu nghi ngờ trong môi trường cách ly",
+      "Chặn ngay các gói tin mang payload độc hại",
+      "Ghi lại toàn bộ lưu lượng mạng dưới dạng pcap"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SIEM tập trung log từ nhiều nguồn và tương quan để thấy chuỗi hành vi mà từng thành phần riêng lẻ không nhìn thấy. (Nguồn: Giáo trình 2025 tr. 108.)"
+  },
+  {
+    "id": 1106,
+    "chapter": "Chương 4",
+    "question": "Theo phần nhận xét, kỹ thuật phân tích mã độc giữ vai trò gì giữa phát hiện dựa trên dấu hiệu và dựa trên hành vi?",
+    "options": [
+      "Lớp giám sát chỉ hoạt động sau khi sự cố bảo mật đã xảy ra",
+      "Cầu nối tạo đặc trưng tĩnh và trích xuất mô hình hành vi",
+      "Nguồn log trung tâm cung cấp dữ liệu cho hệ thống SIEM",
+      "Bộ lọc thay thế hoàn toàn cho phương pháp dựa trên dấu hiệu"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Phân tích mã độc là cầu nối: tạo đặc trưng tĩnh phục vụ dấu hiệu và trích xuất mô hình hành vi phục vụ phát hiện động. (Nguồn: Giáo trình 2025 tr. 109.)"
+  },
+  {
+    "id": 1107,
+    "chapter": "Chương 4",
+    "question": "Theo phần nhận xét, phát hiện dựa trên hành vi là lớp bổ sung thiết yếu vì cho phép nhận diện điều gì?",
+    "options": [
+      "Mẫu mã độc đã biết với tốc độ nhanh hơn nhờ hash",
+      "Mọi tệp có entropy cao trong section chứa mã",
+      "Mẫu mã độc mới hoặc biến thể chưa từng được ghi nhận",
+      "Tệp trùng khớp chính xác với cơ sở dữ liệu signature"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Khi chỉ dựa vào dấu hiệu là không đủ, phát hiện hành vi bổ sung khả năng nhận diện mẫu mới hoặc biến thể chưa từng được ghi nhận. (Nguồn: Giáo trình 2025 tr. 109.)"
+  },
+  {
+    "id": 1108,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, mục tiêu cốt lõi của ứng phó sự cố (IR) là gì?",
+    "options": [
+      "Thay mới toàn bộ hệ thống, mở rộng giám sát và tăng cảnh báo",
+      "Phát hiện mọi mã độc, lưu mẫu và công bố báo cáo công khai",
+      "Giảm thiểu thiệt hại, khôi phục nhanh và ngăn tái diễn",
+      "Truy tố kẻ tấn công, thu hồi tổn thất và công bố sự cố"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "IR hướng tới giảm thiểu thiệt hại, khôi phục hoạt động nhanh và ngăn nguy cơ tái diễn. (Nguồn: Giáo trình 2025 tr. 109.)"
+  },
+  {
+    "id": 1109,
+    "chapter": "Chương 4",
+    "question": "Sự cố an ninh (Security Incident) được hiểu là sự kiện đe dọa đến những thuộc tính nào của hệ thống?",
+    "options": [
+      "Tính sẵn sàng, tính truy vết hoặc tính riêng tư",
+      "Tính bí mật, tính toàn vẹn hoặc tính sẵn sàng",
+      "Tính toàn vẹn, tính khả dụng hoặc tính tuân thủ",
+      "Tính bí mật, tính xác thực hoặc tính không chối bỏ"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Sự cố là sự kiện đe dọa tính bí mật, tính toàn vẹn hoặc tính sẵn sàng (CIA) của hệ thống. (Nguồn: Giáo trình 2025 tr. 109.)"
+  },
+  {
+    "id": 1110,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, giai đoạn nào của quy trình NIST SP 800-61r2 là quan trọng nhất, quyết định hiệu quả toàn bộ ứng phó?",
+    "options": [
+      "Chuẩn bị (Preparation)",
+      "Cô lập (Containment)",
+      "Rút kinh nghiệm (Lessons Learned)",
+      "Xác định sự cố (Identification)"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Giáo trình coi Chuẩn bị là giai đoạn quan trọng nhất của quy trình ứng phó. (Nguồn: Giáo trình 2025 tr. 110.)"
+  },
+  {
+    "id": 1111,
+    "chapter": "Chương 4",
+    "question": "Thứ tự đúng của 6 bước ứng phó sự cố theo NIST SP 800-61r2 trong giáo trình là gì?",
+    "options": [
+      "Chuẩn bị → Xác định → Loại bỏ → Cô lập → Phục hồi → Rút kinh nghiệm",
+      "Xác định → Chuẩn bị → Cô lập → Loại bỏ → Phục hồi → Rút kinh nghiệm",
+      "Chuẩn bị → Xác định → Cô lập → Phục hồi → Loại bỏ → Rút kinh nghiệm",
+      "Chuẩn bị → Xác định → Cô lập → Loại bỏ → Phục hồi → Rút kinh nghiệm"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Loại bỏ chỉ thực hiện sau khi cô lập thành công và Phục hồi diễn ra sau khi loại bỏ mối đe dọa. (Nguồn: Giáo trình 2025 tr. 110–112.)"
+  },
+  {
+    "id": 1112,
+    "chapter": "Chương 4",
+    "question": "Nguồn thông tin nào sau đây KHÔNG được nêu cho giai đoạn Xác định sự cố (Identification)?",
+    "options": [
+      "Cảnh báo từ hệ thống SIEM như Wazuh, Splunk",
+      "Phát hiện bất thường trên EDR hoặc firewall",
+      "Báo cáo từ người dùng, SOC hoặc threat intelligence feed",
+      "Bản sao lưu sạch dùng để khôi phục dữ liệu"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Bản sao lưu sạch thuộc giai đoạn Phục hồi, không phải nguồn phát hiện sự cố. (Nguồn: Giáo trình 2025 tr. 110.)"
+  },
+  {
+    "id": 1113,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, cô lập ở mức trung hạn gồm hoạt động nào?",
+    "options": [
+      "Cập nhật chính sách, thay đổi cấu trúc mạng, áp dụng patch",
+      "Quét toàn bộ hệ thống để xóa file độc hại",
+      "Chuyển hướng lưu lượng, tạo VLAN riêng để giám sát",
+      "Ngắt kết nối mạng hoặc vô hiệu hóa user tạm thời"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Cô lập trung hạn là chuyển hướng lưu lượng và tạo VLAN riêng để giám sát. (Nguồn: Giáo trình 2025 tr. 111.)"
+  },
+  {
+    "id": 1114,
+    "chapter": "Chương 4",
+    "question": "Nếu mã độc chỉ hoạt động khi có kết nối internet, giáo trình cho rằng biện pháp cô lập nào là đủ?",
+    "options": [
+      "Chỉ cần chặn outbound traffic",
+      "Vô hiệu hóa mọi tài khoản quản trị",
+      "Tắt toàn bộ máy chủ trong tổ chức",
+      "Cô lập toàn bộ subnet chứa máy bị nhiễm"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Kết quả phân tích mã độc cho thấy chỉ cần chặn outbound traffic, còn cô lập subnet dành cho mã độc tự lây qua SMB hoặc RDP. (Nguồn: Giáo trình 2025 tr. 111.)"
+  },
+  {
+    "id": 1115,
+    "chapter": "Chương 4",
+    "question": "Hoạt động nào sau đây thuộc giai đoạn Loại bỏ (Eradication)?",
+    "options": [
+      "Chia sẻ IOC với cộng đồng Threat Intelligence",
+      "Gỡ bỏ tài khoản giả mạo, xóa cronjob / scheduled task",
+      "Theo dõi hoạt động 24–48h sau khi đưa hệ thống lại mạng",
+      "Cô lập máy bị nhiễm khỏi mạng nội bộ"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Gỡ tài khoản giả mạo và xóa cronjob / scheduled task là hoạt động của bước Loại bỏ. (Nguồn: Giáo trình 2025 tr. 112.)"
+  },
+  {
+    "id": 1116,
+    "chapter": "Chương 4",
+    "question": "Persistence mechanism mà phân tích mã độc giúp phát hiện ở giai đoạn Loại bỏ là gì?",
+    "options": [
+      "Cơ chế liên lạc với máy chủ C2 qua kênh mã hóa",
+      "Cơ chế mã hóa tệp của nạn nhân bằng khóa riêng",
+      "Cơ chế tự ẩn, tự chạy lại khi khởi động",
+      "Cơ chế tự lây lan sang máy khác qua SMB hoặc RDP"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Persistence là cơ chế tự ẩn và tự chạy lại khi khởi động, cần được phát hiện để khắc phục tận gốc. (Nguồn: Giáo trình 2025 tr. 112.)"
+  },
+  {
+    "id": 1117,
+    "chapter": "Chương 4",
+    "question": "Sau khi đưa hệ thống trở lại mạng, giáo trình khuyến nghị theo dõi hoạt động ít nhất bao lâu để đảm bảo không tái nhiễm?",
+    "options": [
+      "6–12 giờ",
+      "24–48 giờ",
+      "1–2 tuần",
+      "3–5 ngày"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Bước Phục hồi yêu cầu theo dõi hoạt động ít nhất 24–48h sau khi đưa hệ thống trở lại mạng. (Nguồn: Giáo trình 2025 tr. 112.)"
+  },
+  {
+    "id": 1118,
+    "chapter": "Chương 4",
+    "question": "Hoạt động nào sau đây thuộc bước Rút kinh nghiệm (Lessons Learned)?",
+    "options": [
+      "Phân tích nguyên nhân gốc rễ (Root Cause Analysis)",
+      "Quét toàn bộ hệ thống để loại bỏ file độc hại",
+      "Tạm ngừng dịch vụ đang bị khai thác lỗ hổng bảo mật",
+      "Khôi phục dữ liệu từ bản sao lưu sạch của hệ thống"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Root Cause Analysis là một hoạt động tổng kết của bước Rút kinh nghiệm. (Nguồn: Giáo trình 2025 tr. 112.)"
+  },
+  {
+    "id": 1119,
+    "chapter": "Chương 4",
+    "question": "Theo Bảng 4.3, vai trò của phân tích mã độc ở giai đoạn Phục hồi là gì?",
+    "options": [
+      "Xác nhận mẫu nghi ngờ là mã độc và xác định TTPs",
+      "Sinh IOC, cập nhật signature và playbook cho tương lai",
+      "Xác định phạm vi cô lập dựa trên network C2, process injection",
+      "Đảm bảo không còn backdoor hoặc cronjob tái nhiễm"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Ở giai đoạn Phục hồi, phân tích mã độc đảm bảo không còn backdoor hoặc cronjob gây tái nhiễm. (Nguồn: Giáo trình 2025 tr. 113.)"
+  },
+  {
+    "id": 1120,
+    "chapter": "Chương 4",
+    "question": "Theo quy trình 6 bước NIST SP 800-61r2 trong giáo trình, bước nào diễn ra ngay sau Cô lập (Containment)?",
+    "options": [
+      "Rút kinh nghiệm (Lessons Learned)",
+      "Loại bỏ (Eradication)",
+      "Phục hồi (Recovery)",
+      "Xác định sự cố (Identification)"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Sau khi cô lập thành công, bước tiếp theo là Loại bỏ (Eradication) để xóa hoàn toàn mã độc và dấu vết của kẻ tấn công. (Nguồn: Giáo trình 2025 tr. 111.)"
+  },
+  {
+    "id": 1121,
+    "chapter": "Chương 4",
+    "question": "Dạng IoC nào được dùng để nhận diện chính xác tệp mã độc?",
+    "options": [
+      "Domain, IP hoặc URL của máy chủ C2",
+      "Mutex, registry key hoặc file path",
+      "File hash (MD5, SHA-256)",
+      "Quy tắc YARA mô tả chuỗi đặc biệt"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "File hash như MD5, SHA-256 nhận diện chính xác tệp mã độc. (Nguồn: Giáo trình 2025 tr. 114.)"
+  },
+  {
+    "id": 1122,
+    "chapter": "Chương 4",
+    "question": "Dữ liệu điều tra sự cố phải được thu thập khoa học, có kiểm soát và bảo toàn tính toàn vẹn, tức đảm bảo yếu tố nào?",
+    "options": [
+      "Indicator of Compromise (IoC)",
+      "Root Cause Analysis",
+      "Playbook",
+      "Chain of custody"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Bằng chứng số phải được bảo toàn tính toàn vẹn theo chain of custody. (Nguồn: Giáo trình 2025 tr. 113.)"
+  },
+  {
+    "id": 1123,
+    "chapter": "Chương 4",
+    "question": "Loại bằng chứng nào đặc biệt hữu ích để phát hiện mã độc chỉ tồn tại trong RAM (fileless malware)?",
+    "options": [
+      "Memory dump",
+      "Log hệ thống",
+      "Network capture (pcap)",
+      "Image ổ đĩa"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Memory dump cho phép phân tích tiến trình đang chạy và phát hiện fileless malware, thường xử lý bằng Volatility hoặc Rekall. (Nguồn: Giáo trình 2025 tr. 113.)"
+  },
+  {
+    "id": 1124,
+    "chapter": "Chương 4",
+    "question": "Network capture (pcap) được phân tích bằng cặp công cụ nào theo giáo trình?",
+    "options": [
+      "FTK Imager và Autopsy",
+      "Sysmon và Wazuh",
+      "Volatility Framework và Rekall",
+      "Wireshark và Zeek"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Pcap lưu toàn bộ lưu lượng mạng và được phân tích bằng Wireshark hoặc Zeek. (Nguồn: Giáo trình 2025 tr. 113.)"
+  },
+  {
+    "id": 1125,
+    "chapter": "Chương 4",
+    "question": "Vector tấn công ban đầu (Initial Access) trong điều tra sự cố là gì?",
+    "options": [
+      "Thời điểm mã độc bắt đầu mã hóa dữ liệu của nạn nhân",
+      "Máy chủ C2 đầu tiên mà mã độc kết nối đến trên mạng",
+      "Điểm xuất phát kẻ tấn công dùng để xâm nhập hệ thống",
+      "Tiến trình đầu tiên bị mã độc chèn mã độc vào bộ nhớ"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Initial Access là điểm xuất phát mà kẻ tấn công dùng để xâm nhập hệ thống. (Nguồn: Giáo trình 2025 tr. 113.)"
+  },
+  {
+    "id": 1126,
+    "chapter": "Chương 4",
+    "question": "Sau khi tổng hợp, IoC được chia sẻ với nền tảng Threat Intelligence nào theo giáo trình?",
+    "options": [
+      "Wireshark hoặc Zeek",
+      "MISP hoặc OpenCTI",
+      "Autopsy hoặc EnCase",
+      "Cortex XSOAR hoặc Splunk Phantom"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "IoC được chia sẻ với SOC hoặc các nền tảng Threat Intelligence như MISP, OpenCTI. (Nguồn: Giáo trình 2025 tr. 114.)"
+  },
+  {
+    "id": 1127,
+    "chapter": "Chương 4",
+    "question": "Việc ánh xạ hành vi quan sát được vào khung MITRE ATT&CK giúp người phân tích điều gì?",
+    "options": [
+      "Xác định chính xác giai đoạn tấn công đang diễn ra",
+      "Xác định danh tính cá nhân thật của tác giả mã độc",
+      "Tự động cô lập các máy bị nhiễm khỏi mạng nội bộ",
+      "Tự động giải mã toàn bộ dữ liệu bị ransomware mã hóa"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Mapping vào ATT&CK giúp xác định giai đoạn tấn công như Initial Access, Execution, Persistence hay Privilege Escalation. (Nguồn: Giáo trình 2025 tr. 114.)"
+  },
+  {
+    "id": 1128,
+    "chapter": "Chương 4",
+    "question": "Hành vi regsvr32 /s /u /i:file.sct scrobj.dll được ánh xạ vào kỹ thuật ATT&CK nào theo giáo trình?",
+    "options": [
+      "T1218.010 – Signed Binary Proxy Execution",
+      "T1566.001 – Spearphishing Attachment",
+      "T1547.001 – Registry Run Keys / Startup Folder",
+      "T1059.001 – PowerShell"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Hành vi lợi dụng regsvr32 để thực thi mã độc ứng với kỹ thuật T1218.010. (Nguồn: Giáo trình 2025 tr. 114.)"
+  },
+  {
+    "id": 1129,
+    "chapter": "Chương 4",
+    "question": "Vì sao cần thu thập memory dump khi điều tra sự cố?",
+    "options": [
+      "Để lưu bản sao toàn bộ tệp trên ổ đĩa cho phân tích ngoại tuyến",
+      "Để xác định thời điểm và địa chỉ IP truy cập từ log hệ thống",
+      "Để ghi lại toàn bộ lưu lượng mạng và phát hiện hoạt động C2",
+      "Để phát hiện mã độc chỉ tồn tại trong RAM (fileless malware)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Memory dump cho phép phân tích tiến trình đang chạy và đặc biệt hữu ích với mã độc chỉ tồn tại trong RAM. (Nguồn: Giáo trình 2025 tr. 113.)"
+  },
+  {
+    "id": 1130,
+    "chapter": "Chương 4",
+    "question": "Playbook trong ứng phó sự cố của tổ chức là gì?",
+    "options": [
+      "Báo cáo tổng kết sau mỗi sự cố đã được xử lý xong",
+      "Tài liệu hướng dẫn các bước xử lý từng loại sự cố",
+      "Bản sao lưu dữ liệu quan trọng của toàn tổ chức",
+      "Phần mềm tự động quét và xóa mã độc trên endpoint"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Playbook là tài liệu hướng dẫn các bước xử lý cho từng loại sự cố, giúp đội IR phản ứng nhanh và nhất quán. (Nguồn: Giáo trình 2025 tr. 114.)"
+  },
+  {
+    "id": 1131,
+    "chapter": "Chương 4",
+    "question": "SOAR, gồm các nền tảng như Cortex XSOAR hay Splunk Phantom, là viết tắt của cụm nào?",
+    "options": [
+      "Security Operation, Analysis and Reporting",
+      "System Orchestration, Automation and Recovery",
+      "Security Orchestration, Automation and Response",
+      "Security Orchestration, Alerting and Response"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SOAR có thể tự động hóa một phần hoặc toàn bộ các bước trong Playbook. (Nguồn: Giáo trình 2025 tr. 115.)"
+  },
+  {
+    "id": 1132,
+    "chapter": "Chương 4",
+    "question": "Vòng phản hồi khép kín (feedback loop) của SOC theo giáo trình diễn ra theo thứ tự nào?",
+    "options": [
+      "Phát hiện → Phân tích → Cập nhật → Phát hiện nâng cao",
+      "Phát hiện → Cập nhật → Phân tích → Phát hiện nâng cao",
+      "Phát hiện → Phân tích → Phát hiện nâng cao → Cập nhật",
+      "Phân tích → Phát hiện → Cập nhật → Phát hiện nâng cao"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Kết quả phân tích được phản hồi lại SIEM để cập nhật rule và nâng cao khả năng phát hiện. (Nguồn: Giáo trình 2025 tr. 115.)"
+  },
+  {
+    "id": 1133,
+    "chapter": "Chương 4",
+    "question": "Threat Hunting khác điều tra sự cố ở điểm nào theo giáo trình?",
+    "options": [
+      "Chỉ phân tích tệp trong sandbox mà không dùng log",
+      "Chỉ bắt đầu sau khi SIEM hoặc EDR sinh cảnh báo",
+      "Chỉ tập trung phục hồi dữ liệu từ bản sao lưu sạch",
+      "Chủ động tìm dấu hiệu xâm nhập khi chưa có cảnh báo"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Threat Hunting là chủ động, còn điều tra sự cố mang tính phản ứng sau khi có cảnh báo. (Nguồn: Giáo trình 2025 tr. 115.)"
+  },
+  {
+    "id": 1134,
+    "chapter": "Chương 4",
+    "question": "Theo phần kết mục 4.2, kỹ thuật ứng phó sự cố là giai đoạn chuyển hóa tri thức nào thành hành động thực tiễn?",
+    "options": [
+      "Tri thức thu được từ điều tra số và truy tìm chứng cứ",
+      "Tri thức thu được từ nguồn Threat Intelligence bên ngoài",
+      "Tri thức thu được từ phân tích mã độc",
+      "Tri thức thu được từ các bản sao lưu hệ thống"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Ứng phó sự cố biến tri thức từ phân tích mã độc thành hành động bảo vệ hệ thống. (Nguồn: Giáo trình 2025 tr. 117.)"
+  },
+  {
+    "id": 1135,
+    "chapter": "Chương 4",
+    "question": "Case 1 (mô phỏng sự cố ransomware) yêu cầu trích xuất những IoC nào?",
+    "options": [
+      "IP, port, chữ ký số",
+      "Hash, domain, process tree",
+      "Domain, URL, quy tắc YARA",
+      "Hash, registry key, mutex"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Nhiệm vụ Case 1 gồm xác định thời điểm lây nhiễm, trích xuất IoC (hash, domain, process tree) và quyết định cô lập, phục hồi. (Nguồn: Giáo trình 2025 tr. 116.)"
+  },
+  {
+    "id": 1136,
+    "chapter": "Chương 4",
+    "question": "Trong ví dụ Incident Timeline của giáo trình, tiến trình 1234.exe tạo kết nối C2 qua cổng nào?",
+    "options": [
+      "TCP port 443",
+      "TCP port 80",
+      "UDP port 53",
+      "TCP port 445"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Dòng 08:15 của bảng timeline ghi 1234.exe tạo kết nối C2 qua TCP port 443. (Nguồn: Giáo trình 2025 tr. 116.)"
+  },
+  {
+    "id": 1137,
+    "chapter": "Chương 4",
+    "question": "Theo Case 4, nhóm biện pháp kỹ thuật trong báo cáo đề xuất gồm những gì?",
+    "options": [
+      "Cập nhật chính sách, huấn luyện người dùng",
+      "Ghi lại thời gian phản ứng, phân tích nguyên nhân gốc rễ",
+      "Vá lỗ hổng, cô lập subnet",
+      "Cập nhật chữ ký, thêm quy tắc YARA"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Biện pháp kỹ thuật gồm vá lỗ hổng và cô lập subnet; chính sách và huấn luyện là biện pháp tổ chức. (Nguồn: Giáo trình 2025 tr. 116.)"
+  },
+  {
+    "id": 1138,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, chứng cứ số (Digital Evidence) là gì?",
+    "options": [
+      "Bản sao ổ đĩa được tạo bằng công cụ chuyên dụng để lưu giữ lâu dài trong kho chứng cứ",
+      "Báo cáo tổng hợp kết quả do điều tra viên lập sau khi sự cố đã kết thúc",
+      "Mẫu mã độc đã được xác định họ nhờ chữ ký từ cơ sở dữ liệu IOC dùng chung",
+      "Mọi dữ liệu điện tử có thể chứng minh hành vi, sự kiện hoặc trạng thái của vụ việc"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Chứng cứ số là mọi dữ liệu điện tử có thể chứng minh hành vi, sự kiện hoặc trạng thái liên quan đến vụ việc đang điều tra. (Nguồn: Giáo trình 2025 tr. 117.)"
+  },
+  {
+    "id": 1139,
+    "chapter": "Chương 4",
+    "question": "Tệp .exe lạ trong AppData/Roaming cùng khóa registry khởi động tự động ở máy nhiễm AgentTesla chứng minh điều gì?",
+    "options": [
+      "Mã độc đã né tránh phần mềm bảo mật bằng kỹ thuật evasion",
+      "Mã độc đã tự thiết lập cơ chế tồn tại lâu dài (persistence)",
+      "Mã độc đã chèn mã vào tiến trình khác bằng code injection",
+      "Mã độc đã leo thang đặc quyền lên mức quản trị hệ thống"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Tệp lạ và khóa khởi động tự động là chứng cứ số cho thấy mã độc thiết lập persistence. (Nguồn: Giáo trình 2025 tr. 117.)"
+  },
+  {
+    "id": 1140,
+    "chapter": "Chương 4",
+    "question": "Khác với dữ liệu thông thường, chứng cứ số phải đảm bảo những tính chất nào?",
+    "options": [
+      "Mã hóa, đầy đủ, ngắn gọn và có thể tái tạo mẫu",
+      "Toàn vẹn, xác thực, tin cậy và có giá trị pháp lý",
+      "Bảo mật, toàn vẹn, sẵn sàng và không thể chối bỏ",
+      "Nhanh chóng, tự động, ẩn danh và có thể nén được"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Giáo trình nêu bốn tính chất: toàn vẹn, xác thực, tin cậy và có giá trị pháp lý. (Nguồn: Giáo trình 2025 tr. 117.)"
+  },
+  {
+    "id": 1141,
+    "chapter": "Chương 4",
+    "question": "Điều tra số (Digital Forensics) là việc áp dụng phương pháp khoa học và công cụ kỹ thuật để làm gì với chứng cứ số?",
+    "options": [
+      "Dịch ngược, gỡ lỗi, giám sát và cảnh báo",
+      "Cô lập, xóa bỏ, khôi phục và kiểm thử",
+      "Bảo quản, trích xuất, phân tích và trình bày",
+      "Thu thập, mã hóa, lưu trữ và phân phối"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Điều tra số gồm bảo quản, trích xuất, phân tích và trình bày chứng cứ số. (Nguồn: Giáo trình 2025 tr. 117.)"
+  },
+  {
+    "id": 1142,
+    "chapter": "Chương 4",
+    "question": "Mục tiêu nào KHÔNG thuộc các mục tiêu của truy tìm chứng cứ số?",
+    "options": [
+      "Vá lỗ hổng trên các máy chủ bị ảnh hưởng",
+      "Tái dựng chuỗi sự kiện để hiểu cách kẻ tấn công xâm nhập",
+      "Xác định nguyên nhân và cơ chế nhiễm mã độc",
+      "Phục hồi dữ liệu bị xóa hoặc mã hóa"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Giáo trình nêu bốn mục tiêu: xác định nguyên nhân, phục hồi dữ liệu, tái dựng chuỗi sự kiện và thu thập chứng cứ pháp lý. (Nguồn: Giáo trình 2025 tr. 118.)"
+  },
+  {
+    "id": 1143,
+    "chapter": "Chương 4",
+    "question": "Nguyên tắc then chốt khi truy tìm chứng cứ số là gì?",
+    "options": [
+      "Chạy mẫu trong sandbox, ghi lại hành vi, cập nhật chữ ký phát hiện",
+      "Thu thập tối đa dữ liệu, phân tích trực tiếp trên máy gốc, báo cáo nhanh",
+      "Cô lập máy nhiễm, xóa mã độc gốc, đưa hệ thống về trạng thái sạch",
+      "Không thay đổi dữ liệu gốc, bảo toàn hiện trạng, đảm bảo khả năng kiểm chứng"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Nguyên tắc then chốt là không thay đổi dữ liệu gốc, bảo toàn hiện trạng và đảm bảo khả năng kiểm chứng. (Nguồn: Giáo trình 2025 tr. 118.)"
+  },
+  {
+    "id": 1144,
+    "chapter": "Chương 4",
+    "question": "Các chuyên gia dùng hàm băm (MD5, SHA1) khi truy tìm chứng cứ số nhằm mục đích gì?",
+    "options": [
+      "Nén dữ liệu thu thập để tiết kiệm dung lượng lưu trữ",
+      "Xác định họ mã độc thông qua so khớp chữ ký hành vi",
+      "Mã hóa bản sao ổ đĩa trước khi chuyển cho cơ quan pháp luật",
+      "Xác nhận dữ liệu phân tích trùng khớp hoàn toàn với bản gốc"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Hàm băm xác nhận dữ liệu phân tích trùng khớp hoàn toàn với bản gốc. (Nguồn: Giáo trình 2025 tr. 118.)"
+  },
+  {
+    "id": 1145,
+    "chapter": "Chương 4",
+    "question": "Trong vụ ransomware, vì sao nhóm phân tích dùng bản sao ổ đĩa (forensic image) của máy bị nhiễm?",
+    "options": [
+      "Thay thế việc tính hàm băm khi cần xác nhận tính toàn vẹn của dữ liệu",
+      "Tự động xóa tệp mã độc gốc khỏi máy chủ trong quá trình phân tích",
+      "Phân tích an toàn mà không làm ảnh hưởng đến chứng cứ gốc",
+      "Giải mã nhanh dữ liệu bị mã hóa mà không cần khóa của kẻ tấn công"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Bản sao giúp phân tích an toàn mà không ảnh hưởng đến chứng cứ gốc. (Nguồn: Giáo trình 2025 tr. 118.)"
+  },
+  {
+    "id": 1146,
+    "chapter": "Chương 4",
+    "question": "Thứ tự đúng của 4 giai đoạn trong quy trình điều tra số là gì?",
+    "options": [
+      "Chuẩn bị, Tiếp nhận dữ liệu, Phân tích, Lập báo cáo",
+      "Tiếp nhận dữ liệu, Chuẩn bị, Phân tích, Lập báo cáo",
+      "Chuẩn bị, Phân tích, Tiếp nhận dữ liệu, Lập báo cáo",
+      "Chuẩn bị, Tiếp nhận dữ liệu, Lập báo cáo, Phân tích"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Quy trình gồm Preparation, Acquisition, Analysis, Reporting theo thứ tự đó. (Nguồn: Giáo trình 2025 tr. 118.)"
+  },
+  {
+    "id": 1147,
+    "chapter": "Chương 4",
+    "question": "Hoạt động nào thuộc giai đoạn Chuẩn bị (Preparation) của quy trình điều tra số?",
+    "options": [
+      "Thiết lập timeline và so sánh với IOC của mẫu mã độc đã biết",
+      "Xác định phạm vi và thu thập thông tin ban đầu về hệ thống",
+      "Tạo bản sao ổ đĩa, bộ nhớ hoặc nhật ký mạng của hệ thống",
+      "Tổng hợp kết quả và đưa ra hash, chuỗi IOC làm bằng chứng"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Preparation xác định phạm vi, mô tả hệ thống và thu thập thông tin ban đầu (OS, ứng dụng, người dùng). (Nguồn: Giáo trình 2025 tr. 118.)"
+  },
+  {
+    "id": 1148,
+    "chapter": "Chương 4",
+    "question": "Công cụ nào được giáo trình nêu cho giai đoạn Tiếp nhận dữ liệu (Acquisition) của điều tra số?",
+    "options": [
+      "FTK Imager",
+      "Volatility",
+      "Wireshark",
+      "MISP"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Giai đoạn Acquisition dùng FTK Imager, dd, DumpIt hoặc Redline để thu thập chứng cứ an toàn. (Nguồn: Giáo trình 2025 tr. 118.)"
+  },
+  {
+    "id": 1149,
+    "chapter": "Chương 4",
+    "question": "Hoạt động nào KHÔNG thuộc giai đoạn Phân tích (Analysis) trong quy trình điều tra số?",
+    "options": [
+      "Tìm file thực thi lạ, tiến trình ẩn, registry key nghi ngờ",
+      "So sánh với IOC của mẫu mã độc đã biết",
+      "Thiết lập dòng thời gian (timeline) hoạt động của hệ thống",
+      "Chụp màn hình và tổng hợp hash, IOC làm bằng chứng báo cáo"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Chụp màn hình, hash, chuỗi IOC là bằng chứng của giai đoạn Lập báo cáo, không phải Phân tích. (Nguồn: Giáo trình 2025 tr. 118.)"
+  },
+  {
+    "id": 1150,
+    "chapter": "Chương 4",
+    "question": "Trong ví dụ APT, svchost.exe chạy từ C:\\Users\\Public\\ sau khi đối chiếu kết quả sandbox được xác định là gì?",
+    "options": [
+      "Hành vi beaconing định kỳ của botnet Emotet",
+      "Process Injection từ mã độc Cobalt Strike Beacon",
+      "Persistence qua registry do mã độc AgentTesla tạo ra",
+      "Code injection do shellcode của Metasploit Meterpreter"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Volatility phát hiện svchost.exe bất thường và kết hợp sandbox xác định là Process Injection của Cobalt Strike Beacon. (Nguồn: Giáo trình 2025 tr. 118.)"
+  },
+  {
+    "id": 1151,
+    "chapter": "Chương 4",
+    "question": "Memory Forensics đặc biệt quan trọng khi điều tra dòng mã độc nào?",
+    "options": [
+      "Mã độc lây qua USB, ghi trực tiếp vào ổ đĩa",
+      "Mã độc đóng gói bằng packer, ẩn cấu trúc file PE",
+      "Mã độc fileless, có dấu vết chủ yếu trong bộ nhớ",
+      "Mã độc polymorphic, liên tục thay đổi chữ ký"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Với fileless, dấu vết chủ yếu chỉ tồn tại trong bộ nhớ và mất đi khi hệ thống khởi động lại. (Nguồn: Giáo trình 2025 tr. 119.)"
+  },
+  {
+    "id": 1152,
+    "chapter": "Chương 4",
+    "question": "Trong memory forensics, Volatility và Rekall được dùng để làm gì?",
+    "options": [
+      "Phân tích RAM đã thu thập để liệt kê tiến trình, module DLL được nạp và socket mạng",
+      "Ghi lại lưu lượng mạng để tái dựng phiên giao tiếp với máy chủ C2",
+      "Tạo bản sao ổ đĩa bằng thiết bị phần cứng để đảm bảo tính toàn vẹn",
+      "Thu thập nguyên vẹn bộ nhớ RAM từ máy bị nhiễm bằng công cụ chuyên dụng"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Sau khi thu thập, bộ nhớ được phân tích bằng Volatility hoặc Rekall để liệt kê tiến trình, module DLL, socket mạng. (Nguồn: Giáo trình 2025 tr. 119.)"
+  },
+  {
+    "id": 1153,
+    "chapter": "Chương 4",
+    "question": "Tribble Card được dùng khi thu thập bộ nhớ trong môi trường yêu cầu chặt chẽ về pháp lý nhằm mục đích gì?",
+    "options": [
+      "Phát hiện shellcode và rootkit đang ẩn trong bộ nhớ",
+      "Trích xuất khóa mã hóa và mật khẩu mà mã độc sử dụng",
+      "Liệt kê các module DLL được nạp trong RAM của máy nhiễm",
+      "Đảm bảo dữ liệu không bị thay đổi trong quá trình thu thập"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Tribble Card là thiết bị phần cứng giúp dữ liệu RAM không bị thay đổi khi thu thập. (Nguồn: Giáo trình 2025 tr. 119.)"
+  },
+  {
+    "id": 1154,
+    "chapter": "Chương 4",
+    "question": "Trong ví dụ APT dùng Volatility, tiến trình notepad.exe có điểm bất thường nào?",
+    "options": [
+      "Chạy từ thư mục C:\\Users\\Public\\ thay vì thư mục hệ thống",
+      "Giữ kết nối TCP đến IP nước ngoài dù không có ứng dụng hiển thị",
+      "Tạo khóa registry để tự khởi động cùng hệ thống",
+      "Gửi các gói HTTP POST định kỳ chứa dữ liệu mã hóa Base64"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "notepad.exe giữ kết nối TCP đến IP nước ngoài dù không có ứng dụng nào hiển thị, và từ RAM trích được shellcode Meterpreter. (Nguồn: Giáo trình 2025 tr. 119.)"
+  },
+  {
+    "id": 1155,
+    "chapter": "Chương 4",
+    "question": "Điều tra mạng (Network Forensics) là quá trình nào?",
+    "options": [
+      "Dịch ngược mã nhị phân để khôi phục thuật toán mà mẫu mã độc sử dụng",
+      "Trích xuất và nghiên cứu nội dung RAM để phát hiện tiến trình mã độc và khóa mã hóa",
+      "Thu thập, phân tích và tái tạo luồng lưu lượng để phát hiện giao tiếp của mã độc hoặc kênh C2",
+      "Tạo bản sao ổ đĩa và tính hàm băm để xác nhận tính toàn vẹn của dữ liệu gốc"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Network Forensics thu thập, phân tích và tái tạo luồng lưu lượng nhằm phát hiện giao tiếp của mã độc hoặc kênh C2. (Nguồn: Giáo trình 2025 tr. 120.)"
+  },
+  {
+    "id": 1156,
+    "chapter": "Chương 4",
+    "question": "Công cụ nào được nêu ở bước thu thập dữ liệu của điều tra mạng?",
+    "options": [
+      "FTK Imager",
+      "Zeek (Bro IDS)",
+      "Rekall",
+      "Memoryze"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Bước thu thập dữ liệu mạng dùng Wireshark, Tcpdump, Zeek (Bro IDS) hoặc Snort để ghi nhận lưu lượng. (Nguồn: Giáo trình 2025 tr. 120.)"
+  },
+  {
+    "id": 1157,
+    "chapter": "Chương 4",
+    "question": "Mẫu giao tiếp nào được giáo trình nêu là đặc trưng của mã độc khi phân tích lưu lượng mạng?",
+    "options": [
+      "DNS tunneling",
+      "Process hollowing",
+      "Fuzzy hashing",
+      "Tạo bản sao ổ đĩa (forensic image)"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Các mẫu đặc trưng gồm HTTP beaconing, DNS tunneling, HTTPS POST đều đặn. (Nguồn: Giáo trình 2025 tr. 120.)"
+  },
+  {
+    "id": 1158,
+    "chapter": "Chương 4",
+    "question": "Ở bước phân tích lưu lượng mạng, IOC hoặc chữ ký được đối chiếu với cơ sở dữ liệu nào?",
+    "options": [
+      "Redline hoặc Memoryze",
+      "Wireshark hoặc Tcpdump",
+      "Zeek hoặc Snort",
+      "MISP hoặc VirusTotal"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Giáo trình nêu so sánh với IOC hoặc chữ ký từ các cơ sở dữ liệu như MISP hoặc VirusTotal. (Nguồn: Giáo trình 2025 tr. 120.)"
+  },
+  {
+    "id": 1159,
+    "chapter": "Chương 4",
+    "question": "Bước tái dựng phiên trong điều tra mạng giúp khôi phục những gì?",
+    "options": [
+      "Tiến trình ẩn và registry key do mã độc tạo ra",
+      "Khóa mã hóa và mật khẩu còn lưu trong bộ nhớ RAM",
+      "Tệp bị exfiltration hoặc lệnh điều khiển gửi từ máy chủ C2",
+      "Dòng thời gian hoạt động của toàn bộ hệ thống bị nhiễm"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Tái dựng phiên khôi phục các tệp bị exfiltration hoặc lệnh điều khiển được gửi từ máy chủ C2. (Nguồn: Giáo trình 2025 tr. 120.)"
+  },
+  {
+    "id": 1160,
+    "chapter": "Chương 4",
+    "question": "Trong ví dụ Emotet, các gói HTTP POST định kỳ đến máy chủ 185.x.x.x giúp xác nhận hành vi nào?",
+    "options": [
+      "Persistence qua registry, đặc trưng của AgentTesla",
+      "Process hollowing, đặc trưng của Cobalt Strike",
+      "DNS tunneling, đặc trưng của mã độc fileless",
+      "Beaconing, đặc trưng của Emotet botnet"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Gói HTTP POST định kỳ chứa dữ liệu Base64 xác nhận hành vi beaconing của Emotet botnet. (Nguồn: Giáo trình 2025 tr. 120.)"
+  },
+  {
+    "id": 1161,
+    "chapter": "Chương 4",
+    "question": "Dữ liệu đầu vào điển hình của điều tra số, khác với phân tích mã độc, là gì?",
+    "options": [
+      "Mẫu mã độc, file thực thi",
+      "Chuỗi tấn công, tác nhân, phạm vi ảnh hưởng",
+      "Ổ đĩa, bộ nhớ, log mạng",
+      "Hành vi, IOC, cơ chế lây nhiễm"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Điều tra số lấy ổ đĩa, bộ nhớ, log mạng làm đầu vào, còn phân tích mã độc lấy mẫu mã độc, file thực thi. (Nguồn: Giáo trình 2025 tr. 120.)"
+  },
+  {
+    "id": 1162,
+    "chapter": "Chương 4",
+    "question": "Theo ví dụ về mối liên hệ, sau khi sandbox xác định IP 203.0.113.45 mà mẫu dùng để giao tiếp, nhóm điều tra số làm gì?",
+    "options": [
+      "Quét log mạng toàn hệ thống để tìm máy khác từng kết nối IP này",
+      "Chuyển tiến trình svchost.exe khả nghi cho nhóm phân tích mã độc",
+      "Dịch ngược mẫu để nhận diện họ mã độc đang hoạt động",
+      "Tạo forensic image của mọi máy để tính lại hàm băm"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Quét log mạng giúp phát hiện lây nhiễm thứ cấp trên các máy khác từng kết nối IP này. (Nguồn: Giáo trình 2025 tr. 121.)"
+  },
+  {
+    "id": 1163,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, mục tiêu của việc nghiên cứu phát triển mã độc trong môi trường học thuật và chuyên môn là gì?",
+    "options": [
+      "Xây dựng mã độc mới để phát tán trong môi trường thử nghiệm",
+      "Hiểu sâu cơ chế của các mối đe dọa để tăng cường phòng vệ",
+      "Tạo ra công cụ tấn công để mô phỏng đối thủ ngoài thực tế",
+      "Thay thế phân tích mã độc bằng các công cụ tự động hoàn toàn"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Mục tiêu không phải tạo công cụ tấn công mà là hiểu cơ chế mối đe dọa để tăng cường phòng vệ, phát hiện và ứng phó sự cố. (Nguồn: Giáo trình 2025 tr. 121.)"
+  },
+  {
+    "id": 1164,
+    "chapter": "Chương 4",
+    "question": "Vì sao C/C++ thường được sử dụng trong lĩnh vực phát triển mã độc theo giáo trình?",
+    "options": [
+      "Có khả năng dựng nhanh giao diện cho các công cụ phân tích",
+      "Có khả năng thao tác ở mức thấp với hệ điều hành và bộ nhớ",
+      "Có khả năng chạy trên mọi nền tảng mà không cần biên dịch",
+      "Có khả năng tự động quản lý bộ nhớ và giải phóng tài nguyên"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "C/C++ được dùng vì cho phép thao tác ở mức thấp với hệ điều hành và bộ nhớ. (Nguồn: Giáo trình 2025 tr. 121.)"
+  },
+  {
+    "id": 1165,
+    "chapter": "Chương 4",
+    "question": "Theo mục 4.4.1, code injection chèn mã vào tiến trình khác bằng nhóm API nào?",
+    "options": [
+      "VirtualAllocEx, WriteProcessMemory, CreateRemoteThread",
+      "WriteProcessMemory, URLDownloadToFile, GetProcAddress",
+      "VirtualAllocEx, SetWindowsHookEx, WinExec",
+      "SetWindowsHookEx, URLDownloadToFile, WinExec"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Giáo trình nêu code injection dùng VirtualAllocEx, WriteProcessMemory hoặc CreateRemoteThread để chèn mã vào tiến trình khác. (Nguồn: Giáo trình 2025 tr. 121.)"
+  },
+  {
+    "id": 1166,
+    "chapter": "Chương 4",
+    "question": "Theo mục 4.4.1, payload là gì?",
+    "options": [
+      "Kỹ thuật chèn mã vào tiến trình khác thông qua API",
+      "Cơ chế duy trì sự tồn tại sau khi hệ thống khởi động lại",
+      "Kênh giao tiếp giữa mã độc và máy chủ điều khiển (C2)",
+      "Mã thực thi mang chức năng độc hại"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Giáo trình định nghĩa payload là mã thực thi mang chức năng độc hại, một trong các kỹ thuật cốt lõi của mã độc. (Nguồn: Giáo trình 2025 tr. 121.)"
+  },
+  {
+    "id": 1167,
+    "chapter": "Chương 4",
+    "question": "Cặp kỹ thuật và mục đích nào được mô tả đúng trong mục 4.4.1?",
+    "options": [
+      "Code injection – mở rộng quyền truy cập",
+      "Evasion – duy trì sự tồn tại sau khi khởi động lại",
+      "Privilege escalation – mở rộng quyền truy cập",
+      "Persistence – né tránh phần mềm bảo mật"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Persistence duy trì sự tồn tại sau khởi động lại, privilege escalation mở rộng quyền truy cập, evasion né tránh phần mềm bảo mật. (Nguồn: Giáo trình 2025 tr. 121.)"
+  },
+  {
+    "id": 1168,
+    "chapter": "Chương 4",
+    "question": "Nội dung nào KHÔNG thuộc phần kiến thức về định dạng file PE được nêu ở mục 4.4.1?",
+    "options": [
+      "Cấu trúc DOS header và PE header",
+      "Các section như .text, .rdata, .rsrc",
+      "Bảng import/export và cách nạp file PE vào bộ nhớ",
+      "Cơ sở dữ liệu signature của phần mềm chống virus"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Phần PE gồm DOS header, PE header, các section, bảng import/export và cách hệ điều hành nạp file vào bộ nhớ. (Nguồn: Giáo trình 2025 tr. 121.)"
+  },
+  {
+    "id": 1169,
+    "chapter": "Chương 4",
+    "question": "Lĩnh vực nào KHÔNG được nêu là nơi kiến thức phát triển mã độc mang lại giá trị thiết thực?",
+    "options": [
+      "Phát triển công cụ phòng thủ",
+      "Nghiên cứu và phân tích mối đe dọa phức tạp",
+      "Quản trị hệ thống mạng thông thường",
+      "Thử nghiệm xâm nhập"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Giáo trình nêu ba hướng: công cụ phòng thủ, nghiên cứu và phân tích, thử nghiệm xâm nhập; quản trị hệ thống mạng thông thường không được nêu. (Nguồn: Giáo trình 2025 tr. 122.)"
+  },
+  {
+    "id": 1170,
+    "chapter": "Chương 4",
+    "question": "Trong thử nghiệm xâm nhập, việc mô phỏng kỹ thuật tấn công là cần thiết nhằm mục đích gì?",
+    "options": [
+      "Phát hiện lỗ hổng trước khi kẻ xấu khai thác",
+      "Thu thập chứng cứ pháp lý cho cơ quan điều tra",
+      "Sinh chữ ký mới cho phần mềm chống virus",
+      "Chứng minh hệ thống đã bị xâm nhập từ bên ngoài"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Mô phỏng kỹ thuật tấn công giúp phát hiện lỗ hổng trước khi kẻ xấu khai thác. (Nguồn: Giáo trình 2025 tr. 122.)"
+  },
+  {
+    "id": 1171,
+    "chapter": "Chương 4",
+    "question": "Nguyên tắc nào KHÔNG thuộc ba nguyên tắc người nghiên cứu phải tuân thủ nghiêm ngặt ở mục 4.4.2?",
+    "options": [
+      "Chỉ thực hiện thử nghiệm khi có sự cho phép",
+      "Công khai mã nguồn thử nghiệm để cộng đồng kiểm chứng",
+      "Duy trì đạo đức nghề nghiệp trong mọi hoạt động",
+      "Luôn tuân thủ pháp luật"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Ba nguyên tắc là chỉ thử nghiệm khi có sự cho phép, tuân thủ pháp luật và duy trì đạo đức nghề nghiệp. (Nguồn: Giáo trình 2025 tr. 122.)"
+  },
+  {
+    "id": 1172,
+    "chapter": "Chương 4",
+    "question": "Theo mục 4.4.2, thực hành liên quan đến phát triển mã độc hợp pháp và có đạo đức phải diễn ra ở đâu?",
+    "options": [
+      "Trên hệ thống của tổ chức khác nếu không gây thiệt hại",
+      "Trong môi trường kiểm soát có sự cho phép rõ ràng",
+      "Trong mạng nội bộ của tổ chức mà không cần thông báo",
+      "Trên máy cá nhân có kết nối Internet nếu mục đích học tập"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Thực hành chỉ hợp pháp khi diễn ra trong môi trường kiểm soát và có sự cho phép rõ ràng. (Nguồn: Giáo trình 2025 tr. 122.)"
+  },
+  {
+    "id": 1173,
+    "chapter": "Chương 4",
+    "question": "Theo giáo trình, dùng kỹ thuật phát triển mã độc để xâm nhập hệ thống không được phép bị xem là gì?",
+    "options": [
+      "Chấp nhận được nếu nhằm mục đích nghiên cứu cá nhân",
+      "Chấp nhận được nếu không làm mất dữ liệu của nạn nhân",
+      "Vi phạm pháp luật và các chuẩn mực đạo đức nghề nghiệp",
+      "Chỉ vi phạm đạo đức nghề nghiệp, không vi phạm pháp luật"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Mọi hành vi trái phép như xâm nhập hệ thống không được phép đều vi phạm pháp luật và chuẩn mực đạo đức nghề nghiệp. (Nguồn: Giáo trình 2025 tr. 122.)"
+  },
+  {
+    "id": 1174,
+    "chapter": "Chương 4",
+    "question": "Theo mục 4.4.2, mục tiêu cuối cùng của việc tìm hiểu và nghiên cứu mã độc là gì?",
+    "options": [
+      "Bảo vệ hệ thống và đóng góp vào sự an toàn của cộng đồng",
+      "Xây dựng kho mẫu mã độc để chia sẻ rộng rãi cho mọi người",
+      "Chứng minh năng lực kỹ thuật của người nghiên cứu trước cộng đồng",
+      "Tìm điểm yếu của hệ thống để khai thác cho mục đích tấn công"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Mục tiêu cuối cùng là bảo vệ hệ thống, nâng cao năng lực phòng vệ và đóng góp vào an toàn của cộng đồng an ninh mạng. (Nguồn: Giáo trình 2025 tr. 122.)"
   }
 ]
