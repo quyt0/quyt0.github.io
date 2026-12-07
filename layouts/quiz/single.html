@@ -116,6 +116,7 @@
                 <p style="font-size: 1.5rem; margin: 15px 0;">Đúng: <strong id="score-correct">0</strong> / <span id="score-total">0</span> câu</p>
                 <p id="result-subtitle" style="font-size: 1.1rem; color: var(--text-muted);">Cuộn lên để xem chi tiết những câu làm sai và đã bỏ qua.</p>
                 <button onclick="location.reload()" style="margin-top: 20px; padding: 10px 20px; background: var(--primary); color: white; border: none; border-radius: 6px; cursor: pointer; font-size: 1rem;">🔄 Quay lại trang chủ</button>
+                <button type="button" id="wrong-sound-btn" onclick="toggleWrongSound(this)" style="margin-top: 20px; margin-left: 8px; padding: 10px 20px; background: var(--bg-color); color: var(--text-color); border: 1px solid var(--card-border); border-radius: 6px; cursor: pointer; font-size: 1rem;">🔊 Âm thanh: bật</button>
             </div>
         </div>
 
@@ -246,8 +247,27 @@
             .replace(/\u0000(\d+)\u0000/g, (_, i) => `<code class="md-code">${codes[i]}</code>`);
     }
 
+    const WRONG_MEMES = ["m1.png", "m2.png", "m3.png", "m4.png", "m5.png", "duck.png"];
+    const wrongSfx = new Audio("{{ "quiz/wrong/sound.mp3" | relURL }}");
+    wrongSfx.preload = "auto";
+    let wrongSoundOn = true;
+    try { wrongSoundOn = localStorage.getItem("quiz-wrong-sound") !== "off"; } catch (e) {}
+
     function wrongMemeHtml() {
-        return `<div style="text-align: center; margin-top: 14px;"><img src="{{ "quiz/wrong-meme.png" | relURL }}" alt="Trả lời sai rồi" loading="lazy" style="width: 224px; max-width: 70%; border-radius: 8px;"></div>`;
+        const f = WRONG_MEMES[Math.floor(Math.random() * WRONG_MEMES.length)];
+        return `<div style="text-align: center; margin-top: 14px;"><img src="{{ "quiz/wrong/" | relURL }}${f}" alt="Trả lời sai rồi" loading="lazy" style="width: 224px; max-width: 70%; border-radius: 8px;"></div>`;
+    }
+
+    function playWrongSound() {
+        if (!wrongSoundOn) return;
+        try { wrongSfx.currentTime = 0; const p = wrongSfx.play(); if (p && p.catch) p.catch(() => {}); } catch (e) {}
+    }
+
+    function toggleWrongSound(btn) {
+        wrongSoundOn = !wrongSoundOn;
+        try { localStorage.setItem("quiz-wrong-sound", wrongSoundOn ? "on" : "off"); } catch (e) {}
+        if (!wrongSoundOn) { try { wrongSfx.pause(); wrongSfx.currentTime = 0; } catch (e) {} }
+        btn.textContent = wrongSoundOn ? "🔊 Âm thanh: bật" : "🔇 Âm thanh: tắt";
     }
 
     function explanationHtml(q) {
@@ -433,6 +453,7 @@
         const timeSpentStr = `${diffMinutes}p ${remainingSeconds}s`;
 
         let correctCount = 0; const total = currentSessionData.length; let userSelections = {}; 
+        let anyWrong = false;
 
         currentSessionData.forEach((q, qIndex) => {
             const inputs = document.querySelectorAll(`input[name="question_${qIndex}"]`);
@@ -493,10 +514,13 @@
                 }
             });
 
+            if (hasSelection && !isFullyCorrect) anyWrong = true;
             if (hasSelection && !isFullyCorrect) document.getElementById(`q-card-${qIndex}`).insertAdjacentHTML('beforeend', wrongMemeHtml());
             if (q.explanation) document.getElementById(`q-card-${qIndex}`).insertAdjacentHTML('beforeend', explanationHtml(q));
         });
 
+        if (anyWrong) playWrongSound();
+        const wsb = document.getElementById('wrong-sound-btn'); if (wsb) wsb.textContent = wrongSoundOn ? '🔊 Âm thanh: bật' : '🔇 Âm thanh: tắt';
         document.getElementById('result-box').style.display = 'block';
         document.getElementById('score-correct').innerText = correctCount;
         document.getElementById('score-total').innerText = total;

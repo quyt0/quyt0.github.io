@@ -80,6 +80,7 @@ button.b.primary{background:var(--accent);border-color:var(--accent);color:#fff;
     <button class="b" id="bWrong">Ôn câu sai</button>
     <button class="b" id="bReset">↺ Làm lại từ đầu</button>
     <button class="b" id="bResult">Xem kết quả</button>
+    <button class="b" id="bSound"></button>
   </div>
   <div class="grid" id="grid"></div>
   <div class="card" id="main"></div>
@@ -99,6 +100,12 @@ try{
 const KEY = "ptmd-quiz-ch4";
 const L = ["A","B","C","D"];
 let st = {order: DATA.map((_,i)=>i), pos:0, ans:{}};  // ans: id -> chosen index
+const MEMES = ["m1.png","m2.png","m3.png","m4.png","m5.png","duck.png"];
+const sfx = new Audio("../wrong/sound.mp3"); sfx.preload = "auto";
+let soundOn = true;
+try{ soundOn = localStorage.getItem("ptmd-sound")!=="off"; }catch(e){}
+const stopSound = ()=>{ try{sfx.pause();sfx.currentTime=0;}catch(e){} };
+const playSound = ()=>{ if(!soundOn)return; try{sfx.currentTime=0;const p=sfx.play();if(p&&p.catch)p.catch(()=>{});}catch(e){} };
 let view = "q";           // q | result
 let subset = null;        // null | list of data indexes (chế độ ôn câu sai)
 
@@ -132,7 +139,7 @@ function renderGrid(){
     const b=document.createElement("button");
     b.className="dot"+(a===undefined?"":a===q.answer?" ok":" bad")+(view==="q"&&i===st.pos?" cur":"");
     b.textContent=i+1; b.title=q.question.slice(0,80);
-    b.onclick=()=>{view="q";st.pos=i;save();render();window.scrollTo({top:0,behavior:"smooth"});};
+    b.onclick=()=>{stopSound();view="q";st.pos=i;save();render();window.scrollTo({top:0,behavior:"smooth"});};
     g.appendChild(b);
   });
 }
@@ -154,7 +161,7 @@ function renderQ(){
   if(answered){
     const ok=a===q.answer;
     h+=`<div class="verdict ${ok?"ok":"bad"}">${ok?"✔ Chính xác!":"✘ Sai rồi. Đáp án đúng: "+L[q.answer]+". "+esc(q.options[q.answer])}</div>`;
-    if(!ok) h+=`<div class="meme"><img src="../wrong-meme.png" alt="Trả lời sai rồi"></div>`;
+    if(!ok) h+=`<div class="meme"><img src="../wrong/${MEMES[(st.meme&&st.meme[q.id]!==undefined?st.meme[q.id]:q.id)%MEMES.length]}" alt="Trả lời sai rồi"></div>`;
     if(q.explanation) h+=`<div class="expl">💡 ${esc(q.explanation)}</div>`;
   }
   h+=`<div class="nav"><button class="b" id="bPrev" ${st.pos===0?"disabled":""}>← Câu trước</button>
@@ -182,10 +189,13 @@ function render(){
 }
 function choose(i){
   const q=cur(); if(st.ans[q.id]!==undefined)return;
-  st.ans[q.id]=i; save(); render();
+  st.ans[q.id]=i;
+  if(i!==q.answer){ st.meme=st.meme||{}; st.meme[q.id]=Math.floor(Math.random()*MEMES.length); playSound(); }
+  save(); render();
 }
-function prev(){ if(st.pos>0){st.pos--;save();render();window.scrollTo({top:0});} }
+function prev(){ stopSound(); if(st.pos>0){st.pos--;save();render();window.scrollTo({top:0});} }
 function next(){
+  stopSound();
   if(st.pos<list().length-1){st.pos++;save();render();window.scrollTo({top:0});}
   else{view="result";render();}
 }
@@ -200,6 +210,9 @@ function toggleWrong(){
   }
   view="q"; save(); render();
 }
+const soundLabel = ()=>{ $("bSound").textContent = soundOn ? "🔊 Âm thanh: bật" : "🔇 Âm thanh: tắt"; };
+$("bSound").onclick=()=>{ soundOn=!soundOn; try{localStorage.setItem("ptmd-sound",soundOn?"on":"off");}catch(e){} if(!soundOn)stopSound(); soundLabel(); };
+soundLabel();
 $("bGrid").onclick=()=>$("grid").classList.toggle("show");
 $("bWrong").onclick=toggleWrong;
 $("bResult").onclick=()=>{view="result";render();};
