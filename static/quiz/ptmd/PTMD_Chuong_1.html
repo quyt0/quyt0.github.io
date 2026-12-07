@@ -61,6 +61,14 @@ button.b.primary{background:var(--accent);border-color:var(--accent);color:#fff;
 .hint{color:var(--muted);font-size:.8rem;margin-top:10px}
 .qimg{display:block;text-align:center;margin:0 0 16px}.qimg img{max-width:100%;max-height:480px;border:1px solid var(--border);border-radius:8px;background:#fff}
 .meme{text-align:center;margin-top:12px}.meme img{width:224px;max-width:70%;border-radius:8px}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.qtop .qnum{margin:0}
+.rep{font:inherit;font-size:.85rem;border:1px solid var(--border);background:none;color:var(--bad);border-radius:8px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+.rep:hover{background:var(--bad-bg);border-color:var(--bad)}
+#giscus-section{margin:34px 0 10px;padding-top:22px;border-top:1px solid var(--border);border-radius:14px;transition:box-shadow .4s}
+#giscus-section h2{font-size:1.1rem;text-align:center;margin:0 0 12px}
+#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(120px);background:#2f855a;color:#fff;padding:11px 20px;border-radius:999px;font-size:.92rem;opacity:0;visibility:hidden;transition:all .35s;z-index:9999;max-width:90vw;text-align:center}
+#toast.show{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
 </style>
 </head>
 <body>
@@ -84,8 +92,13 @@ button.b.primary{background:var(--accent);border-color:var(--accent);color:#fff;
   </div>
   <div class="grid" id="grid"></div>
   <div class="card" id="main"></div>
+  <div id="giscus-section">
+    <h2>💬 Thảo luận &amp; báo lỗi</h2>
+    <div id="giscus-box"></div>
+  </div>
   <div class="hint">Phím tắt: A/B/C/D hoặc 1–4 để chọn đáp án · ←/→ chuyển câu · Enter = câu tiếp. Tiến độ tự lưu trên trình duyệt này.</div>
 </div>
+<div id="toast">✅ Đã copy mẫu báo lỗi. Hãy DÁN (Ctrl+V) vào ô bình luận bên dưới nhé!</div>
 <script>(async function(){
 const CHAPTER = "Chương 1";
 let DATA;
@@ -145,7 +158,7 @@ function renderGrid(){
 }
 function renderQ(){
   const idx=list(), q=cur(), a=st.ans[q.id], answered=a!==undefined;
-  let h=`<div class="qnum">Câu ${st.pos+1} / ${idx.length}${subset?" · đang ôn câu sai":""}</div>`;
+  let h=`<div class="qtop"><div class="qnum">Câu ${st.pos+1} / ${idx.length}${subset?" · đang ôn câu sai":""}</div><button class="rep" id="bReport" title="Báo câu hỏi này bị lỗi / sai đáp án">🐛 Báo lỗi</button></div>`;
   h+=`<p class="q">${esc(q.question)}</p>`;
   if(q.image) h+=`<a class="qimg" href="${esc(q.image)}" target="_blank" rel="noopener" title="Bấm để xem ảnh gốc"><img src="${esc(q.image)}" alt="Hình minh họa cho câu hỏi"></a>`;
   h+=`<div class="opts">`;
@@ -168,7 +181,7 @@ function renderQ(){
       <button class="b primary" id="bNext">${st.pos===idx.length-1?"Xem kết quả":"Câu tiếp →"}</button></div>`;
   $("main").innerHTML=h;
   $("main").querySelectorAll(".opt").forEach(b=>b.onclick=()=>choose(+b.dataset.i));
-  $("bPrev").onclick=prev; $("bNext").onclick=next;
+  $("bPrev").onclick=prev; $("bNext").onclick=next; $("bReport").onclick=reportError;
 }
 function renderResult(){
   const c=counts(), pct=c.done?Math.round(100*c.ok/c.done):0;
@@ -236,6 +249,31 @@ document.addEventListener("keydown",e=>{
   if(k==="arrowright"||k==="enter"){e.preventDefault();view==="q"?next():null;}
   if(k==="arrowleft"&&view==="q")prev();
 });
+function reportError(){
+  const q=cur();
+  const opts=q.options.map((o,i)=>`> ${L[i]}. ${o}`).join("\n");
+  const txt=`🚨 **Báo lỗi câu hỏi (${CHAPTER}, id ${q.id}):**\n> **Hỏi:** ${q.question}\n>\n> **Các đáp án:**\n${opts}\n\n**Chi tiết góp ý của tôi:** \n`;
+  const done=()=>{
+    const t=$("toast"); t.classList.add("show"); setTimeout(()=>t.classList.remove("show"),3500);
+    const g=$("giscus-section"); g.scrollIntoView({behavior:"smooth"});
+    g.style.boxShadow="0 0 0 4px rgba(229,62,62,.4)"; setTimeout(()=>g.style.boxShadow="none",2000);
+  };
+  const fallback=()=>{
+    const ta=document.createElement("textarea"); ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select(); try{document.execCommand("copy");}catch(e){} ta.remove(); done();
+  };
+  if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done,fallback); else fallback();
+}
+// Bình luận giscus: dùng chung thảo luận của trang quiz ptmd (mapping theo tiêu đề "quiz/ptmd/")
+(function(){
+  const s=document.createElement("script");
+  s.src="https://giscus.app/client.js"; s.async=true; s.crossOrigin="anonymous";
+  const at={"repo":"quyt0/quyt0.github.io","repo-id":"R_kgDOQ01j6w","category":"Announcements","category-id":"DIC_kwDOQ01j684C-Ab-",
+    "mapping":"specific","term":"quiz/ptmd/","strict":"0","reactions-enabled":"1","emit-metadata":"0","input-position":"top",
+    "theme":"preferred_color_scheme","lang":"vi","loading":"lazy"};
+  for(const k in at) s.setAttribute("data-"+k,at[k]);
+  $("giscus-box").appendChild(s);
+})();
 render();
 })();</script>
 </body>
