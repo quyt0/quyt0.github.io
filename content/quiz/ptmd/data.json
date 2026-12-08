@@ -9434,5 +9434,551 @@
     "answer": 0,
     "type": "MCQ",
     "explanation": "Mục tiêu cuối cùng là bảo vệ hệ thống, nâng cao năng lực phòng vệ và đóng góp vào an toàn của cộng đồng an ninh mạng. (Nguồn: Giáo trình 2025 tr. 122.)"
+  },
+  {
+    "id": 1175,
+    "chapter": "Chương 1",
+    "question": "Theo giáo trình, điểm đặc biệt về mặt tác hại của Creeper (1971) là gì?",
+    "options": [
+      "Mã hóa dữ liệu rồi đòi tiền chuộc người dùng",
+      "Đánh cắp mật khẩu của các quản trị viên mạng",
+      "Không gây hại nhưng cho thấy chương trình có thể tự động lan truyền",
+      "Xóa toàn bộ dữ liệu của mọi máy tính trên ARPANET"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Creeper không gây hại, nó thể hiện khái niệm mới: chương trình có thể tự động lan truyền. (Nguồn: Giáo trình 2025 tr. 8.)"
+  },
+  {
+    "id": 1176,
+    "chapter": "Chương 1",
+    "question": "Wabbit (Rabbit, 1974) được giáo trình xem là một trong những ví dụ đầu tiên của kiểu tấn công nào?",
+    "options": [
+      "Tấn công từ chối dịch vụ phân tán (DDoS)",
+      "Từ chối dịch vụ nội bộ (DoS)",
+      "Tấn công đánh cắp thông tin ngân hàng",
+      "Tấn công mã hóa dữ liệu đòi tiền chuộc"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Wabbit tự nhân bản vô hạn, làm quá tải và sập máy nên được xem là ví dụ đầu tiên của DoS nội bộ. (Nguồn: Giáo trình 2025 tr. 8.)"
+  },
+  {
+    "id": 1177,
+    "chapter": "Chương 1",
+    "question": "Trojan ANIMAL (1975) mở đầu cho khái niệm nào theo giáo trình?",
+    "options": [
+      "Ransomware mã hóa bằng khóa bất đối xứng",
+      "Botnet tấn công DDoS quy mô lớn",
+      "Mã độc đa hình thay đổi mã khi lây lan",
+      "Social engineering (phần mềm giả mạo để đánh lừa người dùng)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "ANIMAL ngụy trang thành trò chơi đố vui, mở đầu cho khái niệm sau này gọi là social engineering. (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1178,
+    "chapter": "Chương 1",
+    "question": "Elk Cloner do Rich Skrenta lập trình lây nhiễm qua phương tiện và hệ thống nào?",
+    "options": [
+      "Đĩa mềm trên hệ thống Apple II",
+      "Ổ USB trên máy tính chạy Windows",
+      "Mạng ARPANET giữa các trường đại học",
+      "Email đính kèm trên máy IBM PC"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Elk Cloner lây nhiễm qua đĩa mềm trên hệ thống Apple II. (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1179,
+    "chapter": "Chương 1",
+    "question": "Tại sao hai anh em Alvi nhận được hàng nghìn cuộc gọi từ khắp nơi sau khi virus Brain lan truyền?",
+    "options": [
+      "Người dùng đòi bồi thường thiệt hại tài chính",
+      "Người dùng yêu cầu \"vaccine\" để diệt virus",
+      "Người dùng hỏi cách tắt chức năng đòi tiền chuộc",
+      "Người dùng muốn mua bản quyền phần mềm y tế"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Brain lan toàn cầu đến mức hai anh em nhận hàng nghìn cuộc gọi yêu cầu \"vaccine\". (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1180,
+    "chapter": "Chương 1",
+    "question": "Brain được giáo trình đánh dấu là loại virus nào trong lịch sử?",
+    "options": [
+      "Virus thương mại đầu tiên",
+      "Mã độc đầu tiên dùng mã hóa để duy trì tồn tại",
+      "Trình diệt virus đầu tiên",
+      "Sâu lây lan trên Internet đầu tiên"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Brain đánh dấu sự xuất hiện của virus thương mại đầu tiên. (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1181,
+    "chapter": "Chương 1",
+    "question": "Morris Worm (1988) được giáo trình ghi nhận là sự kiện nào trong lịch sử?",
+    "options": [
+      "Cuộc tấn công ransomware đầu tiên",
+      "Cuộc tấn công botnet DDoS đầu tiên",
+      "Cuộc tấn công vào hệ thống y tế đầu tiên",
+      "Cuộc tấn công mạng diện rộng đầu tiên"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Morris Worm gây tê liệt 10% Internet thời đó, là cuộc tấn công mạng diện rộng đầu tiên. (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1182,
+    "chapter": "Chương 1",
+    "question": "Robert Morris, tác giả của Morris Worm, là sinh viên của trường nào theo giáo trình?",
+    "options": [
+      "Harvard",
+      "Carnegie Mellon",
+      "MIT",
+      "Stanford"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Giáo trình nêu Morris Worm do Robert Morris, sinh viên MIT, tạo ra. (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1183,
+    "chapter": "Chương 1",
+    "question": "Virus Melissa (1999) gây gián đoạn lớn tại khoảng bao nhiêu tổ chức theo giáo trình?",
+    "options": [
+      "Hơn 300 tổ chức",
+      "Hơn 3.000 tổ chức",
+      "Hơn 30 tổ chức",
+      "Hơn 30.000 tổ chức"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Melissa lây qua email Word document, gây gián đoạn lớn tại hơn 300 tổ chức. (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1184,
+    "chapter": "Chương 1",
+    "question": "Ngoài việc gây thiệt hại kỷ lục, Mydoom (2004) còn tạo ra thứ gì theo giáo trình?",
+    "options": [
+      "Bản vá lỗ hổng EternalBlue",
+      "Mạng ransomware-as-a-service",
+      "Công cụ diệt virus đầu tiên",
+      "Botnet dùng để tấn công DDoS"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Mydoom chiếm 25% lưu lượng email toàn cầu và tạo botnet tấn công DDoS. (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1185,
+    "chapter": "Chương 1",
+    "question": "Việc mã nguồn Zeus Trojan (2007) bị rò rỉ dẫn đến hệ quả nào?",
+    "options": [
+      "Zeus chỉ còn nhắm vào hệ thống y tế",
+      "Trở thành nền tảng của nhiều mã độc khác",
+      "Zeus bị vô hiệu hóa hoàn toàn trên mọi hệ thống",
+      "Zeus chuyển thành công cụ diệt mã độc"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Zeus đánh cắp thông tin ngân hàng, mã nguồn bị rò rỉ và trở thành nền tảng của nhiều mã độc khác. (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1186,
+    "chapter": "Chương 1",
+    "question": "CryptoLocker (2013) yêu cầu nạn nhân trả tiền chuộc bằng hình thức nào?",
+    "options": [
+      "Thẻ tín dụng quốc tế",
+      "Tiền mặt gửi qua bưu điện",
+      "Bitcoin",
+      "Chuyển khoản ngân hàng nội địa"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "CryptoLocker là ransomware hiện đại đầu tiên dùng mã hóa bất đối xứng, đòi tiền chuộc bằng Bitcoin. (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1187,
+    "chapter": "Chương 1",
+    "question": "Emotet thay đổi mã mỗi khi lây lan nhằm mục đích gì?",
+    "options": [
+      "Tránh bị phát hiện qua lưu lượng email",
+      "Khiến phần mềm diệt virus khó phát hiện",
+      "Tăng tốc độ mã hóa dữ liệu nạn nhân",
+      "Giảm dung lượng tệp mã độc khi phát tán"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Emotet là ví dụ điển hình của mã độc đa hình: đổi mã mỗi lần lây để AV khó phát hiện. (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1188,
+    "chapter": "Chương 1",
+    "question": "NotPetya (2017) khác bản chất với ransomware thông thường ở điểm nào?",
+    "options": [
+      "Giả danh ransomware nhưng thực chất phá hủy dữ liệu",
+      "Chỉ nhắm vào thiết bị IoT",
+      "Không khai thác bất kỳ lỗ hổng nào",
+      "Chỉ lây lan qua đĩa mềm"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "NotPetya giả danh ransomware nhưng thực chất là mã độc phá hủy dữ liệu. (Nguồn: Giáo trình 2025 tr. 9.)"
+  },
+  {
+    "id": 1189,
+    "chapter": "Chương 1",
+    "question": "Theo giáo trình, WannaCry (2017) nhắm tấn công vào hệ thống nào ở Anh?",
+    "options": [
+      "Hệ thống nhiên liệu",
+      "Hệ thống bầu cử",
+      "Hệ thống y tế",
+      "Hệ thống ngân hàng"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "WannaCry tấn công hệ thống y tế Anh và nhiều quốc gia khác. (Nguồn: Giáo trình 2025 tr. 10.)"
+  },
+  {
+    "id": 1190,
+    "chapter": "Chương 1",
+    "question": "Từ năm 2019, mô hình Ransomware-as-a-Service (RaaS) cho phép điều gì?",
+    "options": [
+      "Nạn nhân tự giải mã dữ liệu mà không cần khóa",
+      "Phần mềm diệt virus chặn mọi ransomware",
+      "Cơ quan chức năng thu hồi tiền chuộc tự động",
+      "Người không có kỹ năng lập trình vẫn thực hiện được tấn công bằng công cụ mua trên dark web"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Hacker chuyên nghiệp cung cấp công cụ ransomware trên dark web, ai cũng có thể tấn công mà không cần kỹ năng lập trình. (Nguồn: Giáo trình 2025 tr. 10.)"
+  },
+  {
+    "id": 1191,
+    "chapter": "Chương 1",
+    "question": "Colonial Pipeline, nạn nhân của vụ ransomware năm 2021, là hệ thống gì?",
+    "options": [
+      "Hệ thống nhiên liệu chính của bờ Đông Mỹ",
+      "Hệ thống tài chính quốc gia của Mỹ",
+      "Hệ thống y tế liên bang của Mỹ",
+      "Hệ thống điện lưới quốc gia của Mỹ"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Colonial Pipeline là hệ thống nhiên liệu chính của bờ Đông Mỹ. (Nguồn: Giáo trình 2025 tr. 10.)"
+  },
+  {
+    "id": 1192,
+    "chapter": "Chương 3",
+    "question": "Để vượt qua kỹ thuật IsDebuggerPresent() hoặc CheckRemoteDebuggerPresent(), người phân tích thường làm gì?",
+    "options": [
+      "Gắn debugger vào tiến trình trước khi mã độc chạy",
+      "Đặt giá trị ForceFlags thành 1",
+      "Đặt cờ BeingDebugged thành 0",
+      "Đặt cờ BeingDebugged thành 1"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Hai hàm này đọc cờ BeingDebugged trong PEB nên đặt cờ về 0 sẽ qua mặt được. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 1193,
+    "chapter": "Chương 3",
+    "question": "Với kỹ thuật kiểm tra ProcessHeap() trong PEB, chiến thuật vượt qua được nêu là gì?",
+    "options": [
+      "Reset cờ CONTEXT_DEBUG_REGISTERS",
+      "Đặt cờ HEAP_GROWABLE và đặt giá trị ForceFlags về 0",
+      "Đặt cờ BeingDebugged thành 0",
+      "Ngẫu nhiên hóa các tham số và biến"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Chiến thuật cho ProcessHeap() là đặt cờ heap_growable và đặt ForceFlags về 0. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 1194,
+    "chapter": "Chương 3",
+    "question": "Để vượt qua kỹ thuật kiểm tra NtGlobalFlags(), người phân tích nên làm gì?",
+    "options": [
+      "Khởi tạo tiến trình mã độc trước rồi mới gắn vào debugger",
+      "Đặt breakpoint ở byte đầu tiên của luồng",
+      "Dùng API hook cho CreateToolhelp32Snapshot()",
+      "Gắn debugger trước rồi mới khởi tạo tiến trình mã độc"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "NtGlobalFlags chỉ bị thay đổi khi tiến trình khởi tạo dưới debugger, nên cần chạy mã độc trước rồi mới gắn debugger. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 1195,
+    "chapter": "Chương 3",
+    "question": "Nhóm kỹ thuật \"Đọc PEB\" (IsDebuggerPresent, ProcessHeap, NtGlobalFlags) có độ phổ biến ở mức nào trong bảng?",
+    "options": [
+      "Trung bình",
+      "Thấp",
+      "Không xác định (N/A)",
+      "Rất cao"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Nhóm Đọc PEB được đánh giá độ phổ biến rất cao trong Bảng 3.1. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 1196,
+    "chapter": "Chương 3",
+    "question": "Để đối phó kỹ thuật mã độc đọc các thanh ghi gỡ lỗi (DR registers) bằng GetThreadContext(), người phân tích làm gì?",
+    "options": [
+      "Reset cờ CONTEXT_DEBUG_REGISTERS trong ContextFlags trước và/hoặc sau khi gọi hàm NtGetContextThread gốc",
+      "Patch mục nhập của kernel32!OutputDebugString()",
+      "Đặt cờ BeingDebugged thành 0 trước khi chạy",
+      "Đặt cổng gỡ lỗi (debug port) thành 0"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Chiến thuật cho kỹ thuật đọc DR registers là reset cờ context_debug_registers trong contextflags. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 1197,
+    "chapter": "Chương 3",
+    "question": "Khi mã độc tự quét để tìm lệnh INT 3 hoặc tự kiểm tra tính toàn vẹn, chiến thuật nào giúp người phân tích vượt qua?",
+    "options": [
+      "Ngẫu nhiên hóa các tham số và biến",
+      "Đặt breakpoint ở byte đầu tiên của luồng",
+      "Dùng API hook cho các hàm truy vấn",
+      "Skip qua các API này"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Với nhóm Tìm kiếm Breakpoint, chiến thuật được nêu cho INT 3 là đặt breakpoint ở byte đầu tiên của luồng. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 1198,
+    "chapter": "Chương 3",
+    "question": "Với nhóm kỹ thuật FindWindow(), FindProcess(), FindFirstFile(), chiến thuật giúp người phân tích vượt qua là gì?",
+    "options": [
+      "Không có, vấn đề chưa được giải quyết",
+      "Đặt breakpoint trên trình xử lý ngoại lệ",
+      "Ngẫu nhiên hóa các tham số, biến",
+      "Đặt cờ BeingDebugged thành 0"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Nhóm Tìm dấu vết hệ thống được đối phó bằng cách ngẫu nhiên hóa các tham số và biến. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 1199,
+    "chapter": "Chương 3",
+    "question": "Nhóm \"Kiểm tra tiến trình cha\" dùng các hàm nào, và chiến thuật vượt qua là gì?",
+    "options": [
+      "IsDebuggerPresent, CheckRemoteDebuggerPresent; đặt cờ BeingDebugged thành 0",
+      "SuspendThread, NtSuspendThread; skip qua các API này",
+      "GetTickCount, QueryPerformanceCounter; hook các API thời gian",
+      "ProcessDebugObjectHandle, ProcessDebugFlags, ProcessBasicInformation; thay thế trạng thái tiến trình sau khi gọi hoặc nhảy qua các API này"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Kiểm tra tiến trình cha dùng ProcessDebugObjectHandle/ProcessDebugFlags/ProcessBasicInformation, vượt qua bằng cách thay thế trạng thái tiến trình. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 1200,
+    "chapter": "Chương 3",
+    "question": "Chiến thuật nào được nêu để vượt qua nhóm \"Khai thác hàm NTQueryObject\" (GetCurrentProcessId, CreateToolhelp32Snapshot, Process32Next)?",
+    "options": [
+      "Đặt cổng gỡ lỗi thành 0",
+      "Patch mục nhập của hàm kernel32",
+      "Dùng API hook",
+      "Đặt breakpoint tại mọi điểm vào (entry point)"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Nhóm này được đối phó bằng cách dùng API hook. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 1201,
+    "chapter": "Chương 3",
+    "question": "Với nhóm \"Đặt bẫy logic (Traps)\" như INT3/0x2D hoặc Interrupt 0x41, chiến thuật giúp vượt qua là gì?",
+    "options": [
+      "Skip qua các API này",
+      "Đặt breakpoint trên trình xử lý ngoại lệ và cho phép ngoại lệ single-step/breakpoint chuyển đến trình xử lý ngoại lệ",
+      "Hạn chế quyền truy cập vào lệnh RDTSC",
+      "Khởi tạo tiến trình mã độc trước rồi mới gắn debugger"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Với Traps, người phân tích đặt breakpoint trên exception handler và cho phép ngoại lệ chuyển đến trình xử lý ngoại lệ. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 1202,
+    "chapter": "Chương 3",
+    "question": "Các kỹ thuật RDTSC, timeGetTime(), GetTickCount(), QueryPerformanceCounter thuộc nhóm nào trong Bảng 3.1?",
+    "options": [
+      "Đặt bẫy logic (Traps)",
+      "Kiểm tra tiến trình cha",
+      "Thao túng luồng điều khiển",
+      "Phát hiện dựa vào thời gian (Timing Based Detection)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Các tài nguyên thời gian cục bộ như RDTSC, GetTickCount, QueryPerformanceCounter thuộc Timing Based Detection. (Nguồn: Giáo trình 2025 tr. 88–89.)"
+  },
+  {
+    "id": 1203,
+    "chapter": "Chương 3",
+    "question": "Để vượt qua kỹ thuật dựa vào tài nguyên thời gian cục bộ, người phân tích có thể làm gì?",
+    "options": [
+      "Hạn chế quyền truy cập lệnh RDTSC, hook hoặc sửa các API thời gian để trả về giá trị nhất quán",
+      "Reset cờ CONTEXT_DEBUG_REGISTERS",
+      "Ngẫu nhiên hóa các tham số và biến",
+      "Đặt cờ BeingDebugged thành 0"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Chiến thuật là hạn chế truy cập RDTSC và hook/sửa API thời gian (GetTickCount, QueryPerformanceCounter...) để trả về giá trị nhất quán. (Nguồn: Giáo trình 2025 tr. 88–89.)"
+  },
+  {
+    "id": 1204,
+    "chapter": "Chương 3",
+    "question": "Với kỹ thuật truy vấn nguồn thời gian bên ngoài (ví dụ máy chủ NTP), chiến thuật vượt qua được nêu trong giáo trình là gì?",
+    "options": [
+      "Không có, vấn đề chưa được giải quyết",
+      "Hạn chế quyền truy cập lệnh RDTSC",
+      "Hook các API thời gian cục bộ",
+      "Đặt breakpoint tại mọi điểm vào"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Bảng 3.1 ghi chiến thuật là \"Không có, vấn đề chưa được giải quyết\" cho truy vấn nguồn thời gian ngoài như NTP. (Nguồn: Giáo trình 2025 tr. 89.)"
+  },
+  {
+    "id": 1205,
+    "chapter": "Chương 3",
+    "question": "Với kỹ thuật tự gỡ lỗi (DebugActiveProcess, NtDebugActiveProcess), chiến thuật vượt qua là gì?",
+    "options": [
+      "Skip qua các API này",
+      "Đặt cổng gỡ lỗi (debug port) thành 0",
+      "Đặt breakpoint tại mọi điểm vào (entry point)",
+      "Đặt cờ BeingDebugged thành 0"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Chiến thuật cho nhóm tự gỡ lỗi là đặt cổng gỡ lỗi thành 0. (Nguồn: Giáo trình 2025 tr. 89.)"
+  },
+  {
+    "id": 1206,
+    "chapter": "Chương 3",
+    "question": "Với kỹ thuật ẩn luồng bằng NtSetInformationThread() hoặc ZwSetInformationThread(), người phân tích xử lý ra sao?",
+    "options": [
+      "Đặt breakpoint tại mọi điểm vào (entry point)",
+      "Đặt cổng gỡ lỗi thành 0",
+      "Skip qua các API này",
+      "Ngẫu nhiên hóa các tham số và biến"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Nhóm ẩn luồng được vượt qua bằng cách skip qua các API này. (Nguồn: Giáo trình 2025 tr. 89.)"
+  },
+  {
+    "id": 1207,
+    "chapter": "Chương 3",
+    "question": "Với kỹ thuật đa luồng dùng CreateThread(), chiến thuật giúp người phân tích vượt qua là gì?",
+    "options": [
+      "Đặt cổng gỡ lỗi thành 0",
+      "Skip qua API CreateThread()",
+      "Hook các API thời gian",
+      "Đặt breakpoint tại mọi điểm vào (entry point)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Với đa luồng, đặt breakpoint tại mọi entry point của các luồng. (Nguồn: Giáo trình 2025 tr. 89.)"
+  },
+  {
+    "id": 1208,
+    "chapter": "Chương 3",
+    "question": "Nhóm kỹ thuật \"Vô hiệu hóa khóa\" dùng các hàm nào, và cách vượt qua là gì?",
+    "options": [
+      "IsDebuggerPresent(), CheckRemoteDebuggerPresent(); đặt cờ BeingDebugged thành 0",
+      "SuspendThread(), NtSuspendThread(); không có chiến thuật (N/A)",
+      "BlockInput(), SwitchDesktop(); skip qua các API này",
+      "FindWindow(), FindProcess(); ngẫu nhiên hóa tham số"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Vô hiệu hóa khóa dùng BlockInput() và SwitchDesktop(), được vượt qua bằng cách skip các API này. (Nguồn: Giáo trình 2025 tr. 89.)"
+  },
+  {
+    "id": 1209,
+    "chapter": "Chương 3",
+    "question": "Để vượt qua kỹ thuật lẩn trốn nhằm vào OllyDBG (dùng OutputDebugString), người phân tích làm gì?",
+    "options": [
+      "Patch mục nhập của kernel32!OutputDebugString()",
+      "Đặt breakpoint bên trong kernel32!CreateFileW()",
+      "Đặt cổng gỡ lỗi thành 0",
+      "Đặt cờ BeingDebugged thành 0"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Với OllyDBG, chiến thuật là patch mục nhập của kernel32!outputdebugstring(). (Nguồn: Giáo trình 2025 tr. 89.)"
+  },
+  {
+    "id": 1210,
+    "chapter": "Chương 3",
+    "question": "Kỹ thuật lẩn trốn nhằm vào debugger SoftICE dùng ngắt nào, và cách vượt qua là gì?",
+    "options": [
+      "Interrupt 3; đặt breakpoint ở byte đầu tiên của luồng",
+      "Interrupt 0x2D; patch mục nhập OutputDebugString()",
+      "Interrupt 0x41; đặt breakpoint trên trình xử lý ngoại lệ",
+      "Interrupt 1; đặt breakpoint bên trong kernel32!CreateFileW()"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SoftICE dùng ngắt Interrupt 1, vượt qua bằng breakpoint bên trong kernel32!createfilefilew(). (Nguồn: Giáo trình 2025 tr. 89.)"
+  },
+  {
+    "id": 1211,
+    "chapter": "Chương 3",
+    "question": "Trong Bảng 3.1, kỹ thuật nào có độ khó để người phân tích vượt qua ở mức \"rất cao\" và không có chiến thuật đối phó (N/A)?",
+    "options": [
+      "Tạm dừng luồng bằng SuspendThread()",
+      "Fileless (AVT): tấn công dựa trên web và mức hệ thống",
+      "Phát hiện dựa vào thời gian bằng RDTSC",
+      "Đọc PEB bằng IsDebuggerPresent()"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Fileless (AVT) có độ khó vượt qua rất cao và chiến thuật N/A. (Nguồn: Giáo trình 2025 tr. 89.)"
+  },
+  {
+    "id": 1212,
+    "chapter": "Chương 3",
+    "question": "Theo cách phân loại ở Bảng 3.1, \"Tìm kiếm Breakpoint\" thuộc nhóm lớn nào?",
+    "options": [
+      "Phát hiện trình gỡ lỗi một cách trực tiếp",
+      "Thoát khỏi debugger",
+      "Fileless (AVT)",
+      "Phát hiện trình gỡ lỗi bằng suy diễn"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Bảng 3.1 xếp Đọc PEB, Tìm kiếm Breakpoint, Tìm dấu vết hệ thống, Kiểm tra tiến trình cha, NTQueryObject vào nhóm phát hiện trực tiếp. (Nguồn: Giáo trình 2025 tr. 88.)"
+  },
+  {
+    "id": 1213,
+    "chapter": "Chương 3",
+    "question": "Theo Bảng 3.1, nhóm \"Thao túng luồng điều khiển\" (tự gỡ lỗi, tạm dừng luồng, ẩn luồng, đa luồng) thuộc nhóm lớn nào?",
+    "options": [
+      "Phát hiện trình gỡ lỗi bằng suy diễn",
+      "Thoát khỏi debugger",
+      "Fileless (AVT)",
+      "Phát hiện trình gỡ lỗi một cách trực tiếp"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Thao túng luồng điều khiển, vô hiệu hóa khóa và trốn dựa trên debugger đặc thù thuộc nhóm Thoát khỏi debugger. (Nguồn: Giáo trình 2025 tr. 89.)"
   }
 ]
