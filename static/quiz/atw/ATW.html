@@ -154,7 +154,15 @@ let subset = null;        // null | list of data indexes (chế độ ôn câu s
 
 try{
   const s = JSON.parse(localStorage.getItem(KEY)||"null");
-  if(s && s.order && s.order.length===DATA.length) st = s;
+  if(s && s.order){
+    if(s.order.length===DATA.length) st = s;
+    // bộ đề có thêm câu mới (nối vào cuối): giữ kết quả cũ, thêm câu mới vào cuối thứ tự
+    else if(s.order.length<DATA.length && s.order.every(i=>i<DATA.length)){
+      const seen=new Set(s.order);
+      for(let i=0;i<DATA.length;i++) if(!seen.has(i)) s.order.push(i);
+      st = s;
+    }
+  }
 }catch(e){}
 const save = ()=>{ try{localStorage.setItem(KEY, JSON.stringify(st));}catch(e){} };
 const $ = id => document.getElementById(id);
