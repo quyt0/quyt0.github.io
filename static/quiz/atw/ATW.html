@@ -134,7 +134,7 @@ document.getElementById("chaps").innerHTML = [...CHAPTERS, "all"].map(c=>{
   const n = c==="all" ? ALL.length : ALL.filter(q=>q.chapter===c).length;
   return `<a href="?c=${c==="all"?"all":c.replace(/\D+/g,"")}"${c===CHAPTER?' class="on"':""}>${c==="all"?"Tất cả":c} (${n})</a>`;
 }).join("");
-const KEY = "atw-quiz-" + (CHAPTER==="all" ? "all" : "ch"+CHAPTER.replace(/\D+/g,""));
+const KEY = "atw-v2-quiz-" + (CHAPTER==="all" ? "all" : "ch"+CHAPTER.replace(/\D+/g,""));
 const L = ["A","B","C","D","E","F"];
 // Câu nhiều đáp án (MSQ): answer là mảng; đáp án người chọn lưu dạng mảng đã sắp xếp
 const isMulti = q => Array.isArray(q.answer);

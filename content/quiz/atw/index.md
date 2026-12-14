@@ -1,14 +1,12 @@
 ---
 title: "An toàn ứng dụng Web và Cơ sở dữ liệu"
-summary: "Cày cuốc từ HTTP, OWASP Top 10, XSS, CSRF, SQLi, bảo mật phiên/xác thực, Microsoft SDL, SAMM đến bảo mật, sao lưu và kiểm toán CSDL."
+summary: "Cày cuốc từ HTTP, OWASP Top 10 (2017/2021/2025), XSS, CSRF, SQLi, bảo mật phiên/xác thực, Microsoft SDL, SAMM đến bảo mật, mã hóa, sao lưu và kiểm toán CSDL."
 layout: "single"
 ---
-Bộ câu hỏi được tổng hợp từ nhiều đề, đã lọc trùng và đối chiếu đáp án với bài giảng 2021 + slide của PTIT, nhưng vẫn có thể còn sót. Câu có nhiều đáp án đúng sẽ hiện ô chọn nhiều.
+Bộ **1049 câu nâng cao lấy từ đề Wayground**, chia đủ 7 chương: **Chương 1** (tổng quan, OWASP Top 10, 195 câu) · **Chương 2** (các dạng tấn công web, 221 câu) · **Chương 3** (bảo mật máy chủ, ứng dụng, trình duyệt, 208 câu) · **Chương 4** (bảo mật trong phát triển và triển khai, 102 câu) · **Chương 5** (tổng quan bảo mật CSDL, 98 câu) · **Chương 6** (các cơ chế bảo mật CSDL, 123 câu) · **Chương 7** (sao lưu, khôi phục, kiểm toán CSDL, 102 câu).
 
-Đã bổ sung thêm **315 câu** bám sát slide (đặc biệt **Chương 5–7 phần CSDL**: Ch5 87 câu, Ch6 85 câu, Ch7 79 câu), soạn theo đúng kiểu ra đề của khoa: chép nguyên văn câu slide rồi đục lỗ "...". Tổng cộng hiện có **645 câu**.
+Sau khi nộp bài, mỗi câu có phần **💡 Giải thích** kèm nguồn đối chiếu (slide / giáo trình 2021 / OWASP).
 
-**Bản làm từng câu (chọn đáp án là biết đúng sai và xem giải thích ngay, tự lưu tiến độ):** [Chương 1](/quiz/atw/ATW.html?c=1) · [Chương 2](/quiz/atw/ATW.html?c=2) · [Chương 3](/quiz/atw/ATW.html?c=3) · [Chương 4](/quiz/atw/ATW.html?c=4) · [Chương 5](/quiz/atw/ATW.html?c=5) · [Chương 6](/quiz/atw/ATW.html?c=6) · [Chương 7](/quiz/atw/ATW.html?c=7) · [Tất cả 645 câu](/quiz/atw/ATW.html?c=all)
-
-Sau khi nộp bài, mỗi câu có phần **💡 Giải thích** ghi nguồn: **GT tr.X** là trang giáo trình 2021, **SL Cn tr.X** là slide chương n (theo số trang in trên tài liệu). Câu ghi **Phán đoán** là câu không tìm thấy trong tài liệu.
+**Bản làm từng câu (chọn đáp án là biết đúng sai và xem giải thích ngay, tự lưu tiến độ):** [Chương 1](/quiz/atw/ATW.html?c=1) · [Chương 2](/quiz/atw/ATW.html?c=2) · [Chương 3](/quiz/atw/ATW.html?c=3) · [Chương 4](/quiz/atw/ATW.html?c=4) · [Chương 5](/quiz/atw/ATW.html?c=5) · [Chương 6](/quiz/atw/ATW.html?c=6) · [Chương 7](/quiz/atw/ATW.html?c=7) · [Tất cả 1049 câu](/quiz/atw/ATW.html?c=all)
 
 Anh em làm bài thấy câu nào sai thì cứ bấm nút **🐛 Báo lỗi** ngay tại câu đó, hoặc lướt xuống dưới cùng comment để tôi fix lại nhé. Chúc anh em ôm trọn con A+ qua môn! 🚀
