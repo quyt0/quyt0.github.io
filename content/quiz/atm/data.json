@@ -4550,5 +4550,2245 @@
     "answer": 2,
     "type": "MCQ",
     "explanation": "SL C4 tr.85 (GT tr.121): \"Differential: Sao lưu chậm hơn Incremental, nhưng khi khôi phục lại nhanh hơn do chỉ cần khôi phục sao lưu full và lần sao lưu cuối. (Hình tr.85)\""
+  },
+  {
+    "id": 324,
+    "chapter": "Chương 1",
+    "question": "Chức năng dẫn đường / định tuyến được thực hiện ở tầng nào trong mô hình OSI?",
+    "options": [
+      "Network",
+      "Transport",
+      "Data Link",
+      "Physical"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.10 (GT tr.11): \"Tầng mạng thực hiện chức năng định tuyến; Các thiết bị định tuyến (router) hoạt động tại tầng này\" [Đề sưu tầm, câu 3]"
+  },
+  {
+    "id": 325,
+    "chapter": "Chương 1",
+    "question": "Đâu là một thiết bị mạng được sử dụng phổ biến trong mô hình phòng thủ kẹo mút?",
+    "options": [
+      "bộ chuyển mạch",
+      "IDS/IPS",
+      "bộ định tuyến",
+      "tường lửa"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.75 (GT tr.23): \"Tường lửa trong mô hình Lollipop: Là thành phần rất quan trọng trong chiến lược an toàn mạng\" [Đề sưu tầm, câu 12]"
+  },
+  {
+    "id": 326,
+    "chapter": "Chương 1",
+    "question": "Mô hình kẹo mút là mô hình phòng thủ được sử dụng rộng rãi nhất trong an ninh mạng, được biết như là...",
+    "options": [
+      "an toàn ngoại vi.",
+      "an toàn mạng.",
+      "an toàn mạng LAN.",
+      "an toàn bên trong."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.72 (GT tr.22): \"Mô hình Lollipop là mô hình phòng thủ được sử dụng rộng rãi nhất trong an ninh mạng, được biết như là an toàn ngoại vi (perimeter security)\" [Đề sưu tầm, câu 16]"
+  },
+  {
+    "id": 327,
+    "chapter": "Chương 1",
+    "question": "Phân tích rủi ro cung cấp phương tiện ... kiến trúc bảo mật tổng thể bằng cách theo dõi các rủi ro đó và biện pháp giảm thiểu rủi ro có liên quan.",
+    "options": [
+      "thực hiện",
+      "đánh giá khả năng triển khai của",
+      "triển khai",
+      "đo lường hiệu quả của"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.67 (GT tr.21): \"Cung cấp phương tiện đo lường hiệu quả của kiến trúc bảo mật tổng thể bằng cách theo dõi các rủi ro đó và biện pháp giảm thiểu rủi ro có liên quan.\" [Đề sưu tầm, câu 20]"
+  },
+  {
+    "id": 328,
+    "chapter": "Chương 1",
+    "question": "Cổng nguồn và cổng đích có trong tiêu đề (header) của các gói tin của những giao thức nào trong mô hình TCP/IP?",
+    "options": [
+      "IP, UDP",
+      "TCP, UDP",
+      "IP, HTTP",
+      "IP, TCP"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Theo đáp án tài liệu (không tìm thấy trong slide/GT): trong bộ TCP/IP, chỉ các giao thức tầng giao vận TCP và UDP có trường cổng nguồn (source port) và cổng đích (destination port) trong header; IP chỉ có địa chỉ IP, HTTP là tầng ứng dụng. [Đề sưu tầm, câu 22]"
+  },
+  {
+    "id": 329,
+    "chapter": "Chương 1",
+    "question": "TCP và UDP là 2 giao thức chính của tầng … trong bộ giao thức TCP/IP",
+    "options": [
+      "Netword",
+      "Transport",
+      "Data Link",
+      "Application"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.21 (GT tr.13): \"Bộ giao thức TCP/IP – Tầng giao vận ... Các giao thức: TCP, UDP, SCTP\" [Đề sưu tầm, câu 27]"
+  },
+  {
+    "id": 330,
+    "chapter": "Chương 1",
+    "question": "Bước ... xác định các chính sách, tiến trình và kỹ thuật để cung cấp mức bảo vệ phù hợp cho tài sản trên cơ sở xác định được mức rủi ro với tài sản đó.",
+    "options": [
+      "Protections",
+      "Assets",
+      "Priorities",
+      "Tools"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.52 (GT tr.18): \"Bước Protections (Bảo vệ) xác định các chính sách, tiến trình và kỹ thuật để cung cấp mức bảo vệ phù hợp cho tài sản trên cơ sở xác định được mức rủi ro với tài sản đó\" [Đề sưu tầm, câu 31]"
+  },
+  {
+    "id": 331,
+    "chapter": "Chương 1",
+    "question": "Đâu là một bước đúng trong xây dựng kế hoạch bảo mật hệ thống?",
+    "options": [
+      "Xác định giá trị từng tài sản và khả năng chúng bị khai thác để tính toán mức rủi ro.",
+      "Thay đổi và cập nhật kế hoạch khi xuất hiện các dạng tấn công mạng mới, tinh vi hơn. (sai)",
+      "Sử dụng các công cụ rà quét mã độc để đảm bảo các tài sản được cấu hình phù hợp.",
+      "Xây dựng một chiến thuật cụ thể để tăng cường an toàn cho các tài sản cần bảo vệ."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.89 (GT tr.26): \"Các bước cần thiết để xây dựng kế hoạch bảo mật gồm: 1. Kiểm kê các tài sản phải bảo vệ; 2. Xác định giá trị từng tài sản và khả năng chúng bị khai thác để tính toán mức rủi ro; 3. Xây dựng một kế hoạch cụ thể để tăng cường an toàn cho các tài sản cần bảo vệ\" [Đề sưu tầm, câu 34]"
+  },
+  {
+    "id": 332,
+    "chapter": "Chương 1",
+    "question": "Chiến lược an ninh thường bỏ qua quá trình phát hiện tội phạm đang diễn ra nếu nó thiếu khâu...",
+    "options": [
+      "phát hiện",
+      "phòng thủ",
+      "răn đe",
+      "ngăn ngừa"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.41 (GT tr.16): \"Nếu chỉ dựa vào phòng thủ hoặc răn đe, chiến lược an ninh thường bỏ qua quá trình phát hiện tội phạm đang diễn ra.\" [Đề sưu tầm, câu 36]"
+  },
+  {
+    "id": 333,
+    "chapter": "Chương 1",
+    "question": "Các vị trí công việc bảo mật gồm...",
+    "options": [
+      "kiến trúc sư bảo mật, trưởng phòng bảo mật, nhân viên bảo mật cơ sở, nhân viên bảo mật nâng cao.",
+      "kiến trúc sư bảo mật, trưởng nhóm bảo mật, nhân viên bảo mật cơ sở, nhân viên bảo mật nâng cao.",
+      "kiến trúc sư bảo mật, trưởng phòng bảo mật, nhân viên bảo mật, nhân viên bảo mật cơ sở.",
+      "kỹ sư bảo mật, trưởng phòng bảo mật, nhân viên bảo mật cơ bản, nhân viên bảo mật cao cấp."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.93–94 (GT tr.27): \"Các vị trí công việc bảo mật gồm: Nhân viên bảo mật (Security officer), Trưởng phòng bảo mật (Chief security officer), Giám đốc bảo mật (Security manager), Kiến trúc sư bảo mật (Security architect), Nhân viên bảo mật cơ sở (Facility security officer)...\" [Đề sưu tầm, câu 40]"
+  },
+  {
+    "id": 334,
+    "chapter": "Chương 1",
+    "question": "Nâng cao nhận thức bảo mật cho nhân viên là một trong các phương pháp hiệu quả để giảm thiểu các dạng tấn công khai thác yếu tố...",
+    "options": [
+      "người viếng thăm",
+      "người dùng phổ thông",
+      "người quản trị",
+      "người dùng"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.104 (GT tr.30): \"Nâng cao nhận thức bảo mật cho nhân viên là một trong các phương pháp hiệu quả để giảm thiểu các dạng tấn công khai thác yếu tố “người dùng” – những người có quyền truy cập các tài nguyên hệ thống\" [Đề sưu tầm, câu 50]"
+  },
+  {
+    "id": 335,
+    "chapter": "Chương 1",
+    "question": "Tên đầy đủ của mô hình tham chiếu OSI cho hệ thống mạng là...",
+    "options": [
+      "Open Systems Interconnection",
+      "Open System Interconnection",
+      "Open Systems Intercomm Reference Model",
+      "Open Systems Interconnection Reference Model"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.7 (GT tr.10): \"OSI (Open Systems Interconnection Reference Model) là mô hình tham chiếu cho kết nối các hệ thống mở do tổ chức ISO và IUT-T khởi xướng\" [Đề sưu tầm, câu 52]"
+  },
+  {
+    "id": 336,
+    "chapter": "Chương 1",
+    "question": "Đâu là các giao thức, dịch vụ thuộc tầng Internet của mô hình TCP/IP?",
+    "options": [
+      "IP, ARP, ICMP, IGMP",
+      "IP, TCP, ICMP, IGMP",
+      "IP, ARP, ICMP, SNMP",
+      "TCP, ARP, ICMP, IGMP"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.20 (GT tr.13–14): \"Các giao thức của tầng mạng: IP ... ICMP (Internet Control Message Protocol), IGMP (Internet Group Management Protocol)\". Ghi chú: slide không liệt kê ARP ở tầng mạng (GT tr.13 xếp ARP vào tầng liên kết dữ liệu), nhưng các phương án khác đều chứa TCP hoặc SNMP (sai tầng) nên A là đáp án phù hợp nhất; giữ đáp án tô vàng. [Đề sưu tầm, câu 55]"
+  },
+  {
+    "id": 337,
+    "chapter": "Chương 1",
+    "question": "Đâu không phải là các thực thể tốt nhất về phòng thủ mạng?",
+    "options": [
+      "Sử dụng tường lửa, Bảo mật ứng dụng, Sao lưu hệ thống.",
+      "Bảo mật môi trường vật lý, Tăng cường an toàn cho hệ điều hành, Cập nhật các bản vá",
+      "Sử dụng mã hóa, Bảo mật ứng dụng, Xây dựng chiến lược bảo mật hệ thống",
+      "Sử dụng mã hóa, Bảo mật ứng dụng, Xây dựng kế hoạch bảo mật hệ thống"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.78 (GT tr.23): \"Các thực tế tốt nhất về phòng thủ mạng gồm: Bảo mật môi trường vật lý, Tăng cường an toàn cho hệ điều hành, Cập nhật các bản vá, ..., Sử dụng phần mềm tường lửa, ..., Sử dụng mã hóa, Bảo mật ứng dụng, Sao lưu hệ thống, ..., Xây dựng kế hoạch bảo mật hệ thống\" – không có \"Xây dựng chiến lược bảo mật hệ thống\". [Đề sưu tầm, câu 58]"
+  },
+  {
+    "id": 338,
+    "chapter": "Chương 1",
+    "question": "Sao lưu (backup) là phương pháp ... để chống lại việc mất mát dữ liệu cố tình hoặc ngẫu nhiên. Sao lưu cần được thực hiện...",
+    "options": [
+      "chủ động / định kỳ, tự động",
+      "chủ động / định kỳ, thủ công",
+      "thụ động / định kỳ",
+      "tự động / chủ động"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.87 (GT tr.25): \"Sao lưu (backup) là phương pháp chủ động để chống lại việc mất mát dữ liệu cố tình hoặc ngẫu nhiên... Sao lưu cần được thực hiện định kỳ tự động\" [Đề sưu tầm, câu 70]"
+  },
+  {
+    "id": 339,
+    "chapter": "Chương 1",
+    "question": "Chức năng mã hoá và giải mã dữ liệu để đảm bảo sự bảo mật trên mạng được thực hiện ở tầng nào trong mô hình OSI?",
+    "options": [
+      "Session",
+      "Presentation",
+      "Network",
+      "Transport"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.13 (GT tr.11): \"Mô hình OSI – 6. Tầng trình diễn... Mã hoá và giải mã dữ liệu để đảm bảo sự bảo mật trên mạng.\" [Đề sưu tầm, câu 71]"
+  },
+  {
+    "id": 340,
+    "chapter": "Chương 1",
+    "question": "Địa chỉ vật lý MAC (Media Access Controller) thuộc về tầng nào trong mô hình OSI?",
+    "options": [
+      "Presentation",
+      "Data Link",
+      "Transport",
+      "Network"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.9 (GT tr.11): \"Mô hình OSI – 2. Tầng liên kết dữ liệu... Sử dụng địa chỉ vật lý như MAC (Media Access Controller), LLC (Logical Link Control)\" [Đề sưu tầm, câu 75]"
+  },
+  {
+    "id": 341,
+    "chapter": "Chương 1",
+    "question": "Các vấn đề có liên quan đến tổ chức, quản lý bảo mật, bao gồm…",
+    "options": [
+      "quản lý chiến lược bảo mật, quản lý chu kỳ bảo mật, bắt buộc thực thi",
+      "quản lý bảo hành bảo mật, quản lý vòng đời bảo mật, bắt buộc thực thi",
+      "quản lý vận hành bảo mật, quản lý qui trình bảo mật, bắt buộc triển khai",
+      "quản lý vận hành bảo mật, quản lý vòng đời bảo mật, bắt buộc thực thi"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.91 (GT tr.26): \"Các vấn đề có liên quan đến tổ chức, quản lý bảo mật: Vai trò và trách nhiệm; Phân tách nhiệm vụ; Quản lý vận hành bảo mật; Quản lý vòng đời bảo mật; Vấn đề nhận thức bảo mật; Bắt buộc thực thi...\" [Đề sưu tầm, câu 79]"
+  },
+  {
+    "id": 342,
+    "chapter": "Chương 1",
+    "question": "Đâu là các giao thức, dịch vụ thuộc tầng Application của mô hình TCP/IP?",
+    "options": [
+      "HTTP, FTP, SNMP, SMTP",
+      "HTTP, FPT, SMNP, SMTP",
+      "HTTP, FTP, SNMP, SNTP",
+      "HTTP, FPT, SMNP, SMTP"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.22 (GT tr.13): \"Bộ giao thức TCP/IP – Tầng ứng dụng... Các giao thức gồm: HTTP, HTTPS, FTP; SMTP, POP, IMAP; DHCP, DNS...\"; SNMP là giao thức tầng ứng dụng (SL C2 tr.4: \"SNMP (162)\"). Các phương án khác viết sai tên giao thức (FPT, SMNP, SNTP). [Đề sưu tầm, câu 84]"
+  },
+  {
+    "id": 343,
+    "chapter": "Chương 1",
+    "question": "Đâu KHÔNG phải là một phương pháp tiếp cận đánh giá rủi ro?",
+    "options": [
+      "Phương pháp phân tích chi tiết rủi ro",
+      "Phương pháp tích hợp",
+      "Phương pháp không chính thức",
+      "Phương pháp đường cơ sở"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.68 (GT tr.21): \"Phương pháp đường cơ sở (Baseline approach); Phương pháp không chính thức (Informal approach); Phương pháp phân tích chi tiết rủi ro (Detailed risk analysis); Phương pháp kết hợp (Combined approach).\" [Đề sưu tầm, câu 89]"
+  },
+  {
+    "id": 344,
+    "chapter": "Chương 1",
+    "question": "Sự kết hợp của đe dọa, khai thác lỗ hổng và chi phí khắc phục hậu quả sự cố do đe dọa và khai thác lỗ hổng gây ra là một...",
+    "options": [
+      "hậu quả",
+      "rủi ro",
+      "nguy cơ",
+      "hiểm họa"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.62 (GT tr.19): \"Rủi ro (Risk) là chi phí khắc phục khi một đe dọa khai thác thành công một lỗ hổng tồn tại trong hệ thống mạng: Mỗi rủi ro là sự kết hợp của đe dọa, khai thác lỗ hổng và chi phí khắc phục...\" [Đề sưu tầm, câu 91]"
+  },
+  {
+    "id": 345,
+    "chapter": "Chương 1",
+    "question": "Đâu là là khâu quan trọng đầu tiên trong bảo mật hệ thống mạng?",
+    "options": [
+      "Sử dụng tường lửa",
+      "Tăng cường an toàn cho hệ điều hành",
+      "Bảo mật môi trường vật lý",
+      "Cập nhật các bản vá"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Tài liệu gốc tô A (Sử dụng tường lửa), nhưng slide ghi \"Bảo mật môi trường vật lý là khâu quan trọng đầu tiên trong bảo mật hệ thống mạng\" nên đáp án là C. SL C1 tr.79 (GT tr.24): \"Bảo mật môi trường vật lý là khâu quan trọng đầu tiên trong bảo mật hệ thống mạng\" [Đề sưu tầm, câu 102]"
+  },
+  {
+    "id": 346,
+    "chapter": "Chương 1",
+    "question": "Đâu là 1 bộ đúng của véc tơ đe dọa, gồm nguồn đe dọa, mối đe dọa và đích đe dọa?",
+    "options": [
+      "Software, Misuse, Email",
+      "Employee, Theft, Computer",
+      "Malware, Misuse, Network",
+      "Cleaning staff, Fraud, Document"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Theo đáp án tài liệu (không tìm thấy trong slide/GT): Slide C1 tr.65 \"Một số mẫu Threat vectors\" (GT Hình 1.9, tr.20) là bảng hình ảnh, không trích được chữ; theo tài liệu, bộ (nguồn – đe dọa – đích) đúng là Cleaning staff – Fraud – Document. [Đề sưu tầm, câu 104]"
+  },
+  {
+    "id": 347,
+    "chapter": "Chương 1",
+    "question": "Đâu là một biện pháp phòng thủ trong chiến lược đảm bảo an ninh?",
+    "options": [
+      "Sử dụng Snort IDS",
+      "Sử dụng camera giám sát",
+      "Sử dụng tường lửa",
+      "Sử dụng cảnh báo xử phạt."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.45 (GT tr.17): \"Mô hình 3D – Các biện pháp phòng thủ: Có thể gồm các thiết bị kiểm soát truy cập, như: tường lửa, các danh sách truy cập router...\" [Đề sưu tầm, câu 110]"
+  },
+  {
+    "id": 348,
+    "chapter": "Chương 1",
+    "question": "Đâu KHÔNG PHẢI là tên viết tắt tiếng Anh đúng của Đội phản ứng sự cố an toàn thông tin?",
+    "options": [
+      "SRT",
+      "CIRT",
+      "SIRT",
+      "IRT"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.95 (GT tr.27): \"Đội phản ứng sự cố ATTT có thể được gọi với các tên: Đội phản ứng bảo mật (SRT - Security Response Team); Đội phản ứng sự cố máy tính (CIRT - Computer Incident Response Team); Đội phản ứng sự cố (IRT - Incident Response Team)\" [Đề sưu tầm, câu 115]"
+  },
+  {
+    "id": 349,
+    "chapter": "Chương 1",
+    "question": "Đâu không phải là một yêu cầu bổ sung đảm bảo an toàn mạng?",
+    "options": [
+      "Completeness",
+      "Authenticity",
+      "Consistency",
+      "Accuracy"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.35 (GT tr.15): \"Các yêu cầu bổ sung đảm bảo an toàn mạng gồm: Accuracy; Awareness; Non-repudiation; Completeness; Response; Consistency...\" (Authenticity là yêu cầu cơ bản, SL C1 tr.29) [Đề sưu tầm, câu 116]"
+  },
+  {
+    "id": 350,
+    "chapter": "Chương 1",
+    "question": "Chiến thuật bảo mật (Security tactic) là các ... hàng ngày của các cá nhân và ... được sử dụng để đảm bảo an toàn cho các tài sản.",
+    "options": [
+      "hoạt động / công nghệ",
+      "hành động / công nghệ",
+      "hành động / qui trình",
+      "hoạt động / qui trình"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.55 (GT tr.19): \"Chiến thuật bảo mật (Security tactic) là các hoạt động hàng ngày của các cá nhân và công nghệ được sử dụng để đảm bảo an toàn cho các tài sản\" [Đề sưu tầm, câu 117]"
+  },
+  {
+    "id": 351,
+    "chapter": "Chương 1",
+    "question": "Chiến lược bảo mật (Security strategy) bao gồm các thành phần ... để tạo ra một kế hoạch hoàn chỉnh cho Phòng thủ, Răn đe và Phát hiện.",
+    "options": [
+      "cấu trúc và chính sách",
+      "cấu trúc và chức năng",
+      "kiến trúc và chức năng",
+      "kiến trúc và chính sách"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.55 (GT tr.19): \"Chiến lược bảo mật (Security strategy) bao gồm các thành phần kiến trúc và chính sách để tạo ra một kế hoạch hoàn chỉnh cho Phòng thủ, Răn đe và Phát hiện\" [Đề sưu tầm, câu 124]"
+  },
+  {
+    "id": 352,
+    "chapter": "Chương 1",
+    "question": "Mô hình phòng thủ củ hành gồm nhiều lớp bảo vệ, khắc phục được vấn đề bảo vệ ... khi lớp bảo mật ... bị phá vỡ.",
+    "options": [
+      "bên trong / bên ngoài",
+      "dự phòng / ngoại vi",
+      "bên ngoài / bên trong",
+      "ngoại vi / dự phòng"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.77 (GT tr.23): \"Mô hình Onion khắc phục được vấn đề bảo vệ dự phòng khi lớp bảo mật ngoại vi bị phá vỡ\" [Đề sưu tầm, câu 126]"
+  },
+  {
+    "id": 353,
+    "chapter": "Chương 1",
+    "question": "Mô hình phòng thủ nhiều lớp còn được gọi là mô hình…",
+    "options": [
+      "Bảo mật 3 chữ D",
+      "Lollipop",
+      "Củ hành",
+      "Chiều sâu"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.76 (GT tr.23): \"Mô hình Onion là mô hình phòng thủ nhiều lớp, còn được gọi là Phòng thủ theo chiều sâu (Defense in depth)\". Ghi chú: slide dùng cụm \"còn được gọi là\" cho \"Phòng thủ theo chiều sâu\" nên D cũng có thể đúng; nhưng tên mô hình là Onion (củ hành) nên giữ đáp án tô vàng; câu hỏi mơ hồ. [Đề sưu tầm, câu 127]"
+  },
+  {
+    "id": 354,
+    "chapter": "Chương 1",
+    "question": "Đâu là tên đúng của một mô hình phòng thủ?",
+    "options": [
+      "Lollipop",
+      "Lolliti",
+      "Lollita",
+      "Lollipot"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.71 (GT tr.22): \"Các mô hình phòng thủ: Mô hình Lollipop (kẹo mút); Mô hình Onion (củ hành)\" [Đề sưu tầm, câu 129]"
+  },
+  {
+    "id": 355,
+    "chapter": "Chương 1",
+    "question": "Đâu KHÔNG PHẢI là các thực tế tốt nhất về phòng thủ mạng?",
+    "options": [
+      "Bảo mật môi trường vật lý, Tăng cường an toàn cho hệ điều hành, Cập nhật các bản vá.",
+      "sử dụng tường lửa, Bảo mật ứng dụng, Sao lưu hệ thống.",
+      "Sử dụng mã hóa, Bảo mật ứng dụng, Xây dựng chiến lược bảo mật hệ thống.",
+      "Sử dụng mã hóa, Bảo mật ứng dụng, Xây dựng kế hoạch bảo mật hệ thống."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.78 (GT tr.23): \"Các thực tế tốt nhất về phòng thủ mạng gồm: Bảo mật môi trường vật lý; Tăng cường an toàn cho hệ điều hành; Cập nhật các bản vá; ... Sử dụng mã hóa; Bảo mật ứng dụng; Sao lưu hệ thống; ... Xây dựng kế hoạch bảo mật hệ thống.\" Slide ghi \"kế hoạch\", không phải \"chiến lược\". [Đề sưu tầm, câu 135]"
+  },
+  {
+    "id": 356,
+    "chapter": "Chương 1",
+    "question": "Tầng ứng dụng trong mô hình TCP/IP tương đương với những tầng nào trong mô hình OSI?",
+    "options": [
+      "Session, Network, Application",
+      "Transport, Presentation, Application",
+      "Session, Presentation, Application",
+      "Session, Presentation, Transport"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "GT tr.12 (không tìm thấy dạng chữ trên slide): \"tầng Application của mô hình TCP/IP tương ứng với 3 tầng Session, Presentation và Application của mô hình OSI.\" [Đề sưu tầm, câu 137]"
+  },
+  {
+    "id": 357,
+    "chapter": "Chương 1",
+    "question": "Tại sao cần thay đổi và cập nhật kế hoạch bảo mật hệ thống?",
+    "options": [
+      "Do xuất hiện các sự cố bảo mật và rủi ro mới.",
+      "Do xuất hiện các dạng tấn công mạng mới, tinh vi hơn.",
+      "Do kế hoạch hiện tại không còn phù hợp.",
+      "Do xuất hiện các công nghệ bảo mật mới tiên tiến, hiệu quả hơn."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.90 (GT tr.26): \"7. Thay đổi và cập nhật kế hoạch khi xuất hiện các sự cố bảo mật và rủi ro mới.\" [Đề sưu tầm, câu 142]"
+  },
+  {
+    "id": 358,
+    "chapter": "Chương 1",
+    "question": "Các biện pháp phòng thủ làm giảm khả năng xâm nhập thành công các tài sản có giá trị, do đó làm giảm rủi ro và có khả năng",
+    "options": [
+      "Các sự cố có thể tránh được",
+      "Các sự cố không tránh được",
+      "Các sự cố tiềm tàng",
+      "Các sự cố nghiêm trọng"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Tài liệu gốc tô A, nhưng slide ghi \"các sự cố không tránh được\" nên đáp án là B. SL C1 tr.39 (GT tr.16): \"Các biện pháp phòng thủ làm giảm khả năng xâm nhập thành công các tài sản có giá trị, do đó làm giảm rủi ro và có khả năng tiết kiệm chi phí cho các sự cố không tránh được.\" [Đề sưu tầm, câu 146]"
+  },
+  {
+    "id": 359,
+    "chapter": "Chương 1",
+    "question": "Đâu là các tầng đúng của mô hình tham chiếu OSI?",
+    "options": [
+      "network transport, section , presentation.",
+      "networking, transport, section, presentation,",
+      "network, transport, session, present",
+      "network, transport, session, presentation."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.7 (GT tr.10): \"Các tầng: Physical (Vật lý), Data Link (Liên kết dữ liệu), Network (Mạng), Transport (Giao vận), Session (Phiên), Presentation (Trình diễn), Application (Ứng dụng).\" [Đề sưu tầm, câu 156]"
+  },
+  {
+    "id": 360,
+    "chapter": "Chương 1",
+    "question": "Các biện pháp phát hiện trong mô hình bảo mật 3 chữ D không bao gồm.",
+    "options": [
+      "báo cáo tổng hợp hằng ngày.",
+      "sử dụng NIDS.",
+      "sử dụng HIDS.",
+      "ghi log các hoạt động trong các hệ thống."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.47 (GT tr.17): \"Ghi log các hoạt động trong các hệ thống; Sử dụng HIDS/NIDS; Báo cáo tổng hợp được duyệt hàng ngày bởi nhân sự có chuyên môn...\" Phương án A bỏ mất ý \"được duyệt ... bởi nhân sự có chuyên môn\" nên là phương án sai. [Đề sưu tầm, câu 158]"
+  },
+  {
+    "id": 361,
+    "chapter": "Chương 1",
+    "question": "Đâu không phải là một kĩ thuật có thể sử dụng để đảm bảo tính toàn vẹn dữ liệu?",
+    "options": [
+      "hàm băm",
+      "các ràng buộc.",
+      "Mã hóa.",
+      "Chữ kí số."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.32 (GT tr.14): \"Tính toàn vẹn đảm bảo rằng dữ liệu / hệ thống / mạng chỉ có thể được chỉnh sửa bởi người dùng có thẩm quyền. Sử dụng hàm băm; Sử dụng chữ ký số; Sử dụng các ràng buộc.\" [Đề sưu tầm, câu 159]"
+  },
+  {
+    "id": 362,
+    "chapter": "Chương 1",
+    "question": "Đâu kHÔNG phải là một công việc mà phân tích rủi ro cần thực hiện",
+    "options": [
+      "Phân loại các tài sản cần được bảo vệ",
+      "Lựa chọn các kiểm soát phòng thủ, răn đe và phát hiện",
+      "Lựa chọn và xếp trật tự thực thi các biện pháp bảo vệ",
+      "Liệt kê các rủi ro cần tránh"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.67 (GT tr.21): \"Phân tích rủi ro cần thực hiện: Phân tích và phân loại các tài sản cần được bảo vệ; Các rủi ro cần tránh; Lựa chọn và xếp trật tự thực thi các biện pháp bảo vệ; Cung cấp phương tiện đo lường hiệu quả...\" [Đề sưu tầm, câu 162]"
+  },
+  {
+    "id": 363,
+    "chapter": "Chương 1",
+    "question": "Đâu là phương thức cần triển khai đầu tiên của của mô hình bảo mật 3 chữ D?",
+    "options": [
+      "Phòng thủ",
+      "Răn đe",
+      "Phát hiện",
+      "Ngăn ngừa"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.39 (GT tr.16): \"Defense (Phòng thủ) là phương thức đầu tiên của chiến lược an ninh và cần đi trước bất kỳ nỗ lực bảo vệ nào khác\" [Đề sưu tầm, câu 166]"
+  },
+  {
+    "id": 364,
+    "chapter": "Chương 1",
+    "question": "Đâu KHÔNG PHẢI là dạng sự cố, hoặc công việc mà Đội phản ứng sự cố của đơn vị có thể xử lý / thực hiện?",
+    "options": [
+      "Điều tra các hoạt động bất hợp pháp trên không gian mạng.",
+      "Xâm nhập thù địch vào mạng bởi những người không được ủy quyền.",
+      "Điều tra nhân sự về truy cập trái phép hoặc vi phạm quy định sử dụng.",
+      "Điều tra, thu thập bằng chứng theo lệnh của tòa án."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.96 (GT tr.28): \"Xâm nhập thù địch vào mạng bởi những người không được ủy quyền; ... Điều tra nhân sự về truy cập trái phép hoặc vi phạm qui định sử dụng; ... Điều tra, thu thập bằng chứng theo lệnh của tòa án; Các hoạt động bất hợp pháp như vi phạm bản quyền phần mềm.\" Slide không có \"Điều tra các hoạt động bất hợp pháp trên không gian mạng\", nên giữ đáp án tô vàng (câu hơi mơ hồ). [Đề sưu tầm, câu 171]"
+  },
+  {
+    "id": 365,
+    "chapter": "Chương 1",
+    "question": "Địa chỉ logic như IP (Internet Address) thuộc về tầng nào trong mô hình OSI?",
+    "options": [
+      "Transport",
+      "Network",
+      "Session",
+      "Data Link"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.10 (GT tr.11): \"Tầng mạng thực hiện chức năng định tuyến; ... Sử dụng địa chỉ logic (VD địa chỉ IP).\" [Đề sưu tầm, câu 174]"
+  },
+  {
+    "id": 366,
+    "chapter": "Chương 1",
+    "question": "Đâu KHÔNG phải là một yêu cầu cơ bản đảm bảo an toàn mạng?",
+    "options": [
+      "Tính bảo mật",
+      "Tính sẵn dùng",
+      "Tính xác thực",
+      "Tính toàn vẹn"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.29 (GT tr.14): \"Các yêu cầu cơ bản đảm bảo an toàn mạng gồm: Tính bí mật (Confidentiality); Tính toàn vẹn (Integrity); Tính sẵn dùng (Availability); Tính xác thực (Authenticity); Tính truy vết được (Accountability).\" Slide ghi \"Tính bí mật\", không phải \"Tính bảo mật\". [Đề sưu tầm, câu 177]"
+  },
+  {
+    "id": 367,
+    "chapter": "Chương 1",
+    "question": "Đâu là thứ tự đúng từ cao đến thấp của mức độ phổ biến của các đe dọa?",
+    "options": [
+      "Malware, Phishing, Botnets, DoS",
+      "Malware, Phishing, DoS, Botnets",
+      "Malware, Botnets, Phishing, DoS",
+      "Phishing, Malware, Botnets, DoS"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Theo đáp án tài liệu (không tìm thấy trong slide/GT): SL C1 tr.66 \"Mức độ phổ biến của các đe dọa\" (GT tr.21, Hình 1.10) chỉ là hình, không trích được chữ. Thứ tự theo tài liệu: Malware, Phishing, Botnets, DoS. [Đề sưu tầm, câu 183]"
+  },
+  {
+    "id": 368,
+    "chapter": "Chương 1",
+    "question": "Công thức chung tính rủi ro là...",
+    "options": [
+      "Rủi ro = Xác xuất xuất hiện (Đe dọa + Khai thác lỗ hổng) x Chi phí khắc phục tài sản hư hại.",
+      "Rủi ro = (Xác xuất xuất hiện Đe dọa + Lỗ hổng) x Chi phí khắc phục tài sản hư hại.",
+      "Rủi ro = Xác xuất xuất hiện (Đe dọa + Lỗ hổng) x Chi phí khắc phục tài sản hư hại.",
+      "Rủi ro = (Xác xuất xuất hiện Đe dọa + Khai thác lỗ hổng) x Chi phí khắc phục tài sản hư hại."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.69 (GT tr.21-22): \"Công thức chung tính rủi ro: Rủi ro = Xác xuất xuất hiện(Đe dọa + Khai thác lỗ hổng) x Chi phí khắc phục tài sản hư hại.\" GT: \"R = P(T, E_V) x Cost(Asset)\". Phương án A khớp nguyên văn slide. D đặt sai dấu ngoặc, còn B và C thay \"Khai thác lỗ hổng\" bằng \"Lỗ hổng\". [Đề sưu tầm, câu 185]"
+  },
+  {
+    "id": 369,
+    "chapter": "Chương 1",
+    "question": "Xây dựng kế hoạch bảo mật hệ thống là một trong các phần việc quan trọng của một … bảo mật hệ thống mạng",
+    "options": [
+      "Chính sách",
+      "Kiến trúc",
+      "Chiến thuật",
+      "Chiến lược"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C1 tr.89 (GT tr.26): \"Xây dựng kế hoạch bảo mật hệ thống là một trong các phần việc quan trọng của một chiến lược bảo mật.\" [Đề sưu tầm, câu 188]"
+  },
+  {
+    "id": 370,
+    "chapter": "Chương 2",
+    "question": "Đâu là thứ tự đúng của các lỗ hổng bảo mật web trong Top 10 OWASP 2021?",
+    "options": [
+      "Injection, Cryptographic failures, Insecure design, Security misconfiguration",
+      "Cryptographic failures, Injection, Insecure design, Security misconfiguration",
+      "Injection, Insecure design, Cryptographic failures, Security misconfiguration",
+      "Injection, Insecure design, Security misconfiguration, Cryptographic failures"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.16 (GT tr.35): \"Top 10 OSWAP 2021 vs 2017\" (bảng dạng hình trên slide; GT chỉ dẫn tới owasp.org/www-project-top-ten). Theo OWASP Top 10 2021: A01 Broken Access Control, A02 Cryptographic Failures, A03 Injection, A04 Insecure Design, A05 Security Misconfiguration. [Đề sưu tầm, câu 1]"
+  },
+  {
+    "id": 371,
+    "chapter": "Chương 2",
+    "question": "Đâu là một dạng tấn công điển hình vào giao thức ARP",
+    "options": [
+      "Spoofing",
+      "Poisoning",
+      "Caching",
+      "Flooding"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.112 (GT tr.61): \"Tấn công ARP spoofing, ARP cache poisoning, hoặc ARP poison routing là kỹ thuật tấn công trong đó tin tặc gửi 1 thông điệp ARP giả mạo đến mạng LAN\". Ghi chú: \"poisoning\" là tên gọi khác của cùng kỹ thuật; tiêu đề slide dùng \"ARP Spoofing\". [Đề sưu tầm, câu 2]"
+  },
+  {
+    "id": 372,
+    "chapter": "Chương 2",
+    "question": "Đâu là một dạng lỗ hổng HTTP / web gây rò rỉ dữ liệu?",
+    "options": [
+      "Cấu hình website hoặc các thành phần theo hướng dẫn.",
+      "Rò rỉ do loại bỏ các nội dung nội bộ khỏi các nội dung công cộng.",
+      "Giao thức HTTPS vận chuyển dữ liệu ở dạng mã hóa, nhưng vẫn có thể bị dễ dàng nghe lén, đánh cắp thông tin nhạy cảm như tài khoản, thẻ tín dụng…",
+      "Rò rỉ do không loại bỏ các nội dung nội bộ khỏi các nội dung công cộng."
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Tài liệu gốc tô B, nhưng slide ghi \"Rò rỉ do không loại bỏ các nội dung nội bộ khỏi các nội dung công cộng\" nên đáp án là D. SL C2 tr.18 (GT tr.35): \"Ngoài ra, còn có một số dạng gây rò rỉ liên quan đến ứng dụng web: Rò rỉ do không loại bỏ các nội dung nội bộ khỏi các nội dung công cộng; Cấu hình website hoặc các thành phần không an toàn; ...\" [Đề sưu tầm, câu 8]"
+  },
+  {
+    "id": 373,
+    "chapter": "Chương 2",
+    "question": "HTTP host header giúp nhận dạng thành phần trên ... mà ... giao tiếp.",
+    "options": [
+      "proxy / máy chủ",
+      "máy chủ / máy khách",
+      "proxy / máy khách",
+      "máy khách / máy chủ"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.22 (GT tr.36): \"HTTP host header giúp nhận dạng thành phần trên máy chủ mà máy khách giao tiếp.\" [Đề sưu tầm, câu 15]"
+  },
+  {
+    "id": 374,
+    "chapter": "Chương 2",
+    "question": "Đâu KHÔNG PHẢI là một biện pháp phòng chống tấn công đường hầm DNS?",
+    "options": [
+      "Phân tích payload",
+      "Sử dụng IDS",
+      "Sử dụng tường lửa",
+      "Phát hiện bất thường"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.65 (GT tr.47): \"Các biện pháp phòng chống tấn công đường hầm DNS: Phát hiện bất thường, Phân tích payload, Giới hạn tần suất truy vấn từ mỗi host, Sử dụng IDS, Sử dụng các công cụ giám sát DNS\" – không có tường lửa (GT: dữ liệu đường hầm DNS \"có thể dễ dàng vượt qua tường lửa\"). [Đề sưu tầm, câu 19]"
+  },
+  {
+    "id": 375,
+    "chapter": "Chương 2",
+    "question": "Kỹ thuật gây ngập lụt các gói tin mở kết nối TCP bằng cách khai thác điểm yếu trong thủ tục bắt tay 3 bước khi thiết lập kết nối cho phiên truyền thông TCP/IP là ...",
+    "options": [
+      "TCP SYN flood",
+      "TCP land attack",
+      "TCP sequence attack",
+      "TCP port scanning"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.84 (GT tr.52): \"SYN floods là kỹ thuật gây ngập lụt các gói tin mở kết nối TCP ... SYN floods khai thác điểm yếu trong thủ tục bắt tay 3 bước khi thiết lập kết nối cho phiên truyền thông TCP/IP.\" [Đề sưu tầm, câu 25]"
+  },
+  {
+    "id": 376,
+    "chapter": "Chương 2",
+    "question": "Tấn công giả mạo ARP được sử dụng phổ biến để thực hiện dạng tấn công nào sau đây?",
+    "options": [
+      "đầu độc cache",
+      "gây ngập lụt",
+      "chặn bắt",
+      "người đứng giữa"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.112 (GT tr.62): \"cuộc tấn công này được sử dụng như một sự mở đầu cho các cuộc tấn công khác, chẳng hạn như tấn công từ chối dịch vụ, tấn công người đứng giữa, hoặc tấn công chiếm quyền điều khiển phiên\" [Đề sưu tầm, câu 28]"
+  },
+  {
+    "id": 377,
+    "chapter": "Chương 2",
+    "question": "Dạng tấn công DoS trong đó tin tặc gửi gói tin giả mạo có địa chỉ và đích đều là địa chỉ của máy nạn nhân trên cùng một cổng là...",
+    "options": [
+      "TCP port scanning",
+      "TCP land attack",
+      "TCP SYN flood",
+      "TCP sequence attack"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.89 (GT tr.54): \"TCP land attack là dạng tấn công DoS trong đó tin tặc gửi gói tin giả mạo có địa chỉ và đích đều là địa chỉ của máy nạn nhân trên cùng một cổng\" [Đề sưu tầm, câu 29]"
+  },
+  {
+    "id": 378,
+    "chapter": "Chương 2",
+    "question": "Một người dùng sử dụng một máy chủ A gửi một email đến hộp thư trên máy chủ B của người nhận. Người nhận sau đó truy cập vào hộp thư của mình trên máy chủ B để tải email về máy cá nhân. Những giao thức nào có thể lần lượt được sử dụng cho quá trình trên?",
+    "options": [
+      "POP3, SMTP",
+      "SMTP, SMTP",
+      "SMTP, POP3",
+      "IMAP, SMTP"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "GT tr.42 (SL C2 tr.40–41, mô hình hệ thống email): \"Sender’s Mail Server ... gửi email đến máy chủ email của người nhận sử dụng giao thức SMTP ... Receiver: Người nhận, hoặc máy khách email, có nhiệm vụ tải email từ hộp thư của người dùng trên máy chủ SMTP sử dụng giao thức IMAP, hoặc POP3.\" [Đề sưu tầm, câu 32]"
+  },
+  {
+    "id": 379,
+    "chapter": "Chương 2",
+    "question": "Giao thức được các thiết bị mạng như router dùng để gửi đi các thông báo lỗi chỉ ra một dịch vụ có tồn tại hay không, hoặc một địa chỉ host hay router có tồn tại hay không là...",
+    "options": [
+      "UDP",
+      "IP",
+      "TCP",
+      "ICMP"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.104 (GT tr.59): \"ICMP (Internet Control Message Protocol) được các thiết bị mạng như router dùng để gửi đi các thông báo lỗi chỉ ra một dịch vụ có tồn tại hay không, hoặc một địa chỉ host hay router có tồn tại hay không\" [Đề sưu tầm, câu 39]"
+  },
+  {
+    "id": 380,
+    "chapter": "Chương 2",
+    "question": "Các cổng chuẩn vận hành của giao thức truyền (gửi/nhận) email trên mạng máy tính / Internet gồm TCP…",
+    "options": [
+      "21, 465 và 587",
+      "25, 465 và 587",
+      "25, 456 và 587",
+      "25, 465 và 578"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.40 (GT tr.41): \"SMTP (Simple Mail Transfer Protocol) là giao thức truyền (gửi/nhận) email trên mạng máy tính / Internet; SMTP hoạt động trên các cổng chuẩn 25 (không bảo mật) và cổng 587 hoăc 465 (có bảo mật)\" [Đề sưu tầm, câu 41]"
+  },
+  {
+    "id": 381,
+    "chapter": "Chương 2",
+    "question": "Đâu KHÔNG PHẢI là một dạng tấn công phổ biến vào bộ chuyển mạch (switch)?",
+    "options": [
+      "DHCP Server Spoofing",
+      "ARP Spoofing",
+      "MAC cache poisoning",
+      "MAC flooding"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.138 (GT tr.66): \"Các dạng tấn công phổ biến vào switch: ARP Spoofing, DHCP Server Spoofing, MAC flooding/CAM table overflow, MAC Spoofing\" – không có MAC cache poisoning. [Đề sưu tầm, câu 44]"
+  },
+  {
+    "id": 382,
+    "chapter": "Chương 2",
+    "question": "Để tìm thông tin máy chủ tên miền có thẩm quyền của ptit.edu.vn, câu truy vấn DNS sẽ là...",
+    "options": [
+      "ptit.edu.vn, type=NS, class=IN",
+      "ptit.edu.vn, type=A, class=OUT",
+      "ptit.edu.vn, type=MX, class=IN",
+      "ptit.edu.vn, type=SOA, class=IN"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "GT tr.46 (SL C2 tr.54, 57): \"NS (bản ghi máy chủ tên miền)\"; truy vấn DNS gồm tên miền, kiểu bản ghi (type=NS để hỏi máy chủ tên miền có thẩm quyền) và lớp IN (Internet). [Đề sưu tầm, câu 49]"
+  },
+  {
+    "id": 383,
+    "chapter": "Chương 2",
+    "question": "Giao thức truyền file an toàn SFTP có tên tiếng Anh đầy đủ là...",
+    "options": [
+      "SSH File Transfer Protocol",
+      "FTP over HTTPS",
+      "FTP over SSL/TLS",
+      "Secure File Transfer Protocol"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.39 (GT tr.41): \"Nên sử dụng: FTP over SSL/TLS (FTPS), FTP over HTTPS, SSH file transfer protocol (SFTP).\" [Đề sưu tầm, câu 51]"
+  },
+  {
+    "id": 384,
+    "chapter": "Chương 2",
+    "question": "Trong dữ liệu file Zone của tên miền, các bản ghi chứa thông tin máy chủ tên miền có thẩm quyền thuộc dạng … và các bản ghi chứa thông tin máy chủ email của miền thuộc dạng …",
+    "options": [
+      "SRV / NS",
+      "A / MX",
+      "NS / MX",
+      "MX / NS"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "GT tr.46 (SL C2 tr.57 \"Zone file của tên miền\", dạng hình): \"NS (bản ghi máy chủ tên miền), MX (bản ghi máy chủ email)\" [Đề sưu tầm, câu 54]"
+  },
+  {
+    "id": 385,
+    "chapter": "Chương 2",
+    "question": "Dạng tấn công nhằm dự đoán số thứ tự được sử dụng để xác định các gói trong kết nối TCP là...",
+    "options": [
+      "TCP land attack",
+      "TCP SYN flood",
+      "TCP sequence number generation",
+      "TCP sequence number prediction"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.91 (GT tr.54): \"Tấn công dự đoán số trình tự gói TCP (TCP sequence number prediction) là một nỗ lực nhằm dự đoán số thứ tự được sử dụng để xác định các gói trong kết nối TCP\" [Đề sưu tầm, câu 62]"
+  },
+  {
+    "id": 386,
+    "chapter": "Chương 2",
+    "question": "Giao thức truyền thông được sử dụng để chuyển địa chỉ từ tầng mạng sang tầng liên kết dữ liệu trong mô hình OSI là...",
+    "options": [
+      "NAT",
+      "ICMP",
+      "ARP",
+      "DHCP"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.109 (GT tr.60): \"ARP (Address Resolution Protocol - Giao thức phân giải địa chỉ) là một giao thức truyền thông được sử dụng để chuyển địa chỉ từ tầng mạng (Network) sang tầng liên kết dữ liệu (Data link) theo mô hình OSI\" [Đề sưu tầm, câu 63]"
+  },
+  {
+    "id": 387,
+    "chapter": "Chương 2",
+    "question": "ICMP header gồm các thành phần…",
+    "options": [
+      "Type, code, hashing",
+      "Type, code, checksum",
+      "Type, flags, checksum",
+      "Type, coding, checksum"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Theo đáp án tài liệu (không tìm thấy trong slide/GT): Slide C2 tr.105 (\"Định dạng gói tin ICMP\") chỉ có hình; header ICMP gồm Type (8 bit), Code (8 bit) và Checksum (16 bit). [Đề sưu tầm, câu 64]"
+  },
+  {
+    "id": 388,
+    "chapter": "Chương 2",
+    "question": "Đâu KHÔNG PHẢI là một mục đích của tấn công đường hầm DNS?",
+    "options": [
+      "Thực hiện tấn công gây ngập lụt máy chủ DNS.",
+      "Thiết lập kênh chỉ huy và kiểm soát cho mạng botnet.",
+      "Trích xuất/đánh cắp dữ liệu nhạy cảm từ hệ thống nạn nhân.",
+      "Tạo đường hầm truyền thông IP trên DNS hỗ trợ cho việc phát tán các loại mã độc."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.64 (GT tr.47): \"Mục đích của tấn công đường hầm DNS: Trích xuất/đánh cắp dữ liệu nhạy cảm từ hệ thống nạn nhân; Thiết lập kênh chỉ huy và kiểm soát (Command and control (C2)) cho mạng botnet; Tạo đường hầm truyền thông IP trên DNS (IP-over-DNS tunneling) hỗ trợ cho việc phát tán các loại mã độc.\" [Đề sưu tầm, câu 69]"
+  },
+  {
+    "id": 389,
+    "chapter": "Chương 2",
+    "question": "Đâu là một biện pháp phòng chống tấn công TCP SYN flood?",
+    "options": [
+      "Sử dụng IDS",
+      "Phát hiện bất thường",
+      "Phân tích payload",
+      "Sử dụng tường lửa"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.88 (GT tr.54): \"TCP SYN flood attack – Phòng chống: ... Sử dụng Firewalls và Proxies: Có khả năng nhận dạng các địa chỉ IP nguồn là địa chỉ không có thực\" [Đề sưu tầm, câu 73]"
+  },
+  {
+    "id": 390,
+    "chapter": "Chương 2",
+    "question": "Tấn công ... liên quan đến việc gửi một lượng rất lớn truy vấn các tên miền không tồn tại đến hệ thống DNS và việc này làm giảm hiệu năng hoặc quá tải máy chủ DNS.",
+    "options": [
+      "DNS Flooding",
+      "DNS Reflection",
+      "DDoS",
+      "NXDOMAIN"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.77 (GT tr.50): \"Tấn công NXDOMAIN liên quan đến việc gửi một lượng rất lớn truy vấn DNS với các tên miền không tồn tại --> làm giảm hiệu năng hoặc quá tải máy chủ DNS.\" [Đề sưu tầm, câu 81]"
+  },
+  {
+    "id": 391,
+    "chapter": "Chương 2",
+    "question": "Đâu là một bản ghi mô tả máy chủ email cho tên miền ptit.edu.vn?",
+    "options": [
+      "ptit.edu.vn MX preference = 1, mail exchanger = ptit-edu-vn.mail.eo.outlook.com",
+      "ptit.edu.vn A preference = 1, mail exchanger = ptit-edu-vn.mail.eo.outlook.com",
+      "ptit.edu.vn PTR preference = 1, mail exchanger = ptit-edu-vn.mail.eo.outlook.com",
+      "ptit.edu.vn XM preference = 1, mail exchanger = ptit-edu-vn.mail.eo.outlook.com"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.40 (GT tr.41): \"Máy chủ email cần 1 bản ghi MX (Mail eXchange) trên hệ thống tên miền: gmail.com MX preference = 5, mail exchanger = gmail-smtp-in.l.google.com\" [Đề sưu tầm, câu 85]"
+  },
+  {
+    "id": 392,
+    "chapter": "Chương 2",
+    "question": "Đâu là một dạng tấn công khuếch đại DNS",
+    "options": [
+      "DNS Mirroring",
+      "DNS Sproofing",
+      "DNS Flooding",
+      "DNS Replection"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.66 (GT tr.47): \"Các dạng tấn công khuếch đại DNS: DNS Amplification; DNS Reflection.\" (Tài liệu gốc viết sai chính tả \"Replection\" = Reflection.) [Đề sưu tầm, câu 86]"
+  },
+  {
+    "id": 393,
+    "chapter": "Chương 2",
+    "question": "OSPF là giao thức định tuyến dạng ... cho tìm đường đi tốt nhất giữa router nguồn và router đích sử dụng thuật toán đường đi ngắn nhất.",
+    "options": [
+      "link state",
+      "path vector",
+      "hybrid",
+      "distance vector"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.125 (GT tr.64): \"OSPF (Open Shortest Path First) là giao thức định tuyến dạng link-state; OSPF tìm đường đi tốt nhất giữa router nguồn và router đích sử dụng thuật toán đường đi ngắn nhất (thuật toán Dijkstra).\" [Đề sưu tầm, câu 96]"
+  },
+  {
+    "id": 394,
+    "chapter": "Chương 2",
+    "question": "Đâu KHÔNG PHẢI là một dạng tấn công wifi spoofing?",
+    "options": [
+      "Data replay",
+      "Packet replay",
+      "Authentication replay",
+      "Frame spoofing"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.147: \"Spoofing attacks: MAC address spoofing; Frame spoofing; IP spoofing; Data replay; Authentication replay\" [Đề sưu tầm, câu 97]"
+  },
+  {
+    "id": 395,
+    "chapter": "Chương 2",
+    "question": "Đâu là các dạng tấn công khai thác HTTP host header?",
+    "options": [
+      "Password reset poisoning, Web cache poisoning, Virtual brute-forcing",
+      "Password reset, Web cache poisoning, Virtual host brute-forcing",
+      "Password reset poisoning, Web cache poisoning, Virtual host brute-forcing",
+      "Password reset poisoning, Web cache, Virtual host brute-forcing"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.23 (GT tr.36): \"Các dạng khai thác HTTP host header: Password reset poisoning; Web cache poisoning; Bỏ qua khâu xác thực; Virtual host brute-forcing; Routing-based SSRF...\" [Đề sưu tầm, câu 100]"
+  },
+  {
+    "id": 396,
+    "chapter": "Chương 2",
+    "question": "Trong cấu trúc tên miền của www.google.com, thành phần nào là domain-name?",
+    "options": [
+      "com",
+      "www.google.com",
+      "google",
+      "google.com"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "GT tr.44: \"Hình 2.18 minh hoạ các thành phần của 1 địa chỉ URL, http://www.google.com, trong đó ‘com’ là tên miền ở mức cao nhất (Top level domain – TLD), ‘google’ là tên miền (domain name), ‘www’ là tên miền con (subdomain)\" [Đề sưu tầm, câu 103]"
+  },
+  {
+    "id": 397,
+    "chapter": "Chương 2",
+    "question": "Đâu là một dạng tấn công điển hình vào giao thức DHCP?",
+    "options": [
+      "Starvation",
+      "Poisoning",
+      "Caching",
+      "Flooding"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.101 (GT tr.57): \"Các dạng tấn công vào DHCP: DHCP Starvation attack; DHCP spoofing attack\" [Đề sưu tầm, câu 105]"
+  },
+  {
+    "id": 398,
+    "chapter": "Chương 2",
+    "question": "Để tìm thông tin máy chủ email của tên miền ptit.edu.vn, câu truy vấn DNS sẽ là...",
+    "options": [
+      "ptit.edu.vn, type=PTR, class=OUT",
+      "ptit.edu.vn, type=MX, class=IN",
+      "ptit.edu.vn, type=NS, class=IN",
+      "ptit.edu.vn, type=SOA, class=IN"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Theo đáp án tài liệu (không tìm thấy trong slide/GT): Máy chủ email được mô tả bằng bản ghi MX (SL C2 tr.40: \"Máy chủ email cần 1 bản ghi MX (Mail eXchange) trên hệ thống tên miền\"), lớp Internet là IN; không tìm thấy mẫu truy vấn \"type=..., class=...\" trong slide/GT. [Đề sưu tầm, câu 118]"
+  },
+  {
+    "id": 399,
+    "chapter": "Chương 2",
+    "question": "TCP SYN flood gây cạn kiệt tài nguyên máy chủ và tài nguyên bị cạn kiệt là...",
+    "options": [
+      "bộ nhớ hệ thống",
+      "CPU của máy chủ",
+      "bộ nhớ bảng kết nối",
+      "bộ nhớ cache"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.85 (GT tr.53): \"Tấn công SYN Flood làm cạn kiệt tài nguyên bộ nhớ Bảng kết nối của máy nạn nhân\"; slide: \"bảng kết nối đầy và người dùng hợp pháp không thể truy nhập\" [Đề sưu tầm, câu 121]"
+  },
+  {
+    "id": 400,
+    "chapter": "Chương 2",
+    "question": "Đâu KHÔNG PHẢI là một dạng tấn công vào giao thức TCP?",
+    "options": [
+      "TCP land attack",
+      "TCP port scanning",
+      "TCP sequence attack",
+      "TCP SYN flood attack"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.83 (GT tr.52): \"Các dạng tấn công lên giao thức TCP: TCP SYN flood attack; TCP land attack; TCP port scanning; TCP sequence number prediction and generation.\" Ghi chú: slide có \"TCP sequence number prediction and generation\", tên gọi \"TCP sequence attack\" không có nguyên văn nên giữ đáp án tô vàng; câu hỏi mơ hồ. [Đề sưu tầm, câu 123]"
+  },
+  {
+    "id": 401,
+    "chapter": "Chương 2",
+    "question": "Giao thức ARP được sử dụng để chuyển đổi địa chỉ … sang địa chỉ …",
+    "options": [
+      "IP / MAC",
+      "MAC / NAT",
+      "MAC / IP",
+      "NAT / MAC"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.109 (GT tr.60): \"Trong bộ giao thức TCP/IP (IPv4), ARP được sử dụng để chuyển địa chỉ IP thành địa chỉ MAC\" [Đề sưu tầm, câu 125]"
+  },
+  {
+    "id": 402,
+    "chapter": "Chương 2",
+    "question": "Đâu là một dạng tấn công vào hệ thống DNS?",
+    "options": [
+      "NADOMAIN",
+      "DNS Fluding",
+      "NXDOMAIN",
+      "DNS Caching"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.61 (GT tr.46): \"...Tấn công giả mạo DNS (DNS Spoofing); Tấn công NXDOMAIN.\" [Đề sưu tầm, câu 139]"
+  },
+  {
+    "id": 403,
+    "chapter": "Chương 2",
+    "question": "Đâu không phải là một biện pháp phòng chống lỗ hổng HTTP gây rò rỉ dữ liệu?",
+    "options": [
+      "Loại bỏ các file lưu khi triển khai ứng dụng web",
+      "Hạn chế các thông báo lỗi/ gỡ rối quá chi tiết trên trang cung cấp cho người dung",
+      "Sử dụng HTTPs thay cho HTTP nếu có thể",
+      "Loại bỏ các thông tin nhạy cảm nhúng trong code"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.21 (GT tr.35): \"Sử dụng HTTPS thay cho HTTP (nếu có thể); Hạn chế các thông báo lỗi/gỡ rối quá chi tiết...; Loại bỏ các thông tin nhạy cảm nhúng trong code; Loại bỏ các file backup lưu tự động khi triển khai ứng dụng web.\" Phương án A bị đổi thành \"các file lưu\" (bỏ chữ backup) nên là phương án sai. [Đề sưu tầm, câu 144]"
+  },
+  {
+    "id": 404,
+    "chapter": "Chương 2",
+    "question": "Đâu là các biện pháp giúp hạn chế tình trạng phát tán thư rác?",
+    "options": [
+      "Xác thực tài khoản người gửi và Xác thực tên miền gửi email",
+      "Xác thực tài khoản người nhận và Xác thực tên miền gửi email",
+      "Xác thực tài khoản người gửi và Xác thực tên miền nhận email",
+      "Xác thực tài khoản người nhận và Xác thực tên miền nhận email"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.50 (GT tr.110): \"Xác thực tài khoản người gửi và cấu hình máy chủ SMTP an toàn để hạn chế, ngăn chặn gửi thư rác; Xác thực tên miền gửi email sử dụng các cơ chế như Sender-ID, SPF, DKIM\" (trích GT tr.110). [Đề sưu tầm, câu 145]"
+  },
+  {
+    "id": 405,
+    "chapter": "Chương 2",
+    "question": "Đâu là một nguy cơ hoặc lỗ hổng phổ biến hàng đầu đối với giao thức SMTP và dịch vụ email?",
+    "options": [
+      "Tấn công DDoS",
+      "Mã độc lây nhiễm qua email",
+      "Thư rác và phishing",
+      "Tấn công DoS"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.46-48 (GT tr.42): \"Các nguy cơ và lỗ hổng đối với SMTP và dịch vụ email: Truy cập trái phép vào email và gây rò rỉ dữ liệu; Thư rác và phishing; Mã độc lây nhiễm qua email; Tấn công DoS.\" Slide không xếp hạng \"hàng đầu\"; B, C, D đều có trong danh sách. Giữ đáp án tô vàng (B), câu này mơ hồ. [Đề sưu tầm, câu 147]"
+  },
+  {
+    "id": 406,
+    "chapter": "Chương 2",
+    "question": "Đâu không phải là nguy cơ hoặc lỗ hổng phổ biến đối với giao thức SMTP và dịch vụ email?",
+    "options": [
+      "Lỗ hổng tràn bộ đệm trên máy chủ SMTP",
+      "Thư rác và phising",
+      "Mã độc lây nhiễm qua email",
+      "Tấn công Dos"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.46 (GT tr.42): \"Truy cập trái phép vào email và gây rò rỉ dữ liệu; Thư rác và phishing; Mã độc lây nhiễm qua email; Tấn công DoS\". Không có \"Lỗ hổng tràn bộ đệm trên máy chủ SMTP\". [Đề sưu tầm, câu 148]"
+  },
+  {
+    "id": 407,
+    "chapter": "Chương 2",
+    "question": "Đâu không phải là một biện pháp phòng chống tấn công khai thác HTTP Host Header",
+    "options": [
+      "Sử dụng danh sách trắng các tên miền được cho phép",
+      "Hạn chế host các trang nội bộ trên cùng máy chủ (cùng IP) với các trang công cộng",
+      "Xác minh Host Header sử dụng danh sách trắng (danh sách các host được phép)",
+      "Sử dụng danh sách đen các tên miền không được phép"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Tài liệu gốc tô C, nhưng slide liệt kê \"Xác minh Host Header sử dụng danh sách trắng\" là một biện pháp phòng chống, còn \"danh sách đen\" không có trong slide, nên đáp án là D. SL C2 tr.29 (GT tr.39): \"Xác minh Host Header sử dụng danh sách trắng (danh sách các host được phép); Không hỗ trợ ghi đè Host Header...; Sử dụng danh sách trắng các tên miền được phép; Hạn chế host các trang nội bộ trên cùng máy chủ (cùng IP) với các trang công cộng\". [Đề sưu tầm, câu 149]"
+  },
+  {
+    "id": 408,
+    "chapter": "Chương 2",
+    "question": "Tấn công chuyển lậu yêu cầu HTTP là một kỹ thuật cho phép tin tặc tạo ra các HTTP request với phần ... đặc biệt để can thiệp vào việc xử lý chuỗi các yêu cầu HTTP từ 1 hoặc nhiều người dùng.",
+    "options": [
+      "body và header",
+      "heading",
+      "header",
+      "body"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Tài liệu gốc tô A, nhưng slide ghi \"tạo ra các HTTP request với phần Body đặc biệt\" nên đáp án là D. SL C2 tr.30 (GT tr.39): \"Sử dụng Transfer-Encoding: chunked --> phần Body theo chunk (khối) mà không có kích thước rõ ràng --> tạo ra các HTTP request với phần Body đặc biệt để can thiệp vào việc xử lý chuỗi các yêu cầu HTTP.\" [Đề sưu tầm, câu 150]"
+  },
+  {
+    "id": 409,
+    "chapter": "Chương 2",
+    "question": "Đâu là một dạng tấn công khai thác HTTP host header?",
+    "options": [
+      "Cross-site scripting.",
+      "Server-site request forgery",
+      "server-side request forgery.",
+      "Cross-site request forgery"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.23 (GT tr.36): \"Các dạng khai thác HTTP host header: ... Routing-based SSRF (Server side request forgery)...\" (Phương án B viết sai thành \"Server-site\".) [Đề sưu tầm, câu 161]"
+  },
+  {
+    "id": 410,
+    "chapter": "Chương 2",
+    "question": "Dạng tấn công có liên quan đến việc sửa đổi các bản ghi DNS để tái định hướng lưu lượng mạng đến các trang giả mạo là...",
+    "options": [
+      "DNS Reflection",
+      "DNS Spoofing",
+      "DNS poisoning",
+      "DNS Flooding"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.72 (GT tr.49): \"Tấn công giả mạo DNS (DNS Spoofing), hoặc tấn công đầu độc DNS cache (DNS cache poisoning) liên quan đến việc sửa đổi các bản ghi DNS để tái định hướng lưu lượng mạng đến các trang web giả mạo\". Phương án C ghi \"DNS poisoning\" (thiếu chữ cache) nên giữ đáp án tô vàng. [Đề sưu tầm, câu 163]"
+  },
+  {
+    "id": 411,
+    "chapter": "Chương 2",
+    "question": "Giao thức cho phép cấp phát địa chỉ IP một cách tự động cùng với các cấu hình liên quan khác như subnet mask và gateway mặc định là...",
+    "options": [
+      "DHCP",
+      "NAT",
+      "ICMP",
+      "ARP"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.98 (GT tr.56): \"DHCP (Dynamic Host Configuration Protocol) là một giao thức cho phép cấp phát địa chỉ IP một cách tự động cùng với các cấu hình liên quan khác như subnet mask và gateway mặc định\" [Đề sưu tầm, câu 164]"
+  },
+  {
+    "id": 412,
+    "chapter": "Chương 2",
+    "question": "Các phương thức thường dùng phổ biến nhất của giao thức HTTP bao gồm...",
+    "options": [
+      "GET, POST, PUT",
+      "GET, POST, HEAD",
+      "GET, POST, PATCH",
+      "GET, POST, DELETE"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "Theo đáp án tài liệu (không tìm thấy trong slide/GT): slide/GT chỉ nhắc lệnh \"GET, POST...\" trong Request line (GT tr.34). GET, POST và HEAD là ba phương thức HTTP thường dùng nhất, có từ HTTP/1.0. [Đề sưu tầm, câu 182]"
+  },
+  {
+    "id": 413,
+    "chapter": "Chương 2",
+    "question": "Giao thức FTP thường vận hành trên hai cổng, TCP 20 và TCP 21, trong đó...",
+    "options": [
+      "Các kết nối trên 2 cổng TCP20 và TCP21 có thể luân phiên sử dụng cho luồng điều khiển và luồng dữ liệu.",
+      "kết nối trên cổng TCP 20 để truyền luồng điều khiển và kết nối trên cổng TCP 21 để truyền luồng dữ liệu.",
+      "kết nối trên cổng TCP 21 để truyền luồng điều khiển và kết nối trên cổng TCP 20 để truyền luồng dữ liệu.",
+      "các kết nối trên 2 cổng TCP20 và TCP21 có thể đồng thời sử dụng cho luồng điều khiển, hoặc luồng dữ liệu."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.37 (GT tr.40): \"Máy chủ FTP lắng nghe các yêu cầu dịch vụ trên cổng TCP 21... Đường kết nối trên cổng 21 này tạo nên một dòng truyền điều khiển... Khi cần chuyển file, máy chủ FTP và máy khách FTP thiết lập 1 kết nối khác trên cổng 20.\" [Đề sưu tầm, câu 184]"
+  },
+  {
+    "id": 414,
+    "chapter": "Chương 2",
+    "question": "Đâu là tên đúng của các loại giao thức định tuyến?",
+    "options": [
+      "Route vector, Link state, Hybrid, Path vector",
+      "Distance vector, Link state, Integrated, Path vector",
+      "Route vector, Link station, Hybrid, Path vector",
+      "Distance vector, Link state, Hybrid, Path vector"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "GT tr.63 (SL C2 tr.117-118 \"Phân loại giao thức định tuyến\" chỉ là hình): \"nhóm con định tuyến ngoài mạng chỉ gồm ‘Path Vector’ (vector đường dẫn), thì nhóm con định tuyến trong mạng lại được chia thành 3 nhóm: (i) vector khoảng cách (distance vector), (ii) trạng thái kết nối (link state) và kết hợp (hybrid).\" [Đề sưu tầm, câu 187]"
+  },
+  {
+    "id": 415,
+    "chapter": "Chương 2",
+    "question": "Đâu là một dạng tấn công thường gặp vào giao thức DHCP?",
+    "options": [
+      "Spoofing",
+      "Poisoning",
+      "Flooding",
+      "Caching"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C2 tr.101 (GT tr.57-58): \"Các dạng tấn công vào DHCP: DHCP Starvation attack; DHCP spoofing attack\" [Đề sưu tầm, câu 191]"
+  },
+  {
+    "id": 416,
+    "chapter": "Chương 3",
+    "question": "Đâu không phải là một kỹ thuật xâm nhập?",
+    "options": [
+      "Xâm nhập các máy (host)",
+      "Tấn công MITM",
+      "Xâm nhập mạng wifi",
+      "Tấn công rà quét hệ thống"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.109 (GT tr.97): \"Các kỹ thuật xâm nhập bao gồm: Xâm nhập các máy (host), Crack mật khẩu, Xâm nhập mạng wifi, Tấn công MITM sử dụng Ettercap, Xâm nhập website\" – rà quét không thuộc nhóm kỹ thuật xâm nhập. [Đề sưu tầm, câu 4]"
+  },
+  {
+    "id": 417,
+    "chapter": "Chương 3",
+    "question": "Đâu là tên đúng của một công cụ rà quét điểm yếu, lỗ hổng đã biết tồn tại trên website của OWASP?",
+    "options": [
+      "WebScan",
+      "WAP",
+      "ZAP",
+      "AppScan"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.100 (GT tr.94): \"Quét lỗ hổng web: Acunetix, OSWAP ZAP, Burp Suite...\" [Đề sưu tầm, câu 7]"
+  },
+  {
+    "id": 418,
+    "chapter": "Chương 3",
+    "question": "Đâu là một dạng nmap script cho phép quét tìm các lỗ hổng đã biết tồn tại trên hệ thống?",
+    "options": [
+      "Vulscans",
+      "Vulscan",
+      "Nmap-Vulnerabilities",
+      "Nmap scripts"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.101 (GT tr.94): \"Các thư viện scripts mô tả lỗ hổng đã biết: Nmap vulscan (git clone https://github.com/scipag/vulscan.git); Nmap-vulners\" [Đề sưu tầm, câu 9]"
+  },
+  {
+    "id": 419,
+    "chapter": "Chương 3",
+    "question": "Đâu là tên đúng của một công cụ rà quét điểm yếu, lỗ hổng đã biết tồn tại trên hệ thống của hãng Tenable?",
+    "options": [
+      "Nessus",
+      "Nessuss",
+      "Nexsus",
+      "Nessux"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.107 (GT tr.96): \"Quét lỗ hổng sử dụng Tenable Nessus\"; SL C3 tr.100: \"Quét lỗ hổng hệ thống: nmap scripts, Nessus, Rapid 7 Nexpose...\" [Đề sưu tầm, câu 10]"
+  },
+  {
+    "id": 420,
+    "chapter": "Chương 3",
+    "question": "Đâu là một công cụ thường được sử dụng khi triển khai các kỹ thuật xâm nhập?",
+    "options": [
+      "OWASP ZAP",
+      "Hping3",
+      "Nmap",
+      "Metasploit"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.109 (GT tr.97): \"Các công cụ thường được sử dụng: MetaSploit, Ettercap, Burp Suit, LC4 / L0phtCrack / John the Ripper\" [Đề sưu tầm, câu 11]"
+  },
+  {
+    "id": 421,
+    "chapter": "Chương 3",
+    "question": "Lệnh \"nmap -sC -v \" thực hiện công việc gì?",
+    "options": [
+      "Rà quét tìm các điểm yếu, lỗ hổng bảo mật sử dụng script ngầm định của nmap.",
+      "Quét tìm thông tin hệ điều hành và dịch vụ chạy trên .",
+      "Rà quét tìm các lỗ hổng bảo mật trên sử dụng script ngầm định của nmap.",
+      "Quét tìm thông tin dịch vụ chạy trên ."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "Theo đáp án tài liệu (không tìm thấy trong slide/GT): tham số -sC của nmap chạy bộ script ngầm định (default scripts) để rà quét tìm điểm yếu, lỗ hổng; -v chỉ tăng mức hiển thị chi tiết. Phương án B, D ứng với -O/-sV. [Đề sưu tầm, câu 17]"
+  },
+  {
+    "id": 422,
+    "chapter": "Chương 3",
+    "question": "Đâu là một phát biểu đúng về máy tìm kiếm Shodan?",
+    "options": [
+      "Shodan là một máy tìm kiếm cho phép người dùng tìm kiếm trực tuyến các loại thiết bị mạng có kết nối Internet.",
+      "Shodan là một máy tìm kiếm cho phép người dùng tương tác trực tiếp với các thiết bị mạng có kết nối Internet.",
+      "Shodan tự động dò quét các thiết bị có kết nối Internet và sau đó cho phép người dùng tìm kiếm trực tiếp các thiết bị.",
+      "Shodan tự động dò quét và lưu trữ thông tin về các thiết bị có kết nối Internet và sau đó cho phép tìm kiếm."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.68 (GT tr.84): \"Shodan là một máy tìm kiếm cho phép tìm kiếm các loại thiết bị mạng có kết nối Internet ... Shodan tự động quét các thiết bị có kết nối Internet sử dụng địa chỉ IP ngẫu nhiên để xây dựng CSDL cho phép tìm kiếm\". Ghi chú: câu mơ hồ – lời slide cũng khớp gần nguyên văn với A và D; giữ đáp án tô vàng C (Shodan tự quét rồi cho phép tìm kiếm thiết bị). [Đề sưu tầm, câu 18]"
+  },
+  {
+    "id": 423,
+    "chapter": "Chương 3",
+    "question": "Đâu là một công cụ được sử dụng để crack mật khẩu?",
+    "options": [
+      "LophtCrack",
+      "LC0",
+      "John-Ripper",
+      "LC4"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.109 (GT tr.70): \"LC4 / L0phtCrack / John the Ripper\" (GT: \"Công cụ phá mã, khôi phục mật khẩu: Cain & Abel, LC4 / L0phtCrack / John the Ripper\"). Các phương án khác bị viết sai tên. [Đề sưu tầm, câu 33]"
+  },
+  {
+    "id": 424,
+    "chapter": "Chương 3",
+    "question": "Đâu là công cụ giám sát mạng wifi trong bộ công cụ trong Wireless Attacks của Kali Linux?",
+    "options": [
+      "airodump-ng",
+      "airmon-ng",
+      "aircrack-ng",
+      "aireplay-ng"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.116 (GT tr.99): \"aircrack-ng: phá mật khẩu wifi ... airmon-ng: giám sát mạng wifi; airodump-ng: bắt các gói trong lưu lượng wifi; aireplay-ng: công cụ phát lại frame và chèn dữ liệu\" [Đề sưu tầm, câu 37]"
+  },
+  {
+    "id": 425,
+    "chapter": "Chương 3",
+    "question": "Đâu là các công cụ thường được sử dụng trong do thám DNS?",
+    "options": [
+      "Nslookup, Dig, DNSRekon, Maltego, Fiercer",
+      "Nslookuq, Digg, DNSRekon, Maltego, Fierce",
+      "Nslookup, Dig, DNSRecon, Maltego, Fierce",
+      "Nflookup, Diff, DNSRecon, Maltego, Fierce"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.15 (GT tr.73): \"Do thám DNS – Các công cụ sử dụng: Nslookup, Dig, DNSRecon, Nmap, Maltego, DNSEnum, Fierce\" [Đề sưu tầm, câu 38]"
+  },
+  {
+    "id": 426,
+    "chapter": "Chương 3",
+    "question": "Một tập các kỹ thuật và quá trình được sử dụng để bí mật khám phá và thu thập thông tin về một hệ thống mục tiêu được gọi là khâu...",
+    "options": [
+      "Clearing Tracks",
+      "Scanning",
+      "Gaining Access",
+      "Reconnaissance"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.11 (GT tr.72): \"Do thám (reconnaissance) là 1 tập các kỹ thuật và quá trình (processe and technique) được sử dụng để bí mật khám phá và thu thập thông tin về một hệ thống mục tiêu\" [Đề sưu tầm, câu 43]"
+  },
+  {
+    "id": 427,
+    "chapter": "Chương 3",
+    "question": "Do thám hoặc trinh sát DNS được sử dụng để thu thập các thông tin về các ... và …",
+    "options": [
+      "bản ghi / máy khách",
+      "máy chủ / máy khách",
+      "máy khách / máy chủ",
+      "bản ghi / máy chủ"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.14 (GT tr.73): \"Do thám/Trinh sát DNS là 1 phần thu thập thông của quá trình kiểm thử xâm nhập máy chủ DNS; Được sử dụng để thu thập các thông tin về các bản ghi và máy chủ đích\" [Đề sưu tầm, câu 47]"
+  },
+  {
+    "id": 428,
+    "chapter": "Chương 3",
+    "question": "Đâu KHÔNG PHẢI là một kỹ thuật được sử dụng trong do thám, trinh sát DNS?",
+    "options": [
+      "Reverse lookup",
+      "Cache snooping",
+      "Zone moving",
+      "DNS zone transfer"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.16 (GT tr.73): \"Các kỹ thuật sử dụng: Chuyển vùng DNS (DNS zone transfer), Thực hiện vét cạn DNS (DNS brute force), Tra cứu ngược (Reverse Lookup), Duyệt vùng (Zone walking), Theo dõi DNS cache (Cache Snooping), Tra cứu sử dụng Google\" – không có \"Zone moving\". [Đề sưu tầm, câu 48]"
+  },
+  {
+    "id": 429,
+    "chapter": "Chương 3",
+    "question": "Lệnh \"nmap -sU -v dantri.com.vn\" thực hiện dạng quét cổng nào?",
+    "options": [
+      "FIN scan",
+      "XMAS scan",
+      "UDP scan",
+      "SYN scan"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "GT tr.90: \"Hình 3.37 biểu diễn việc quét giao thức UDP với dải cổng từ 1 đến 100 sử dụng công cụ nmap với tham số ‘sU’ (UDP).\" [Đề sưu tầm, câu 66]"
+  },
+  {
+    "id": 430,
+    "chapter": "Chương 3",
+    "question": "Máy tìm kiếm Google có thể được sử dụng để tra cứu thông tin tên miền với việc sử dụng các toán tử tìm kiếm, như ... hoặc ... trước các từ khóa tên miền.",
+    "options": [
+      "site: / relevant:",
+      "domain: / related:",
+      "site: / related:",
+      "domain: / relevant:"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.30-31 (GT tr.76): \"Hình 3.9. Tra cứu thông tin tên miền sử dụng Google với toán tử site\"; \"Hình 3.10. Tra cứu thông tin tên miền sử dụng Google với toán tử related\" [Đề sưu tầm, câu 68]"
+  },
+  {
+    "id": 431,
+    "chapter": "Chương 3",
+    "question": "Đâu là công cụ bắt các gói trong lưu lượng wifi trong bộ công cụ trong Wireless Attacks của Kali Linux?",
+    "options": [
+      "aircrack-ng",
+      "airmon-ng",
+      "airodump-ng",
+      "aireplay-ng"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.116 (GT tr.99): \"airodump-ng: bắt các gói trong lưu lượng wifi\" [Đề sưu tầm, câu 77]"
+  },
+  {
+    "id": 432,
+    "chapter": "Chương 3",
+    "question": "Quét cổng là kỹ thuật được sử dụng phổ biến để phát hiện các..., các ... đang hoạt động trên hệ thống đích.",
+    "options": [
+      "cổng mở / máy chủ",
+      "cổng mở / dịch vụ",
+      "mạng / máy chủ",
+      "máy chủ / dịch vụ"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.77 (GT tr.87): \"Quét cổng là kỹ thuật được sử dụng phổ biến để phát hiện các cổng mở, các dịch vụ đang hoạt động trên hệ thống đích.\" [Đề sưu tầm, câu 83]"
+  },
+  {
+    "id": 433,
+    "chapter": "Chương 3",
+    "question": "Đâu không phải là một ưu điểm của hacking",
+    "options": [
+      "Thực hiện kiểm thử xâm nhập để tăng cường an toàn cho máy tính và mạng",
+      "Khôi phục thông tin bị mất, đặc biệt như khi bị mất mật khẩu",
+      "Áp dụng các biện pháp phòng ngừa thích hợp để ngăn chặn các hành vi vi phạm an ninh",
+      "Để có hệ thống máy tính có thể giám sát và cảnh báo các truy cập trái phép"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.4 (GT tr.70): \"Ưu điểm: hacking có thể hữu ích trong các trường hợp: Khôi phục thông tin bị mất, đặc biệt như khi bị mất mật khẩu; Thực hiện kiểm thử xâm nhập để tăng cường an toàn cho máy tính và mạng; Áp dụng các biện pháp phòng ngừa thích hợp để ngăn chặn các hành vi vi phạm an ninh; Để có một hệ thống máy tính có thể ngăn chặn các hacker truy cập.\" [Đề sưu tầm, câu 87]"
+  },
+  {
+    "id": 434,
+    "chapter": "Chương 3",
+    "question": "Các dạng rà quét gồm...",
+    "options": [
+      "Port Scanning, Network Scanning, Weakness Scanning",
+      "Host Scanning, Network Scanning, Vulnerability Scanning",
+      "Port Scanning, Network Scanning, Vulnerability Scanning",
+      "Port Scanning, Host Scanning, Weakness Scanning"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.76 (GT tr.87): \"Các dạng rà quét gồm: Port Scanning (Quét cổng)...; Network Scanning (Quét mạng)...; Vulnerability Scanning (Quét lỗ hổng)\" [Đề sưu tầm, câu 92]"
+  },
+  {
+    "id": 435,
+    "chapter": "Chương 3",
+    "question": "Máy tìm kiếm Shodan hỗ trợ các bộ lọc dựa trên các từ khóa. Một số toán tử của các bộ lọc gồm...",
+    "options": [
+      "city:, country:; geo:, hostname:, tcp:",
+      "town:, city:, geo:, hostname:, ip:",
+      "city:, country:; geo:, hostname:, ip:",
+      "city:, country:; geo:, host:, ip:"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.69 (GT tr.84): \"Shodan hỗ trợ các bộ lọc dựa trên các từ khóa: city:...; country:...; geo:...; hostname:...; product:...; os:...\" (tcp:, town:, host: không có trong danh sách) [Đề sưu tầm, câu 98]"
+  },
+  {
+    "id": 436,
+    "chapter": "Chương 3",
+    "question": "Đâu KHÔNG PHẢI là một kỹ thuật được sử dụng trong do thám DNS?",
+    "options": [
+      "DNS zone transfer",
+      "Reverse lookup",
+      "Forward lookup",
+      "DNS brute force"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.16 (GT tr.73): \"Các kỹ thuật sử dụng: Chuyển vùng DNS (DNS zone transfer); Thực hiện vét cạn DNS (DNS brute force); Tra cứu ngược (Reverse Lookup); Duyệt vùng (Zone walking); Theo dõi DNS cache (Cache Snooping); Tra cứu sử dụng Google.\" [Đề sưu tầm, câu 99]"
+  },
+  {
+    "id": 437,
+    "chapter": "Chương 3",
+    "question": "Lệnh \"nmap -sX -v dantri.com.vn\" thực hiện dạng quét cổng nào?",
+    "options": [
+      "SYN scan",
+      "XMAS scan",
+      "UDP scan",
+      "FIN scan"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "GT tr.89: \"Hình 3.34 minh hoạ quét XMASScan sử dụng nmap với tham số ‘sX’ (XMAS).\"; SL C3 tr.84: \"Port Scanning - XMASScan\" [Đề sưu tầm, câu 101]"
+  },
+  {
+    "id": 438,
+    "chapter": "Chương 3",
+    "question": "Việc chủ động tìm các lỗ hổng của hệ thống trong mạng một cách tự động để xác định xem hệ thống có thể bị khai thác hoặc bị đe dọa hay không là...",
+    "options": [
+      "Vulnerability Scanning",
+      "Network Scanning",
+      "Host Scanning",
+      "Port Scanning"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.100 (GT tr.94): \"Vulnerability Scanning (Quét lỗ hổng): Đây là việc chủ động tìm các lỗ hổng của hệ thống trong mạng một cách tự động để xác định xem hệ thống có thể bị khai thác hoặc bị đe dọa hay không\" [Đề sưu tầm, câu 111]"
+  },
+  {
+    "id": 439,
+    "chapter": "Chương 3",
+    "question": "Đâu là công cụ phát lại frame và chèn dữ liệu vào lưu lượng wifi trong bộ công cụ trong Wireless Attacks của Kali Linux?",
+    "options": [
+      "aireplay-ng",
+      "airmon-ng",
+      "airodump-ng",
+      "aircrack-ng"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.116 (GT tr.99): \"aireplay-ng: công cụ phát lại frame và chèn dữ liệu. Hỗ trợ các cuộc tấn công hủy xác thực.\" [Đề sưu tầm, câu 112]"
+  },
+  {
+    "id": 440,
+    "chapter": "Chương 3",
+    "question": "Đâu là các kỹ thuật quét cổng chủ yếu?",
+    "options": [
+      "SYN scan, XMAS scan, FIN scan, UDP scan.",
+      "SYN scan, XMS scan, FIN scan, UDP scan.",
+      "SYN scan, XMAS scan, FIN scan, TCP scan.",
+      "SYN scan, XMS scan, FIN scan, TCP scan."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.80 (GT tr.88): \"Các kỹ thuật quét cổng chủ yếu được sử dụng trên thực tế bao gồm: SYNScan, XMASScan, FINScan, quét cờ TCP ngược, quét thăm dò cờ ACK, và quét giao thức UDP.\" [Đề sưu tầm, câu 119]"
+  },
+  {
+    "id": 441,
+    "chapter": "Chương 3",
+    "question": "Lệnh “nmap -sS -p21 -v dantri.com.vn\" thực hiện dạng quét cổng nào?",
+    "options": [
+      "UDP scan",
+      "SYN scan",
+      "XMAS scan",
+      "FIN scan"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "GT tr.88: \"Hình 3.33. Quét SYNScan sử dụng công cụ nmap với tham số ‘sS’ (SYN)\" [Đề sưu tầm, câu 122]"
+  },
+  {
+    "id": 442,
+    "chapter": "Chương 3",
+    "question": "Công cụ Ettercap được sử dụng phổ biến để thực hiện dạng tấn công nào sau đây?",
+    "options": [
+      "Xâm nhập website",
+      "Xâm nhập mạng wifi",
+      "Tấn công rà quét hệ thống",
+      "Người đứng giữa"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.117 (GT tr.100): \"Ettercap thường được sử dụng để thực hiện dạng tấn công người đứng giữa (MITM - Man In The Middle)\" [Đề sưu tầm, câu 131]"
+  },
+  {
+    "id": 443,
+    "chapter": "Chương 3",
+    "question": "Đâu KHÔNG PHẢI là một nhược điểm hay hậu quả của hacking nếu được sử dụng với mục đích xấu?",
+    "options": [
+      "Tấn công từ chối dịch vụ phân tán",
+      "Vi phạm an ninh qui mô lớn",
+      "Tấn công độc hại vào hệ thống",
+      "Truy cập trái phép vào thông tin cá nhân"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.5 (GT tr.70): \"Nhược điểm: hacking có thể nguy hiểm nếu được sử dụng với ý định xấu - có thể gây ra: Vi phạm an ninh qui mô lớn; Truy cập trái phép vào thông tin cá nhân; Vi phạm quyền riêng tư; Cản trở hoạt động của hệ thống; Tấn công từ chối dịch vụ; Tấn công độc hại vào hệ thống.\" Danh sách ghi \"Tấn công từ chối dịch vụ\", không có \"phân tán\". [Đề sưu tầm, câu 133]"
+  },
+  {
+    "id": 444,
+    "chapter": "Chương 3",
+    "question": "Đâu là tên đúng của một công cụ rà quét điểm yếu, lỗ hổng đã biết tồn tại trên hệ thống của hãng Rapid7?",
+    "options": [
+      "Nexpose",
+      "Nexposs",
+      "Nesposs",
+      "Nespose"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.100 (GT tr.94): \"Quét lỗ hổng hệ thống: nmap scripts, Nessus, Rapid 7 Nexpose...\" [Đề sưu tầm, câu 134]"
+  },
+  {
+    "id": 445,
+    "chapter": "Chương 3",
+    "question": "ĐÂU KHÔNG PHẢI là một bước được thực hiện trong ethical hacking?",
+    "options": [
+      "Clearing Tracks",
+      "Scanning",
+      "Gaining Access",
+      "Reconnaissance"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.8-9 (GT tr.71): các giai đoạn gồm Reconnaissance, Scanning, Gaining Access, Maintaining Access, Clearing Tracks, Reporting; \"Clearing Tracks (Xóa dấu vết): Giai đoạn này thường được thực hiện khi đó là hành động xâm nhập độc hại\". GT: \"không thực sự là xâm nhập có đạo đức\". Vì vậy Clearing Tracks là bước không thuộc ethical hacking. [Đề sưu tầm, câu 138]"
+  },
+  {
+    "id": 446,
+    "chapter": "Chương 3",
+    "question": "Nmap scripts hỗ trợ quét lỗ hổng theo nhiều cơ sở dữ liệu của nhiều hãng/tổ chức khác nhau. Một số cơ sở dữ liệu lỗ hổng được hỗ trợ bao gồm…",
+    "options": [
+      "CVE Details, OpenVAS, ExploitDB, OssDB, Xforce",
+      "CVE, OpenVAS, ExploitDB, OsvDB, Xforce",
+      "CVE, OpenVul, ExploitDB, OsvDB, XBForce",
+      "CVE Details, OpenVul, ExploitDB, OsvDB, Xforce"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.104 (GT tr.95): \"Các cơ sở dữ liệu lỗ hổng Nmap scripts hỗ trợ bao gồm: CVE, Openvas, Scipvuldb, Securitytracker, Exploitdb, Osvdb, Securityfocus và IBM Xforce.\" (trích GT tr.95) [Đề sưu tầm, câu 152]"
+  },
+  {
+    "id": 447,
+    "chapter": "Chương 3",
+    "question": "Lệnh \"nmap --script=vulscan/vulscan.nse -sV -p21 \" thực hiện công việc gì?",
+    "options": [
+      "Rà quét tìm các lỗ hổng bảo mật của dịch vụ FTP trên sử dụng vulscan script.",
+      "Rà quét tìm các lỗ hổng bảo mật của dịch vụ FPT trên sử dụng vulscan script.",
+      "Rà quét tìm các lỗ hổng bảo mật của dịch vụ chạy trên cổng 21 của sử dụng vulscan script",
+      "Rà quét tìm các lỗ hổng bảo mật trên sử dụng vulscan script."
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.101 (GT tr.94): \"Công cụ nmap có thể sử dụng với nmap scripts để quét tìm các hỗ hổng đã biết; ... Nmap vulscan\". Tham số -p21 chỉ định cổng 21, -sV nhận dạng dịch vụ, nên lệnh quét lỗ hổng của dịch vụ chạy trên cổng 21 bằng script vulscan. [Đề sưu tầm, câu 168]"
+  },
+  {
+    "id": 448,
+    "chapter": "Chương 3",
+    "question": "Đâu KHÔNG PHẢI là một bước thường được thực hiện trong blackhat hacking?",
+    "options": [
+      "Scanning",
+      "Reconnaissance",
+      "Reporting",
+      "Maintaining Access"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "Tài liệu gốc tô D, nhưng slide ghi Reporting là \"giai đoạn cuối kết thúc hành động xâm nhập có đạo đức (ethical hacking)\", còn Maintaining Access (cài backdoor) là bước kẻ tấn công thực hiện, nên đáp án là C. SL C3 tr.9 (GT tr.71): \"Maintaining Access (Duy trì truy cập): Người tấn công ... cài đặt một số backdoor...; Reporting (Báo cáo): Đây là giai đoạn cuối kết thúc hành động xâm nhập có đạo đức (ethical hacking)\". [Đề sưu tầm, câu 169]"
+  },
+  {
+    "id": 449,
+    "chapter": "Chương 3",
+    "question": "Lệnh \"nmap -sF -v dantri.com.vn\" thực hiện dạng quét cổng nào?",
+    "options": [
+      "XMAS scan",
+      "FIN scan",
+      "UDP scan",
+      "SYN scan"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.86 (GT tr.90): \"Port Scanning - FINScan: Quét FIN gửi một gói chứa FIN (kết thúc)\". GT Hình 3.35: \"Quét FINScan sử dụng công cụ nmap với tham số 'sF' (FIN)\". [Đề sưu tầm, câu 179]"
+  },
+  {
+    "id": 450,
+    "chapter": "Chương 3",
+    "question": "Đâu là các toán tử có thể dùng trong khâu Do thám sử dụng các máy tìm kiếm?",
+    "options": [
+      "url:, allurl:, intext:, allintext:, site:",
+      "inurl:, allinurl:, intext:, allintext:, site:",
+      "inurl:, allinurl:, intext:, alltext:, insite:",
+      "inurl:, allinurl:, text:, alltext:, insite:"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.40 (GT tr.78): \"Các toán tử tìm kiếm thông dụng: site: ...; inurl: ...; allinurl: ...; intitle: ...; allintitle: ...; intext: hoặc inbody: ...\" [Đề sưu tầm, câu 181]"
+  },
+  {
+    "id": 451,
+    "chapter": "Chương 3",
+    "question": "Đâu là công cụ phá mật khẩu wifi trong bộ công cụ trong Wireless Attacks của Kali Linux?",
+    "options": [
+      "aircrack-ng",
+      "aireplay-ng",
+      "airmon-ng",
+      "airodump-ng"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C3 tr.116 (GT tr.99): \"aircrack-ng: phá mật khẩu wifi (hỗ trợ WEP, WPA, WPA2); airmon-ng: giám sát mạng wifi...\" [Đề sưu tầm, câu 186]"
+  },
+  {
+    "id": 452,
+    "chapter": "Chương 4",
+    "question": "Trong xây dựng kế hoạch an toàn, các khung bảo mật cung cấp các ... được đánh giá toàn diện làm định hướng cho triển khai thực tế.",
+    "options": [
+      "mô hình chuẩn",
+      "mô hình mẫu",
+      "công cụ chuẩn",
+      "hệ thống mẫu"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.11 (GT tr.104): \"Bước 4: Chọn Khung bảo mật (tiêu chuẩn/framework) – Các framework cung cấp các mô hình chuẩn được đánh giá toàn diện làm định hướng cho triển khai thực tế.\" [Đề sưu tầm, câu 5]"
+  },
+  {
+    "id": 453,
+    "chapter": "Chương 4",
+    "question": "Đâu không phải là một loại máy chủ proxy?",
+    "options": [
+      "Anonymous proxy",
+      "Backward proxy",
+      "Forward proxy",
+      "Reverse proxy"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.34 (GT tr.111): \"Các loại máy chủ proxy: Foward proxy, Reverse proxy, Anonymous proxy\" – không có Backward proxy. [Đề sưu tầm, câu 14]"
+  },
+  {
+    "id": 454,
+    "chapter": "Chương 4",
+    "question": "Mục đích của bước \"Đánh giá công nghệ\" của xây dựng kế hoạch an toàn là tìm hiểu và đánh giá các công nghệ, hệ thống sử dụng để chủ động...",
+    "options": [
+      "giảm thiểu hỏng hóc",
+      "phòng ngừa sự cố",
+      "giảm thiểu rủi ro",
+      "quản lý rủi ro"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.10 (GT tr.103): \"Bước 3: Đánh giá công nghệ – Cần hiểu và đánh giá các công nghệ, hệ thống sử dụng để chủ động giảm thiểu rủi ro.\" [Đề sưu tầm, câu 24]"
+  },
+  {
+    "id": 455,
+    "chapter": "Chương 4",
+    "question": "Quản lý bản vá giúp khắc phục các lỗ hổng trong các thành phần ... dễ bị tấn công mạng, giúp giảm thiểu rủi ro bảo mật.",
+    "options": [
+      "trên mạng",
+      "phần mềm",
+      "phần cứng",
+      "hệ thống"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.47 (GT tr.114): \"Bảo mật: Quản lý bản vá khắc phục các lỗ hổng trong các thành phần phần mềm dễ bị tấn công mạng, giúp giảm thiểu rủi ro bảo mật.\" [Đề sưu tầm, câu 57]"
+  },
+  {
+    "id": 456,
+    "chapter": "Chương 4",
+    "question": "Đâu KHÔNG PHẢI là một thành phần của một kế hoạch an toàn hiệu quả?",
+    "options": [
+      "Đánh giá rủi ro toàn diện",
+      "Hỗ trợ và vận hành",
+      "Lập kế hoạch ứng phó sự cố",
+      "Làm việc trong một Framework"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.8 (GT tr.103): \"Các thành phần của một kế hoạch an toàn hiệu quả: Làm việc trong một Framework; ...; Đánh giá rủi ro toàn diện; Lập kế hoạch ứng phó sự cố; Hỗ trợ và vận hành dữ liệu; Vai trò và Trách nhiệm.\" Ghi chú: câu mơ hồ – slide có \"Hỗ trợ và vận hành dữ liệu\", phương án B bị cắt thiếu \"dữ liệu\"; giữ đáp án tô vàng B vì là phương án duy nhất không khớp nguyên văn slide. [Đề sưu tầm, câu 59]"
+  },
+  {
+    "id": 457,
+    "chapter": "Chương 4",
+    "question": "Đâu là một cơ chế, biện pháp đảm bảo an toàn cho thiết bị di động?",
+    "options": [
+      "Tách biệt không gian làm việc của các ứng dụng.",
+      "Cấp quyền cho người dùng có thể tự cài đặt lại hệ điều hành của thiết bị.",
+      "Cấp quyền cho người dùng có thể tự chỉnh sửa sâu các tham số hệ thống.",
+      "Phân quyền quản lý không gian làm việc của các ứng dụng."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.45 (GT tr.108): \"Tách biệt/cô lập không gian làm việc của các ứng dụng --> giảm thiểu việc đánh cắp dữ liệu của ứng dụng khác; Hạn chế người dùng có thể tự cài đặt lại HĐH, hoặc chỉnh sửa sâu các tham số hệ thống.\" [Đề sưu tầm, câu 60]"
+  },
+  {
+    "id": 458,
+    "chapter": "Chương 4",
+    "question": "Kế hoạch an toàn là một tài liệu bằng văn bản nhằm đảm bảo tính … của hoạt động và tính .. của các tài sản quan trọng của tổ chức",
+    "options": [
+      "Sẵn dung / toàn vẹn",
+      "Toàn vẹn / bí mật",
+      "Toàn vẹn / bảo mật",
+      "Sẵn dung / bí mật"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.4 (GT tr.102): \"Kế hoạch này nhằm đảm bảo tính toàn vẹn của hoạt động và tính bảo mật của các tài sản quan trọng của tổ chức.\" [Đề sưu tầm, câu 61]"
+  },
+  {
+    "id": 459,
+    "chapter": "Chương 4",
+    "question": "Nội dung \"Các bản vá nên được thử nghiệm ở các hệ thống mẫu, hoặc phạm vị hẹp trước khi triển khai\" được thực hiện bởi giai đoạn nào trong vòng đời quản lý bản vá?",
+    "options": [
+      "Acquisition",
+      "Validation",
+      "Assessment",
+      "Testing"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.49 (GT tr.115): \"B4-Testing (Kiểm tra): Các bản vá nên được thử nghiệm ở các hệ thống mẫu, hoặc phạm vị hẹp trước khi triển khai.\" [Đề sưu tầm, câu 65]"
+  },
+  {
+    "id": 460,
+    "chapter": "Chương 4",
+    "question": "Đâu là một trong các mối đe dọa thường gặp nhất đối với người dùng?",
+    "options": [
+      "MITM",
+      "Botnet",
+      "Worm",
+      "Phishing"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.52 (GT tr.113): \"Các mối đe dọa thường gặp với người dùng: Mã độc (virus, worm, ransomware...); Phishing / Social engineering; Tấn công người đứng giữa (MITM); Spaming...\" Ghi chú: slide cũng liệt kê MITM và worm (trong mã độc) nên câu hỏi chưa chặt; giữ đáp án tô vàng Phishing. [Đề sưu tầm, câu 67]"
+  },
+  {
+    "id": 461,
+    "chapter": "Chương 4",
+    "question": "Bell-LaPadula, Biba, Clark-Wilson là các mô hình đảm bảo an toàn … cho hệ điều hành.",
+    "options": [
+      "Hiện đại",
+      "Toàn diện",
+      "Cổ điển",
+      "Một phần"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.25 (GT tr.109): \"Các mô hình đảm bảo an toàn cổ điển: Bell-LaPadula, Biba, Clark-Wilson\" [Đề sưu tầm, câu 72]"
+  },
+  {
+    "id": 462,
+    "chapter": "Chương 4",
+    "question": "Đâu KHÔNG PHẢI là một khâu trong bước \"Tiến hành đánh giá rủi ro bảo mật\" của xây dựng kế hoạch an toàn?",
+    "options": [
+      "Nhận dạng các mối đe dọa",
+      "Nhận dạng và xếp hạng các rủi ro",
+      "Nhận dạng các lỗ hổng bảo mật",
+      "Phân loại dữ liệu"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.10 (GT tr.103): \"Bước 1: Tiến hành đánh giá rủi ro bảo mật: Nhận dạng các tài sản ATTT; Nhận dạng các mối đe dọa; Phân loại dữ liệu; Nhận dạng và xếp hạng các rủi ro.\" [Đề sưu tầm, câu 78]"
+  },
+  {
+    "id": 463,
+    "chapter": "Chương 4",
+    "question": "Đâu KHÔNG PHẢI là một khâu trong đảm bảo an toàn môi trường vật lý?",
+    "options": [
+      "Lựa chọn các vị trí đảm bảo an toàn",
+      "Phát hiện xâm nhập",
+      "Tuân thủ theo chuẩn",
+      "Phân loại tài sản"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.16 (GT tr.106-107): \"Đảm bảo an toàn môi trường vật lý: Phân loại tài sản; Đánh giá các lỗ hổng vật lý; Lựa chọn các vị trí đảm bảo an toàn; Bảo vệ tài sản: Khóa và kiểm soát ra vào; Phát hiện xâm nhập vật lý; Tuân thủ theo chuẩn.\" Ghi chú: slide ghi \"Phát hiện xâm nhập vật lý\" (không phải \"Phát hiện xâm nhập\" chung) nên giữ đáp án tô vàng; câu hỏi hơi mơ hồ. [Đề sưu tầm, câu 80]"
+  },
+  {
+    "id": 464,
+    "chapter": "Chương 4",
+    "question": "Đâu KHÔNG PHẢI là một điều cần tránh khi thực hiện kế hoạch an toàn?",
+    "options": [
+      "Không có chính sách an toàn mạng",
+      "Không đào tạo nhân viên",
+      "Không bảo vệ dữ liệu doanh nghiệp",
+      "Sụp đổ trước các mối đe dọa mạng"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.14 (GT tr.104-105): \"Các điều cần tránh khi thực hiện kế hoạch an toàn: Bỏ qua các mối đe dọa mạng phổ biến; Bỏ qua việc cập nhật phần mềm thường xuyên; Sụp đổ trước các mối đe dọa mạng phổ biến; Không đào tạo nhân viên; Không sử dụng mật khẩu mạnh; Không có chính sách an toàn mạng; Không bảo vệ dữ liệu doanh nghiệp.\" Ghi chú: slide cũng liệt kê \"Sụp đổ trước các mối đe dọa mạng phổ biến\" (GT gọi đây là hậu quả của việc thiếu biện pháp phòng vệ), câu hỏi mơ hồ; giữ đáp án tô vàng. [Đề sưu tầm, câu 82]"
+  },
+  {
+    "id": 465,
+    "chapter": "Chương 4",
+    "question": "Các dạng tấn công thường gặp lên các website và ứng dụng web bao gồm...",
+    "options": [
+      "SQLi, CMDi, XSS, CSRF, SSRF",
+      "SQLi, CMDi, XSS, CRF, SRF",
+      "SQL, CMD, XSS, CSRF, SSRF",
+      "SQLi, CMDi, CSS, CSRF, SSRF"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.30 (GT tr.109): \"Tấn công SQLi, CMDi, XSS, CSRF, SSRF, duyệt đường dẫn\" [Đề sưu tầm, câu 90]"
+  },
+  {
+    "id": 466,
+    "chapter": "Chương 4",
+    "question": "Một trong các phần việc quan trọng nhất trong xây dựng kế hoạch ứng phó sự cố là...",
+    "options": [
+      "Rút kinh nghiệm từ các sự cố trong quá khứ",
+      "Phác thảo các định hướng phản ứng nhanh",
+      "Thành lập nhóm ứng phó sự cố",
+      "Đào tạo nhân viên"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.66 (GT tr.116): \"7 gợi ý xây dựng kế hoạch ứng phó sự cố: Establish an IR Team (Thành lập nhóm ứng phó sự cố)...\"; SL C4 tr.57: \"Kế hoạch ứng phó sự cố cần có câu trả lời cho câu hỏi 'Ai chịu trách nhiệm ứng phó khi xảy ra sự cố?' ==> Nhóm ứng phó sự cố\" [Đề sưu tầm, câu 93]"
+  },
+  {
+    "id": 467,
+    "chapter": "Chương 4",
+    "question": "Thành phần nào trong hệ thống cần các bản vá, bản cập nhật với mức độ thường xuyên nhất?",
+    "options": [
+      "Phần mềm ứng dụng",
+      "Các máy chủ dịch vụ",
+      "Phần cứng",
+      "Hệ điều hành"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Theo đáp án tài liệu (không tìm thấy trong slide/GT): SL C4 tr.46 chỉ nêu \"Các thành phần hệ thống cần bản vá bao gồm: hệ điều hành, ứng dụng và hệ thống nhúng\", không nói thành phần nào cần vá thường xuyên nhất; tài liệu chọn hệ điều hành. [Đề sưu tầm, câu 107]"
+  },
+  {
+    "id": 468,
+    "chapter": "Chương 4",
+    "question": "Đâu KHÔNG PHẢI là một biện pháp kiểm soát ra vào trong bảo vệ tài sản vật lý?",
+    "options": [
+      "Sử dụng xác thực sinh trắc",
+      "Thẻ truy cập cho người dùng mạng",
+      "Hệ thống kiểm soát truy cập tòa nhà",
+      "Sử dụng nhân viên bảo vệ"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.21 (GT tr.107): \"Kiểm soát ra vào: Hệ thống kiểm soát truy cập tòa nhà; Bẫy săn trộm; Thẻ truy cập cho nhân viên và khách vào tòa nhà; Sử dụng xác thực sinh trắc; Sử dụng nhân viên bảo vệ.\" [Đề sưu tầm, câu 108]"
+  },
+  {
+    "id": 469,
+    "chapter": "Chương 4",
+    "question": "Đâu là một lý do tại sao kế hoạch an toàn lại quan trọng?",
+    "options": [
+      "Kế hoạch an toàn giúp phản ứng nhanh trước các mối đe dọa trên mạng cho phép bảo vệ không tin quan trọng của nhân viên, khách hàng và các bên liên quan.",
+      "Nếu có kế hoạch an toàn đầy đủ, hiệu quả, thiệt hại có thể giảm đáng kể khi có tấn công, sự cố xảy ra.",
+      "Các cuộc tấn công mạng xảy ra thường xuyên hầu hết các tổ chức, doanh nghiệp. Khi có tấn công, sự cố xảy ra, thiệt hại sẽ rất lớn nếu không có kế hoạch an toàn.",
+      "Kế hoạch an toàn bao gồm các biện pháp bí mật có thể giúp phát hiện, ngăn chặn và đáp trả các cuộc tấn công mạng."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.5 (GT tr.102): \"Kế hoạch an toàn giúp phản ứng nhanh trước các mối đe dọa trên mạng cho phép bảo vệ thông tin quan trọng của nhân viên, khách hàng và các bên liên quan.\" (Các phương án B, C, D bị sửa chữ so với slide: \"kế hoạch ứng phó sự cố\", \"biện pháp bảo mật\"...) [Đề sưu tầm, câu 132]"
+  },
+  {
+    "id": 470,
+    "chapter": "Chương 4",
+    "question": "Đâu không phải là một mục cần thiết trong Kế hoạch phục hồi sau sự cố:",
+    "options": [
+      "Thông tin liên hệ khẩn cấp",
+      "Quy trình kiểm tra và bảo trì",
+      "Dữ liệu và chức năng",
+      "Quy trình khôi phục"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.78-79 (GT tr.120): \"Một số mục cần thiết trong Kế hoạch phục hồi sau sự cố: Thông tin liên hệ khẩn cấp...; Dữ liệu và chức năng quan trọng...; Quy trình khôi phục...; Quy trình kiểm tra và bảo trì...\" Phương án C thiếu chữ \"quan trọng\". [Đề sưu tầm, câu 140]"
+  },
+  {
+    "id": 471,
+    "chapter": "Chương 4",
+    "question": "Đâu là một trong các biện pháp hiệu quả nhất trong đảm bảo an toàn cho người dùng mạng?",
+    "options": [
+      "Đào tạo nâng cao ý thức",
+      "Cập nhật phần mềm",
+      "Sử dụng mật khẩu mạnh",
+      "Sao lưu dữ liệu"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.54 (GT tr.113): \"Các biện pháp đảm bảo an toàn cho người dùng gồm: Đào tạo ý thức; Sử dụng mật khẩu mạnh, xác thực đa nhân tố; Cập nhật phần mềm...; Sao lưu dữ liệu...\" Slide không nói biện pháp nào \"hiệu quả nhất\", nhưng SL C1 tr.104 ghi: \"Nâng cao nhận thức bảo mật cho nhân viên là một trong các phương pháp hiệu quả...\" Giữ đáp án tô vàng. [Đề sưu tầm, câu 151]"
+  },
+  {
+    "id": 472,
+    "chapter": "Chương 4",
+    "question": "Bước ... của chu kỳ ứng phó sự cố thực hiện việc giám sát, phân tích và phát hiện các vi phạm và sự cố bảo mật.",
+    "options": [
+      "Detection",
+      "Eradication",
+      "Preparation",
+      "Containment"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.60 (GT tr.117): \"Detection (Phát hiện): Thực hiện giám sát, phân tích và phát hiện các vi phạm và sự cố bảo mật\" [Đề sưu tầm, câu 153]"
+  },
+  {
+    "id": 473,
+    "chapter": "Chương 4",
+    "question": "Đâu KHÔNG PHẢI là một lợi ích của kế hoạch an toàn ?",
+    "options": [
+      "Hiểu rõ hơn về rủi ro",
+      "Phản ứng kịp thời",
+      "Tuân thủ các yêu cầu cần thiết",
+      "Kích hoạt tính năng phòng vệ"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.7 (GT tr.102): \"Các lợi ích của kế hoạch an toàn gồm: Hiểu rõ hơn về rủi ro; Kích hoạt tính năng bảo vệ chủ động; Phản ứng kịp thời; Tuân thủ các yêu cầu cần thiết; Ngăn chặn các mối đe dọa nội bộ.\" Slide ghi \"bảo vệ chủ động\", không phải \"phòng vệ\". [Đề sưu tầm, câu 155]"
+  },
+  {
+    "id": 474,
+    "chapter": "Chương 4",
+    "question": "Đâu là một dạng rủi ro đối với các ứng dụng trên thiết bị di động.",
+    "options": [
+      "smishing.",
+      "linking,",
+      "phising",
+      "mishing."
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.44 (GT tr.108): \"Các rủi ro với ứng dụng: Các ứng dụng trojan; Các URL độc hại ẩn...; Phishing; Smishing (phishing qua tin nhắn).\" [Đề sưu tầm, câu 157]"
+  },
+  {
+    "id": 475,
+    "chapter": "Chương 4",
+    "question": "Mục tiêu của lập và thực hiện kế hoạch an toàn là đảm bảo một … và … để giữ an toàn cho dữ liệu mạng và thiết bị trước mối đe dọa trên mạng.",
+    "options": [
+      "hệ thống an toàn/ rủi ro thấp.",
+      "môi trường an toàn/ không có rủi ro.",
+      "môi trường an toàn/ rủi ro thấp.",
+      "hệ thống bảo mật/ ít rủi ro."
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.6 (GT tr.102): \"Mục tiêu của lập và thực hiện kế hoạch an toàn là đảm bảo một môi trường an toàn và không có rủi ro để giữ an toàn cho dữ liệu, mạng và thiết bị trước các mối đe dọa trên mạng\" [Đề sưu tầm, câu 160]"
+  },
+  {
+    "id": 476,
+    "chapter": "Chương 4",
+    "question": "Đâu KHÔNG PHẢI là một khâu trong bước \"Xây dựng kế hoạch quản lý rủi ro\" của xây dựng kế hoạch an toàn?",
+    "options": [
+      "Xác định tài sản có giá trị nhất",
+      "Thực hiện đánh giá rủi ro hệ thống",
+      "Tạo kế hoạch ứng phó sự cố",
+      "Thực hiện đánh giá rủi ro mạng"
+    ],
+    "answer": 1,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.12 (GT tr.104): \"Bước 6: Xây dựng kế hoạch quản lý rủi ro: Xác định tài sản có giá trị nhất; Kiểm toán dữ liệu và sở hữu trí tuệ; Thực hiện đánh giá rủi ro mạng; Phân tích mức độ an toàn và mối đe dọa; Tạo kế hoạch ứng phó sự cố.\" [Đề sưu tầm, câu 165]"
+  },
+  {
+    "id": 477,
+    "chapter": "Chương 4",
+    "question": "Sao lưu dữ liệu là ... việc sao chép dữ liệu của cá nhân, tổ chức sang một phương tiện lưu trữ vật lý khác nhằm ... với các sự cố về phần cứng, phần mềm, thao tác gây mất mát dữ liệu.",
+    "options": [
+      "chủ động thực hiện / chủ động đối phó",
+      "thực hiện / đối phó",
+      "thực hiện tự động/ chủ động ứng phó",
+      "thực hiện tự động/ chủ động đối phó"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.82 (GT tr.121): \"Sao lưu dữ liệu là chủ động thực hiện việc sao chép dữ liệu của cá nhân, tổ chức sang một phương tiện lưu trữ vật lý khác nhằm chủ động đối phó với các sự cố về phần cứng, phần mềm, thao tác gây mất mát dữ liệu.\" [Đề sưu tầm, câu 167]"
+  },
+  {
+    "id": 478,
+    "chapter": "Chương 4",
+    "question": "Nội dung \"Các bản vá sau triển khai cần được kiểm tra, xác minh để đảm bảo lỗi được khắc phục và hệ thống hoạt động ổn định\" được thực hiện bởi giai đoạn nào trong vòng đời quản lý bản vá?",
+    "options": [
+      "Validation",
+      "Assessment",
+      "Testing",
+      "Acquisition"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.49 (GT tr.115): \"B6-Validation (Xác minh): Các bản vá sau triển khai cần được kiểm tra, xác minh để đảm bảo lỗi được khắc phục và hệ thống hoạt động ổn định.\" [Đề sưu tầm, câu 170]"
+  },
+  {
+    "id": 479,
+    "chapter": "Chương 4",
+    "question": "Đâu là thứ tự đúng của các giai đoạn trong vòng đời quản lý bản vá?",
+    "options": [
+      "Assessment, Notification, Acquisition, Testing, Deployment",
+      "Notification, Acquisition, Assessment, Deployment, Testing",
+      "Notification, Assessment, Acquisition, Deployment, Testing",
+      "Notification, Assessment, Acquisition, Testing, Deployment"
+    ],
+    "answer": 3,
+    "type": "MCQ",
+    "explanation": "Tài liệu gốc tô cả A và D, nhưng slide ghi thứ tự Notification, Assessment, Acquisition, Testing, Deployment nên đáp án là D. SL C4 tr.49 (GT tr.115): \"B1-Notification (Thông báo)... B2-Assessment (Đánh giá)... B3-Acquisition (Thu nhận/Tải về)... B4-Testing (Kiểm tra)... B5-Deployment (Triển khai)... B6-Validation (Xác minh)\". [Đề sưu tầm, câu 172]"
+  },
+  {
+    "id": 480,
+    "chapter": "Chương 4",
+    "question": "Đâu là một giải pháp phòng ngừa, ngăn chặn tấn công?",
+    "options": [
+      "Đảm bảo an toàn môi trường hoạt động",
+      "Đảm bảo an toàn môi trường Internet",
+      "Đảm bảo an toàn môi trường vật lý",
+      "Đảm bảo an toàn môi trường logic"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.15 (GT tr.105): \"Các giải pháp phòng ngừa, ngăn chặn tấn công: Đảm bảo an toàn môi trường vật lý; Đảm bảo an toàn cho hệ điều hành, dịch vụ và ứng dụng; Đảm bảo an toàn cho các thiết bị di động; Quản lý bản vá; Đảm bảo an toàn cho người dùng.\" [Đề sưu tầm, câu 173]"
+  },
+  {
+    "id": 481,
+    "chapter": "Chương 4",
+    "question": "Đâu không phải là một bước của kế hoạch phục hồi sau sự cố?",
+    "options": [
+      "Plan Development",
+      "Risk Assessment",
+      "Business Analysis",
+      "Plan Testing"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.74 (GT tr.119): \"Kế hoạch phục hồi sau sự cố gồm các bước: Risk Assessment (Đánh giá rủi ro); Business Impact Analysis (Phân tích tác động kinh doanh); Plan Development (Xây dựng kế hoạch); Plan Testing (Kiểm tra kế hoạch); Plan Maintenance (Bảo trì kế hoạch)\". Phương án C thiếu chữ \"Impact\". [Đề sưu tầm, câu 175]"
+  },
+  {
+    "id": 482,
+    "chapter": "Chương 4",
+    "question": "Đâu KHÔNG PHẢI là một bước trong xây dựng kế hoạch an toàn hiệu quả?",
+    "options": [
+      "Xây dựng kế hoạch quản lý rủi ro",
+      "Thực hiện kế hoạch an toàn",
+      "Đánh giá công cụ bảo mật",
+      "Đánh giá kế hoạch an toàn"
+    ],
+    "answer": 2,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.9 (GT tr.103): \"Bước 1: Tiến hành đánh giá rủi ro bảo mật; Bước 2: Đặt mục tiêu an toàn; Bước 3: Đánh giá công nghệ; Bước 4: Chọn Khung bảo mật; Bước 5: Đánh giá chính sách bảo mật; Bước 6: Xây dựng kế hoạch quản lý rủi ro; Bước 7: Thực hiện kế hoạch an toàn; Bước 8: Đánh giá kế hoạch an toàn.\" [Đề sưu tầm, câu 176]"
+  },
+  {
+    "id": 483,
+    "chapter": "Chương 4",
+    "question": "Đâu không phải là một điều cần tránh khi thực hiện kế hoạch an toàn",
+    "options": [
+      "Bỏ qua các mối đe dọa mạng",
+      "Bỏ qua việc cập nhật phần mềm thường xuyên",
+      "Không đào tạo nhân viên",
+      "Không sử dụng mật khẩu mạnh"
+    ],
+    "answer": 0,
+    "type": "MCQ",
+    "explanation": "SL C4 tr.14 (GT tr.105): \"Các điều cần tránh khi thực hiện kế hoạch an toàn: Bỏ qua các mối đe dọa mạng phổ biến; Bỏ qua việc cập nhật phần mềm thường xuyên; ... Không đào tạo nhân viên; Không sử dụng mật khẩu mạnh...\" Phương án A bỏ chữ \"phổ biến\"; B, C, D khớp nguyên văn. Giữ đáp án tô vàng (câu bẫy về câu chữ). [Đề sưu tầm, câu 189]"
   }
 ]
