@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An toàn ứng dụng Web &amp; CSDL – Làm từng câu</title>
+<style>
+:root{
+  --bg:#f4f6fb; --card:#fff; --text:#1d2433; --muted:#667085; --border:#d9deea;
+  --accent:#2f6fed; --ok:#16a34a; --ok-bg:#e8f8ee; --bad:#dc2626; --bad-bg:#fdecec;
+  --hover:#eef3ff; --shadow:0 4px 18px rgba(30,40,80,.08);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1420; --card:#171e2e; --text:#e6e9f2; --muted:#9aa3b8; --border:#2a344b;
+    --accent:#6b9bff; --ok:#4ade80; --ok-bg:#12301f; --bad:#f87171; --bad-bg:#3a1717; --hover:#1e2840; --shadow:none}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:16px 14px 60px}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:6px 0 12px}
+h1{font-size:1.15rem;margin:0}
+h1 small{display:block;font-weight:500;color:var(--muted);font-size:.85rem}
+.stats{display:flex;gap:8px;flex-wrap:wrap;font-size:.9rem}
+.pill{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:3px 12px;white-space:nowrap}
+.pill.ok{color:var(--ok)} .pill.bad{color:var(--bad)}
+.bar{height:6px;background:var(--border);border-radius:99px;overflow:hidden;margin-bottom:14px}
+.bar>div{height:100%;background:var(--accent);width:0;transition:width .25s}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.qnum{color:var(--muted);font-size:.85rem;margin-bottom:6px}
+.q{font-size:1.1rem;font-weight:600;margin:0 0 16px;white-space:pre-wrap;word-break:break-word}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;background:var(--card);color:var(--text);
+  border:2px solid var(--border);border-radius:11px;padding:12px 14px;font:inherit;cursor:pointer;transition:background .12s,border-color .12s}
+.opt:hover:not(:disabled){background:var(--hover);border-color:var(--accent)}
+.opt .l{flex:none;width:28px;height:28px;border-radius:50%;background:var(--border);display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.opt .t{flex:1;padding-top:2px;white-space:pre-wrap;word-break:break-word}
+.opt:disabled{cursor:default}
+.opt.sel{border-color:var(--accent);background:var(--hover)}
+.opt.sel .l{background:var(--accent);color:#fff}
+.opt.missed{border-style:dashed}
+.msq{display:inline-block;font-size:.75rem;font-weight:700;color:#fff;background:#d97706;border-radius:6px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.opt.correct{background:var(--ok-bg);border-color:var(--ok)}
+.opt.correct .l{background:var(--ok);color:#fff}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.opt.wrong .l{background:var(--bad);color:#fff}
+.opt .mark{flex:none;font-weight:700;padding-top:2px}
+.opt.correct .mark{color:var(--ok)} .opt.wrong .mark{color:var(--bad)}
+.verdict{margin-top:16px;padding:12px 14px;border-radius:10px;font-weight:600}
+.verdict.ok{background:var(--ok-bg);color:var(--ok)} .verdict.bad{background:var(--bad-bg);color:var(--bad)}
+.expl{margin-top:8px;padding:12px 14px;border-left:4px solid var(--accent);background:var(--hover);border-radius:6px;font-size:.95rem}
+.nav{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+button.b{font:inherit;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:9px;padding:9px 16px;cursor:pointer}
+button.b:hover:not(:disabled){border-color:var(--accent)}
+button.b:disabled{opacity:.4;cursor:default}
+button.b.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600;margin-left:auto}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.grid{display:none;flex-wrap:wrap;gap:5px;margin-bottom:14px}
+.grid.show{display:flex}
+.dot{width:32px;height:32px;border-radius:7px;border:1px solid var(--border);background:var(--card);color:var(--muted);font-size:.72rem;cursor:pointer;padding:0}
+.dot.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.dot.bad{background:var(--bad);border-color:var(--bad);color:#fff}
+.dot.cur{outline:2px solid var(--accent);outline-offset:1px}
+.result h2{margin:.2em 0}
+.big{font-size:2.4rem;font-weight:800;color:var(--accent)}
+.hint{color:var(--muted);font-size:.8rem;margin-top:10px}
+.qimg{display:block;text-align:center;margin:0 0 16px}.qimg img{max-width:100%;max-height:480px;border:1px solid var(--border);border-radius:8px;background:#fff}
+.meme{text-align:center;margin-top:12px}.meme img{width:224px;max-width:70%;border-radius:8px}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.qtop .qnum{margin:0}
+.rep{font:inherit;font-size:.85rem;border:1px solid var(--border);background:none;color:var(--bad);border-radius:8px;padding:4px 10px;cursor:pointer;white-space:nowrap}
+.rep:hover{background:var(--bad-bg);border-color:var(--bad)}
+#giscus-section{margin:34px 0 10px;padding-top:22px;border-top:1px solid var(--border);border-radius:14px;transition:box-shadow .4s}
+#giscus-section h2{font-size:1.1rem;text-align:center;margin:0 0 12px}
+.chaps{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.chaps a{font-size:.85rem;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:999px;padding:4px 12px}
+.chaps a:hover{border-color:var(--accent)}
+.chaps a.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.back{font-size:.85rem;color:var(--muted);text-decoration:none}.back:hover{color:var(--accent)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(120px);background:#2f855a;color:#fff;padding:11px 20px;border-radius:999px;font-size:.92rem;opacity:0;visibility:hidden;transition:all .35s;z-index:9999;max-width:90vw;text-align:center}
+#toast.show{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 id="title">An toàn Web<small>An toàn ứng dụng Web &amp; CSDL · làm từng câu</small></h1>
+    <div class="stats">
+      <span class="pill" id="sDone">0/0</span>
+      <span class="pill ok" id="sOk">✔ 0</span>
+      <span class="pill bad" id="sBad">✘ 0</span>
+    </div>
+  </header>
+  <nav class="chaps" id="chaps"></nav>
+  <div class="bar"><div id="bar"></div></div>
+  <div class="tools">
+    <button class="b" id="bGrid">Danh sách câu</button>
+    <button class="b" id="bShuffle">🔀 Xáo thứ tự</button>
+    <button class="b" id="bWrong">Ôn câu sai</button>
+    <button class="b" id="bReset">↺ Làm lại từ đầu</button>
+    <button class="b" id="bResult">Xem kết quả</button>
+    <button class="b" id="bSound"></button>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="card" id="main"></div>
+  <div id="giscus-section">
+    <h2>💬 Thảo luận &amp; báo lỗi</h2>
+    <div id="giscus-box"></div>
+  </div>
+  <div class="hint"><a class="back" href="./">← Về trang quiz An toàn Web &amp; CSDL (làm bài có hẹn giờ)</a><br>Phím tắt: A–E hoặc 1–5 để chọn đáp án · câu nhiều đáp án: chọn đủ rồi bấm Kiểm tra (hoặc Enter) · ←/→ chuyển câu · Enter = câu tiếp. Tiến độ tự lưu trên trình duyệt này.</div>
+</div>
+<div id="toast">✅ Đã copy mẫu báo lỗi. Hãy DÁN (Ctrl+V) vào ô bình luận bên dưới nhé!</div>
+<script>(async function(){
+// Dữ liệu gốc lưu dạng HTML (<br>, &lt;...&gt;): đổi về chữ thuần để hiển thị an toàn
+const decoder = document.createElement("textarea");
+const plain = s => { decoder.innerHTML = String(s).replace(/<br\s*\/?>/gi, "\n"); return decoder.value; };
+let ALL, DATA, CHAPTER;
+try{
+  const r = await fetch("data.json", {cache:"no-cache"});
+  if(!r.ok) throw new Error(r.status);
+  ALL = (await r.json()).map(q=>({...q, question:plain(q.question), options:q.options.map(plain), explanation:q.explanation?plain(q.explanation):""}));
+}catch(e){
+  document.getElementById("main").innerHTML = "<p>Không tải được data.json ("+e.message+"). Hãy mở trang này qua website, không mở trực tiếp file.</p>";
+  return;
+}
+const CHAPTERS = [...new Set(ALL.map(q=>q.chapter))];
+const want = new URLSearchParams(location.search).get("c");
+// ?c=1 hoặc ?c=Chương 1 đều được
+CHAPTER = CHAPTERS.find(c=>c.toLowerCase()===String(want||"").toLowerCase() || c.replace(/\D+/g,"")===String(want||"")) || (want==="all" ? "all" : CHAPTERS[0]);
+DATA = CHAPTER==="all" ? ALL : ALL.filter(q=>q.chapter===CHAPTER);
+const chapName = CHAPTER==="all" ? "Tất cả chương" : CHAPTER;
+document.title = "An toàn Web & CSDL – " + chapName;
+document.getElementById("title").innerHTML = chapName + "<small>An toàn ứng dụng Web &amp; CSDL · "+DATA.length+" câu</small>";
+document.getElementById("chaps").innerHTML = [...CHAPTERS, "all"].map(c=>{
+  const n = c==="all" ? ALL.length : ALL.filter(q=>q.chapter===c).length;
+  return `<a href="?c=${c==="all"?"all":c.replace(/\D+/g,"")}"${c===CHAPTER?' class="on"':""}>${c==="all"?"Tất cả":c} (${n})</a>`;
+}).join("");
+const KEY = "atw-quiz-" + (CHAPTER==="all" ? "all" : "ch"+CHAPTER.replace(/\D+/g,""));
+const L = ["A","B","C","D","E","F"];
+// Câu nhiều đáp án (MSQ): answer là mảng; đáp án người chọn lưu dạng mảng đã sắp xếp
+const isMulti = q => Array.isArray(q.answer);
+const keyOf = q => isMulti(q) ? [...q.answer].sort((x,y)=>x-y) : [q.answer];
+const isRight = (q,a) => { const k=keyOf(q), s=Array.isArray(a)?[...a].sort((x,y)=>x-y):[a]; return k.length===s.length && k.every((v,i)=>v===s[i]); };
+const ansText = q => keyOf(q).map(i=>L[i]+". "+q.options[i]).join(" · ");
+let pick = [];   // lựa chọn tạm cho câu MSQ chưa kiểm tra
+let st = {order: DATA.map((_,i)=>i), pos:0, ans:{}};  // ans: id -> chosen index
+const MEMES = ["m1.png","m2.png","m3.png","m4.png","m5.png","duck.png"];
+const sfx = new Audio("../wrong/sound.mp3"); sfx.preload = "auto";
+let soundOn = true;
+try{ soundOn = localStorage.getItem("atw-sound")!=="off"; }catch(e){}
+const stopSound = ()=>{ try{sfx.pause();sfx.currentTime=0;}catch(e){} };
+const playSound = ()=>{ if(!soundOn)return; try{sfx.currentTime=0;const p=sfx.play();if(p&&p.catch)p.catch(()=>{});}catch(e){} };
+let view = "q";           // q | result
+let subset = null;        // null | list of data indexes (chế độ ôn câu sai)
+
+try{
+  const s = JSON.parse(localStorage.getItem(KEY)||"null");
+  if(s && s.order && s.order.length===DATA.length) st = s;
+}catch(e){}
+const save = ()=>{ try{localStorage.setItem(KEY, JSON.stringify(st));}catch(e){} };
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const list = () => subset || st.order;
+const cur  = () => DATA[list()[st.pos]];
+
+function counts(){
+  let ok=0,bad=0;
+  for(const q of DATA){ const a=st.ans[q.id]; if(a===undefined)continue; isRight(q,a)?ok++:bad++; }
+  return {ok,bad,done:ok+bad};
+}
+function head(){
+  const c=counts();
+  $("sDone").textContent = c.done+"/"+DATA.length;
+  $("sOk").textContent = "✔ "+c.ok; $("sBad").textContent = "✘ "+c.bad;
+  $("bar").style.width = (100*c.done/DATA.length)+"%";
+  $("bWrong").textContent = subset ? "Thoát ôn câu sai" : "Ôn câu sai ("+c.bad+")";
+  $("bWrong").disabled = !subset && c.bad===0;
+}
+function renderGrid(){
+  const g=$("grid"); g.innerHTML="";
+  list().forEach((di,i)=>{
+    const q=DATA[di], a=st.ans[q.id];
+    const b=document.createElement("button");
+    b.className="dot"+(a===undefined?"":isRight(q,a)?" ok":" bad")+(view==="q"&&i===st.pos?" cur":"");
+    b.textContent=i+1; b.title=q.question.slice(0,80);
+    b.onclick=()=>{stopSound();pick=[];view="q";st.pos=i;save();render();window.scrollTo({top:0,behavior:"smooth"});};
+    g.appendChild(b);
+  });
+}
+function renderQ(){
+  const idx=list(), q=cur(), a=st.ans[q.id], answered=a!==undefined;
+  let h=`<div class="qtop"><div class="qnum">Câu ${st.pos+1} / ${idx.length}${subset?" · đang ôn câu sai":""}</div><button class="rep" id="bReport" title="Báo câu hỏi này bị lỗi / sai đáp án">🐛 Báo lỗi</button></div>`;
+  h+=`<p class="q">${esc(q.question)}${isMulti(q)?`<span class="msq">Chọn ${keyOf(q).length} đáp án</span>`:""}</p>`;
+  if(q.image) h+=`<a class="qimg" href="${esc(q.image)}" target="_blank" rel="noopener" title="Bấm để xem ảnh gốc"><img src="${esc(q.image)}" alt="Hình minh họa cho câu hỏi"></a>`;
+  h+=`<div class="opts">`;
+  q.options.forEach((o,i)=>{
+    let cls="opt", mark="";
+    const chosen = answered && (Array.isArray(a)?a.includes(i):a===i);
+    if(answered){
+      if(keyOf(q).includes(i)){cls+=" correct";mark=chosen?"✔":"✔ (bỏ sót)";if(!chosen)cls+=" missed";}
+      else if(chosen){cls+=" wrong";mark="✘";}
+    } else if(pick.includes(i)) cls+=" sel";
+    h+=`<button class="${cls}" data-i="${i}" ${answered?"disabled":""}><span class="l">${L[i]}</span><span class="t">${esc(o)}</span><span class="mark">${mark}</span></button>`;
+  });
+  h+="</div>";
+  if(!answered && isMulti(q)) h+=`<div class="nav"><button class="b primary" id="bCheck" ${pick.length?"":"disabled"} style="margin-left:0">Kiểm tra (${pick.length} đã chọn)</button></div>`;
+  if(answered){
+    const ok=isRight(q,a);
+    h+=`<div class="verdict ${ok?"ok":"bad"}">${ok?"✔ Chính xác!":"✘ Sai rồi. Đáp án đúng: "+esc(ansText(q))}</div>`;
+    if(!ok) h+=`<div class="meme"><img src="../wrong/${MEMES[(st.meme&&st.meme[q.id]!==undefined?st.meme[q.id]:q.id)%MEMES.length]}" alt="Trả lời sai rồi"></div>`;
+    if(q.explanation) h+=`<div class="expl">💡 ${esc(q.explanation)}</div>`;
+  }
+  h+=`<div class="nav"><button class="b" id="bPrev" ${st.pos===0?"disabled":""}>← Câu trước</button>
+      <button class="b primary" id="bNext">${st.pos===idx.length-1?"Xem kết quả":"Câu tiếp →"}</button></div>`;
+  $("main").innerHTML=h;
+  $("main").querySelectorAll(".opt").forEach(b=>b.onclick=()=>choose(+b.dataset.i));
+  if($("bCheck")) $("bCheck").onclick=check;
+  $("bPrev").onclick=prev; $("bNext").onclick=next; $("bReport").onclick=reportError;
+}
+function renderResult(){
+  const c=counts(), pct=c.done?Math.round(100*c.ok/c.done):0;
+  const wrong=DATA.filter(q=>st.ans[q.id]!==undefined&&!isRight(q,st.ans[q.id]));
+  let h=`<div class="result"><h2>Kết quả</h2><div class="big">${c.ok}/${DATA.length}</div>
+    <p>Đã làm ${c.done}/${DATA.length} câu · đúng ${c.ok} · sai ${c.bad}${c.done?` · chính xác ${pct}%`:""}</p>`;
+  if(c.done<DATA.length) h+=`<p>Còn <b>${DATA.length-c.done}</b> câu chưa làm.</p>`;
+  h+=`<div class="nav"><button class="b" id="rBack">← Quay lại làm bài</button>`;
+  if(wrong.length) h+=`<button class="b primary" id="rWrong">Ôn ${wrong.length} câu sai</button>`;
+  h+=`</div></div>`;
+  $("main").innerHTML=h;
+  $("rBack").onclick=()=>{view="q";render();};
+  if(wrong.length) $("rWrong").onclick=toggleWrong;
+}
+function render(){
+  head(); renderGrid();
+  view==="q"?renderQ():renderResult();
+}
+function choose(i){
+  const q=cur(); if(st.ans[q.id]!==undefined)return;
+  if(isMulti(q)){ pick=pick.includes(i)?pick.filter(x=>x!==i):[...pick,i]; render(); return; }
+  commit(q,i);
+}
+function check(){
+  const q=cur(); if(st.ans[q.id]!==undefined||!isMulti(q)||!pick.length)return;
+  commit(q,[...pick].sort((x,y)=>x-y));
+}
+function commit(q,i){
+  st.ans[q.id]=i; pick=[];
+  if(!isRight(q,i)){ st.meme=st.meme||{}; st.meme[q.id]=Math.floor(Math.random()*MEMES.length); playSound(); }
+  save(); render();
+}
+function prev(){ stopSound(); pick=[]; if(st.pos>0){st.pos--;save();render();window.scrollTo({top:0});} }
+function next(){
+  stopSound(); pick=[];
+  if(st.pos<list().length-1){st.pos++;save();render();window.scrollTo({top:0});}
+  else{view="result";render();}
+}
+function toggleWrong(){
+  pick=[];
+  if(subset){subset=null;st.pos=0;}
+  else{
+    const w=st.order.filter(di=>{const q=DATA[di];return st.ans[q.id]!==undefined&&!isRight(q,st.ans[q.id]);});
+    if(!w.length)return;
+    // làm lại các câu sai: xóa đáp án cũ để chọn lại
+    w.forEach(di=>delete st.ans[DATA[di].id]);
+    subset=w; st.pos=0;
+  }
+  view="q"; save(); render();
+}
+const soundLabel = ()=>{ $("bSound").textContent = soundOn ? "🔊 Âm thanh: bật" : "🔇 Âm thanh: tắt"; };
+$("bSound").onclick=()=>{ soundOn=!soundOn; try{localStorage.setItem("atw-sound",soundOn?"on":"off");}catch(e){} if(!soundOn)stopSound(); soundLabel(); };
+soundLabel();
+$("bGrid").onclick=()=>$("grid").classList.toggle("show");
+$("bWrong").onclick=toggleWrong;
+$("bResult").onclick=()=>{view="result";render();};
+$("bShuffle").onclick=()=>{
+  if(!confirm("Xáo ngẫu nhiên thứ tự câu hỏi? (kết quả đã làm vẫn giữ)"))return;
+  const o=st.order.slice();
+  for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]];}
+  st.order=o; pick=[]; subset=null; st.pos=0; view="q"; save(); render();
+};
+$("bReset").onclick=()=>{
+  if(!confirm("Xóa toàn bộ kết quả và làm lại từ đầu?"))return;
+  st={order:DATA.map((_,i)=>i),pos:0,ans:{}}; pick=[]; subset=null; view="q"; save(); render();
+};
+document.addEventListener("keydown",e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  const k=e.key.toLowerCase();
+  if(view==="q"){
+    const m={a:0,b:1,c:2,d:3,e:4,"1":0,"2":1,"3":2,"4":3,"5":4};
+    if(k in m && m[k]<cur().options.length){choose(m[k]);return;}
+    const q=cur();
+    if(k==="enter" && isMulti(q) && st.ans[q.id]===undefined){ e.preventDefault(); if(pick.length) check(); return; }
+  }
+  if(k==="arrowright"||k==="enter"){e.preventDefault();view==="q"?next():null;}
+  if(k==="arrowleft"&&view==="q")prev();
+});
+function reportError(){
+  const q=cur();
+  const opts=q.options.map((o,i)=>`> ${L[i]}. ${o}`).join("\n");
+  const txt=`🚨 **Báo lỗi câu hỏi (${q.chapter}, id ${q.id}):**\n> **Hỏi:** ${q.question}\n>\n> **Các đáp án:**\n${opts}\n\n**Chi tiết góp ý của tôi:** \n`;
+  const done=()=>{
+    const t=$("toast"); t.classList.add("show"); setTimeout(()=>t.classList.remove("show"),3500);
+    const g=$("giscus-section"); g.scrollIntoView({behavior:"smooth"});
+    g.style.boxShadow="0 0 0 4px rgba(229,62,62,.4)"; setTimeout(()=>g.style.boxShadow="none",2000);
+  };
+  const fallback=()=>{
+    const ta=document.createElement("textarea"); ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select(); try{document.execCommand("copy");}catch(e){} ta.remove(); done();
+  };
+  if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done,fallback); else fallback();
+}
+// Bình luận giscus: dùng chung thảo luận của trang quiz atw (mapping theo tiêu đề "quiz/atw/")
+(function(){
+  const s=document.createElement("script");
+  s.src="https://giscus.app/client.js"; s.async=true; s.crossOrigin="anonymous";
+  const at={"repo":"quyt0/quyt0.github.io","repo-id":"R_kgDOQ01j6w","category":"Announcements","category-id":"DIC_kwDOQ01j684C-Ab-",
+    "mapping":"specific","term":"quiz/atw/","strict":"0","reactions-enabled":"1","emit-metadata":"0","input-position":"top",
+    "theme":"preferred_color_scheme","lang":"vi","loading":"lazy"};
+  for(const k in at) s.setAttribute("data-"+k,at[k]);
+  $("giscus-box").appendChild(s);
+})();
+render();
+})();</script>
+</body>
+</html>
